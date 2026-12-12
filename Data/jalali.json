@@ -2331,21 +2331,6 @@
     "isHolidayInIran": false
   },
   {
-    "id": "jalali-06-31-12qjn9q",
-    "type": "fixed",
-    "month": 6,
-    "day": 31,
-    "title": {
-      "fa": "آغاز هفته‌ی دفاع مقدس",
-      "en": "Beginning of Sacred Defense Week"
-    },
-    "categories": [
-      "government",
-      "historical"
-    ],
-    "isHolidayInIran": false
-  },
-  {
     "id": "jalali-07-01-iityioo",
     "type": "fixed",
     "month": 7,
@@ -2356,21 +2341,6 @@
     },
     "categories": [
       "government"
-    ],
-    "isHolidayInIran": false
-  },
-  {
-    "id": "jalali-07-01-jojobiz",
-    "type": "fixed",
-    "month": 7,
-    "day": 1,
-    "title": {
-      "fa": "هفته‌ی دفاع مقدس",
-      "en": "Sacred Defense Week"
-    },
-    "categories": [
-      "government",
-      "historical"
     ],
     "isHolidayInIran": false
   },
@@ -2389,66 +2359,6 @@
     "isHolidayInIran": false
   },
   {
-    "id": "jalali-07-02-bouubij",
-    "type": "fixed",
-    "month": 7,
-    "day": 2,
-    "title": {
-      "fa": "هفته‌ی دفاع مقدس",
-      "en": "Sacred Defense Week"
-    },
-    "categories": [
-      "government",
-      "historical"
-    ],
-    "isHolidayInIran": false
-  },
-  {
-    "id": "jalali-07-03-bouubij",
-    "type": "fixed",
-    "month": 7,
-    "day": 3,
-    "title": {
-      "fa": "هفته‌ی دفاع مقدس",
-      "en": "Sacred Defense Week"
-    },
-    "categories": [
-      "government",
-      "historical"
-    ],
-    "isHolidayInIran": false
-  },
-  {
-    "id": "jalali-07-04-bouubij",
-    "type": "fixed",
-    "month": 7,
-    "day": 4,
-    "title": {
-      "fa": "هفته‌ی دفاع مقدس",
-      "en": "Sacred Defense Week"
-    },
-    "categories": [
-      "government",
-      "historical"
-    ],
-    "isHolidayInIran": false
-  },
-  {
-    "id": "jalali-07-05-bouubij",
-    "type": "fixed",
-    "month": 7,
-    "day": 5,
-    "title": {
-      "fa": "هفته‌ی دفاع مقدس",
-      "en": "Sacred Defense Week"
-    },
-    "categories": [
-      "government",
-      "historical"
-    ],
-    "isHolidayInIran": false
-  },
-  {
     "id": "jalali-07-05-10i53f4",
     "type": "fixed",
     "month": 7,
@@ -2458,21 +2368,6 @@
       "en": "Breaking of Abadan Siege in Operation Samen al-Aemeh"
     },
     "categories": [
-      "historical"
-    ],
-    "isHolidayInIran": false
-  },
-  {
-    "id": "jalali-07-06-bouubij",
-    "type": "fixed",
-    "month": 7,
-    "day": 6,
-    "title": {
-      "fa": "هفته‌ی دفاع مقدس",
-      "en": "Sacred Defense Week"
-    },
-    "categories": [
-      "government",
       "historical"
     ],
     "isHolidayInIran": false
@@ -4385,6 +4280,25 @@
     },
     "categories": [
       "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "jalali-06-31-12qjn9q",
+    "type": "relative",
+    "rule": {
+      "base": "fixed-date",
+      "month": 6,
+      "day": 31,
+      "durationDays": 7
+    },
+    "title": {
+      "fa": "هفته‌ی دفاع مقدس",
+      "en": "Sacred Defense Week"
+    },
+    "categories": [
+      "government",
+      "historical"
     ],
     "isHolidayInIran": false
   }

@@ -91,10 +91,12 @@ public sealed class HolidayCalendar
         var seen = new HashSet<string>(StringComparer.Ordinal);
         foreach (RawEvent entry in Data.GetOrAdd(calendar, Load))
         {
-            if (options?.Categories is { Count: > 0 } categories &&
-                !entry.Categories.Any(category => categories.Contains(category, StringComparer.Ordinal)))
+            if (seen.Contains(entry.Id) ||
+                (options?.Categories is { Count: > 0 } categories &&
+                 !entry.Categories.Any(category => categories.Contains(category, StringComparer.Ordinal))))
                 continue;
 
+            bool spansDates = entry.Rule?.DurationDays is not null;
             IEnumerable<MonthDay> dates = entry.Rule is { } rule
                 ? ResolveRule(rule, calendar, year, adapter)
                 : new[] { new MonthDay(entry.Month, entry.Day) };
@@ -104,11 +106,12 @@ public sealed class HolidayCalendar
                 if (Compare(date, start) < 0 || Compare(date, end) > 0)
                     continue;
 
-                if (seen.Add(entry.Id))
-                    events.Add(new(entry.Id, entry.Title, Array.AsReadOnly(entry.Categories),
-                        entry.IsHolidayInIran && (options?.TrueHolidays ?? true),
-                        calendar, entry.Type, date));
-                break;
+                seen.Add(entry.Id);
+                events.Add(new(entry.Id, entry.Title, Array.AsReadOnly(entry.Categories),
+                    entry.IsHolidayInIran && (options?.TrueHolidays ?? true),
+                    calendar, entry.Type, date));
+                if (!spansDates)
+                    break;
             }
         }
 
@@ -119,6 +122,85 @@ public sealed class HolidayCalendar
         (left.Month, left.Day).CompareTo((right.Month, right.Day));
 
     private static IEnumerable<MonthDay> ResolveRule(
+        RelativeRule rule, CalendarType calendar, int? year, ICalendarAdapter? adapter)
+    {
+        return rule.Base == "fixed-date" || rule.DurationDays.HasValue
+            ? ResolveDateRange(rule, calendar, year, adapter)
+            : ResolveSingleRule(rule, calendar, year, adapter);
+    }
+
+    private static IEnumerable<MonthDay> ResolveDateRange(
+        RelativeRule rule, CalendarType calendar, int? year, ICalendarAdapter? adapter)
+    {
+        if (rule.DurationDays is not (>= 1 and <= 366) || rule.OffsetDays is < 0 or > 366)
+            throw new InvalidDataException("A date range requires a duration of 1–366 days and an offset of 0–366 days.");
+        if (rule.Base is not ("fixed-date" or "nth-weekday-of-month"))
+            throw new InvalidDataException($"Rule '{rule.Base}' does not support a date range.");
+        if (rule.Base == "nth-weekday-of-month" && year is null)
+            return Array.Empty<MonthDay>();
+
+        int endOffset = rule.OffsetDays + rule.DurationDays.Value - 1;
+        // Even the shortest supported calendar year has at least 354 days.
+        int priorYears = year.HasValue ? (endOffset + 353) / 354 : 0;
+        var dates = new HashSet<MonthDay>();
+        for (int previous = 0; previous <= priorYears; previous++)
+        {
+            int? currentYear = year - previous;
+            if (currentYear is <= 0)
+                break;
+
+            var anchor = rule.Base == "fixed-date"
+                ? new MonthDay(rule.Month, rule.Day)
+                : Weekday(rule, calendar, currentYear!.Value, adapter);
+            int month = anchor.Month;
+            int day = anchor.Day;
+            var (days, variable) = RangeMonthLength(calendar, currentYear, month, adapter);
+
+            for (int offset = 0; offset <= endOffset && day <= days; offset++)
+            {
+                if (currentYear == year && offset >= rule.OffsetDays)
+                    dates.Add(new(month, day));
+
+                if (offset == endOffset || day == days && variable)
+                    break;
+
+                if (day < days)
+                {
+                    day++;
+                    continue;
+                }
+
+                day = 1;
+                month = month % 12 + 1;
+                if (month == 1)
+                    currentYear++;
+                if (currentYear > year)
+                    break;
+                (days, variable) = RangeMonthLength(calendar, currentYear, month, adapter);
+            }
+        }
+
+        return dates.OrderBy(date => date.Month).ThenBy(date => date.Day);
+    }
+
+    private static (int Days, bool Variable) RangeMonthLength(
+        CalendarType calendar, int? year, int month, ICalendarAdapter? adapter)
+    {
+        if (year.HasValue && adapter is not null)
+            return (adapter.MonthLength(calendar, year.Value, month), false);
+
+        return calendar switch
+        {
+            CalendarType.Gregorian when year.HasValue => (DateTime.DaysInMonth(year.Value, month), false),
+            CalendarType.Gregorian => (DateTime.DaysInMonth(2001, month), month == 2),
+            CalendarType.Jalali when month == 12 => (29, true),
+            CalendarType.Jalali => (month <= 6 ? 31 : 30, false),
+            CalendarType.Hijri => (29, true),
+            _ => throw new ArgumentOutOfRangeException(nameof(calendar))
+        };
+    }
+
+    private static IEnumerable<MonthDay> ResolveSingleRule(
         RelativeRule rule, CalendarType calendar, int? year, ICalendarAdapter? adapter)
     {
         switch (rule.Base)
@@ -195,5 +277,6 @@ public sealed class HolidayCalendar
         BilingualTitle Title, string[] Categories, bool IsHolidayInIran);
 
     private sealed record RelativeRule(
-        string Base, int Month, int Weekday, string? Occurrence, int OffsetDays, int[]? Candidates);
+        string Base, int Month, int Weekday, string? Occurrence, int OffsetDays, int[]? Candidates,
+        int Day, int? DurationDays);
 }

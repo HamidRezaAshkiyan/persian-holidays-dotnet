@@ -1,8 +1,9 @@
 # PersianHolidays for .NET
 
 A C# port of [karfekr/persian-holidays](https://github.com/karfekr/persian-holidays)
-at commit `e93bb3e7bb75f76260506e6bcbacc2024dee9f11`. The library targets .NET 10
-and embeds 645 bilingual events from the upstream MIT-licensed dataset.
+at commit [`665e7df`](https://github.com/karfekr/persian-holidays/commit/665e7df097a64366ce03fabef334a4714620440d).
+The library targets .NET 10 and embeds 712 bilingual event definitions from the
+upstream MIT-licensed dataset.
 
 Run `dotnet build PersianHolidays.csproj`, or reference the project from an
 existing .NET application.
@@ -22,8 +23,15 @@ Dates and years use the selected calendar. Categories use the upstream string
 values and match any selected category. Setting `TrueHolidays: false` clears
 the holiday flag on each result. Results follow upstream data order.
 
+Multi-day events match on each day they cover. Month and year queries return
+one result per matching date with the same event ID. For example, World
+Immunization Week appears on April 24–30, and the 16 Days of Activism against
+Gender-Based Violence spans November 25–December 10.
+
 Yearless queries omit weekday-based rules and Easter. With a year, weekday
 rules use the query's adapter or the calendar instance's default adapter.
+Multi-day rules stop at an uncertain month boundary when the query lacks
+the year or calendar adapter needed to determine that month's length.
 The built-in adapter uses .NET's Persian, Gregorian, and arithmetic Hijri
 calendars. Supply an `ICalendarAdapter` to match another calendar implementation,
 such as a local Hijri calendar based on observed moon sightings. Adapters return
