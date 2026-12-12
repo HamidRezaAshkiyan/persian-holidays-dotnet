@@ -37,3 +37,13 @@ calendars. Supply an `ICalendarAdapter` to match another calendar implementation
 such as a local Hijri calendar based on observed moon sightings. Adapters return
 weekdays from Sunday (0) through Saturday (6). A year of 0 requests the maximum
 possible month length for a yearless query.
+
+## Publishing to NuGet
+
+Run **NuGet release** from the repository's **Actions** tab and enter a package
+version. The workflow uploads the built `.nupkg` as an artifact.
+
+To publish to NuGet.org, add a NuGet API key with permission to push the
+`PersianHolidays` package as the repository's `NUGET_API_KEY` Actions secret.
+For the first release, the key must allow pushing a new package. Run the
+workflow on `main` with **Publish to NuGet.org** enabled.
