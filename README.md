@@ -6,7 +6,7 @@ The library targets .NET 10 and embeds 712 bilingual event definitions from the
 upstream MIT-licensed dataset.
 
 Run `dotnet build PersianHolidays.csproj`, or reference the project from an
-existing .NET application.
+existing .NET application. Library source lives in `src/PersianHolidays/`.
 
 ```csharp
 using PersianHolidays;
