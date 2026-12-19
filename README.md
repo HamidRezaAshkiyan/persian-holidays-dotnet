@@ -1,7 +1,7 @@
 # PersianHolidays for .NET
 
 A C# port of [karfekr/persian-holidays](https://github.com/karfekr/persian-holidays)
-at commit [`665e7df`](https://github.com/karfekr/persian-holidays/commit/665e7df097a64366ce03fabef334a4714620440d).
+synced through upstream [`38d3e78`](https://github.com/karfekr/persian-holidays/commit/38d3e78c0a46fa2d30a50670f1f16ff1c8d1b94a) (npm version 1.8.2).
 The library targets .NET 10 and embeds 712 bilingual event definitions from the
 upstream MIT-licensed dataset.
 
