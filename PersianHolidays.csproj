@@ -13,6 +13,7 @@
     <RepositoryType>git</RepositoryType>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Remove="tests/**/*.cs" />
     <EmbeddedResource Include="Data/*.json" />
     <None Include="README.md" Pack="true" PackagePath="/" />
   </ItemGroup>

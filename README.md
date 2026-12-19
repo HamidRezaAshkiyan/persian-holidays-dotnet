@@ -55,6 +55,14 @@ The .NET port and NuGet package were created by [Hamid Reza Ashkiyan](https://gi
 
 Run `dotnet build PersianHolidays.csproj` at the repository root. Library source lives in `src/PersianHolidays/`.
 
+## Run the tests
+
+```sh
+dotnet test tests/PersianHolidays.Tests/PersianHolidays.Tests.csproj
+```
+
+GitHub Actions runs the same test project for pull requests and pushes to `main`.
+
 ## Publishing to NuGet
 
 Run **NuGet release** from the repository's **Actions** tab and enter a package
