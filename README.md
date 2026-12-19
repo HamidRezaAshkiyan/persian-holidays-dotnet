@@ -1,42 +1,59 @@
 # PersianHolidays for .NET
 
-A C# port of [karfekr/persian-holidays](https://github.com/karfekr/persian-holidays)
-synced through upstream [`38d3e78`](https://github.com/karfekr/persian-holidays/commit/38d3e78c0a46fa2d30a50670f1f16ff1c8d1b94a) (npm version 1.8.2).
-The library targets .NET 10 and embeds 712 bilingual event definitions from the
-upstream MIT-licensed dataset.
+**PersianHolidays** is a .NET library for looking up holidays and observances in the Jalali (Persian), Gregorian, and Hijri calendars. It embeds 712 event definitions with Persian and English titles, categories, and a flag for Iranian public holidays. The data ships with the library, so lookups work offline.
 
-Run `dotnet build PersianHolidays.csproj`, or reference the project from an
-existing .NET application. Library source lives in `src/PersianHolidays/`.
+## Install
 
-```csharp
-using PersianHolidays;
+In a project targeting .NET 10, install [PersianHolidays from NuGet](https://www.nuget.org/packages/PersianHolidays):
 
-var holidays = new HolidayCalendar(new DotNetCalendarAdapter());
-var nowruz = holidays.GetEvents(CalendarType.Jalali, 1, 1);
-var may2026 = holidays.GetMonthEvents(
-    CalendarType.Gregorian, 5, new QueryOptions(Year: 2026));
-var religiousEvents = holidays.GetYearEvents(
-    CalendarType.Hijri, 1447, new QueryOptions(Categories: new[] { "religious" }));
+```sh
+dotnet add package PersianHolidays
 ```
 
-Dates and years use the selected calendar. Categories use the upstream string
-values and match any selected category. Setting `TrueHolidays: false` clears
-the holiday flag on each result. Results follow upstream data order.
+## Quick start
 
-Multi-day events match on each day they cover. Month and year queries return
-one result per matching date with the same event ID. For example, World
-Immunization Week appears on April 24–30, and the 16 Days of Activism against
-Gender-Based Violence spans November 25–December 10.
+```csharp
+using System;
+using PersianHolidays;
 
-Yearless queries omit weekday-based rules and Easter. With a year, weekday
-rules use the query's adapter or the calendar instance's default adapter.
-Multi-day rules stop at an uncertain month boundary when the query lacks
-the year or calendar adapter needed to determine that month's length.
-The built-in adapter uses .NET's Persian, Gregorian, and arithmetic Hijri
-calendars. Supply an `ICalendarAdapter` to match another calendar implementation,
-such as a local Hijri calendar based on observed moon sightings. Adapters return
-weekdays from Sunday (0) through Saturday (6). A year of 0 requests the maximum
-possible month length for a yearless query.
+var calendar = new HolidayCalendar(new DotNetCalendarAdapter());
+
+// Farvardin 1 in the Jalali calendar: Nowruz.
+var events = calendar.GetEvents(CalendarType.Jalali, month: 1, day: 1);
+
+foreach (var holiday in events)
+{
+    Console.WriteLine($"{holiday.Title.Fa} / {holiday.Title.En}");
+    Console.WriteLine($"Public holiday in Iran: {holiday.IsHolidayInIran}");
+}
+```
+
+### Look up a month or year
+
+```csharp
+// May 2026 in the Gregorian calendar, including rules that depend on the year.
+var may = calendar.GetMonthEvents(
+    CalendarType.Gregorian, month: 5, options: new QueryOptions(Year: 2026));
+
+// Religious observances in Hijri year 1447.
+var religious = calendar.GetYearEvents(
+    CalendarType.Hijri, year: 1447,
+    options: new QueryOptions(Categories: new[] { "religious" }));
+```
+
+- Dates and years are in the calendar you select. The library looks up events; it does not convert query dates between calendars.
+- Results include observances as well as holidays. Check `IsHolidayInIran` to distinguish them. `TrueHolidays: false` clears the flag; it does not filter records out.
+- Categories match any of the requested upstream values and are case-sensitive.
+- Without a year, weekday-based rules and Easter are omitted. Use `DotNetCalendarAdapter` for weekday-based rules with a year. Its Hijri calculations are arithmetic, not based on local moon sightings; supply an `ICalendarAdapter` if you need a different convention.
+- Multi-day events can produce one result per matching date with the same event ID. When a month boundary cannot be determined from the year or adapter, a multi-day result can stop at that boundary.
+
+## Credits and license
+
+The .NET port and NuGet package were created by [Hamid Reza Ashkiyan](https://github.com/HamidRezaAshkiyan). The original engine and event dataset are from [Karfekr’s persian-holidays project](https://github.com/karfekr/persian-holidays). This port is synced through [upstream commit `38d3e78`](https://github.com/karfekr/persian-holidays/commit/38d3e78c0a46fa2d30a50670f1f16ff1c8d1b94a) (npm version 1.8.2). See the [MIT license](https://github.com/HamidRezaAshkiyan/persian-holidays-dotnet/blob/main/LICENSE).
+
+## Build from source
+
+Run `dotnet build PersianHolidays.csproj` at the repository root. Library source lives in `src/PersianHolidays/`.
 
 ## Publishing to NuGet
 
