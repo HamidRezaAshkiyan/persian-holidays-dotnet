@@ -43,7 +43,12 @@ possible month length for a yearless query.
 Run **NuGet release** from the repository's **Actions** tab and enter a package
 version. The workflow uploads the built `.nupkg` as an artifact.
 
-To publish to NuGet.org, add a NuGet API key with permission to push the
-`PersianHolidays` package as the repository's `NUGET_API_KEY` Actions secret.
-For the first release, the key must allow pushing a new package. Run the
-workflow on `main` with **Publish to NuGet.org** enabled.
+To publish, configure a [NuGet.org Trusted Publishing policy](https://learn.microsoft.com/en-us/nuget/nuget-org/trusted-publishing)
+for `HamidRezaAshkiyan/persian-holidays-dotnet` and workflow file `nuget.yml`.
+Leave the environment blank and scope the policy to `PersianHolidays`. The policy
+must allow pushing new packages for the first release. No `NUGET_API_KEY`
+repository secret is required.
+
+Run the workflow on `main` with **Publish to NuGet.org** enabled and an unused
+package version. Leave publishing disabled to build and download the artifact
+without releasing it.
