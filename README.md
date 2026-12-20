@@ -45,11 +45,12 @@ var religious = calendar.GetYearEvents(
 - Results include observances as well as holidays. Check `IsHolidayInIran` to distinguish them. `TrueHolidays: false` clears the flag; it does not filter records out.
 - Categories match any of the requested upstream values and are case-sensitive.
 - Without a year, weekday-based rules and Easter are omitted. Use `DotNetCalendarAdapter` for weekday-based rules with a year. Its Hijri calculations are arithmetic, not based on local moon sightings; supply an `ICalendarAdapter` if you need a different convention.
+- With a year and an adapter, lookups use that adapter's month lengths to exclude dates such as day 30 in a 29-day Hijri month.
 - Multi-day events can produce one result per matching date with the same event ID. When a month boundary cannot be determined from the year or adapter, a multi-day result can stop at that boundary.
 
 ## Credits and license
 
-The .NET port and NuGet package were created by [Hamid Reza Ashkiyan](https://github.com/HamidRezaAshkiyan). The original engine and event dataset are from [Karfekr’s persian-holidays project](https://github.com/karfekr/persian-holidays). This port vendors the compiled JSON from [upstream 2.0.0 (d9b2ee3)](https://github.com/karfekr/persian-holidays/tree/d9b2ee35489217ca939ce91d9f3e80b4801f4b1a/src/data). The embedded files are reformatted for review, with the same JSON content. See the [MIT license](https://github.com/HamidRezaAshkiyan/persian-holidays-dotnet/blob/main/LICENSE).
+The .NET port and NuGet package were created by [Hamid Reza Ashkiyan](https://github.com/HamidRezaAshkiyan). The original engine and event dataset are from [Karfekr’s persian-holidays project](https://github.com/karfekr/persian-holidays). This port embeds the JSON from the [upstream 2.0.0 release](https://github.com/karfekr/persian-holidays/releases/tag/2.0.0), reformatted for review with the same JSON content. See the [MIT license](https://github.com/HamidRezaAshkiyan/persian-holidays-dotnet/blob/main/LICENSE).
 
 Upstream 2.0.0 consolidated several multi-day observances. For example, all four days of Nowruz now share the first day's event ID instead of having separate IDs. If you store event IDs, review this change before upgrading.
 

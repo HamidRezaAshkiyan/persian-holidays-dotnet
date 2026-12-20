@@ -60,6 +60,16 @@ public sealed class UpstreamV2Tests
             e => e.Id == "jalali-01-01-3imwl2");
     }
 
+    [Fact]
+    public void HijriDayThirtyRequiresAValidDateWhenTheYearIsKnown()
+    {
+        const string id = "hijri-02-30-8jkjp0";
+
+        Assert.Contains(calendar.GetEvents(CalendarType.Hijri, 2, 30), e => e.Id == id);
+        Assert.DoesNotContain(calendar.GetEvents(CalendarType.Hijri, 2, 30,
+            new QueryOptions(Year: 1447)), e => e.Id == id);
+    }
+
     [Theory]
     [InlineData(CalendarType.Jalali, 1405)]
     [InlineData(CalendarType.Gregorian, 2026)]

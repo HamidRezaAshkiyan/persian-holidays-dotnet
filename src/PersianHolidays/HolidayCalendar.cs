@@ -20,17 +20,14 @@ public sealed class HolidayCalendar
     {
         ValidateDatePart(month, 12, nameof(month));
         var adapter = options?.Adapter ?? defaultAdapter;
-        int? year = options?.Year;
-        int lastDay = year is int y ? adapter?.MonthLength(calendar, y, month) ?? 31 : 31;
-        return Query(calendar, year, options, adapter, new(month, 1), new(month, lastDay));
+        return Query(calendar, options?.Year, options, adapter, new(month, 1), new(month, 31));
     }
 
     public IReadOnlyList<HolidayEvent> GetYearEvents(
         CalendarType calendar, int year, QueryOptions? options = null)
     {
         var adapter = options?.Adapter ?? defaultAdapter;
-        int lastDay = adapter?.MonthLength(calendar, year, 12) ?? 31;
-        return Query(calendar, year, options, adapter, new(1, 1), new(12, lastDay));
+        return Query(calendar, year, options, adapter, new(1, 1), new(12, 31));
     }
 
     private static IReadOnlyList<HolidayEvent> Query(
@@ -39,6 +36,7 @@ public sealed class HolidayCalendar
     {
         var events = new List<HolidayEvent>();
         var seen = new HashSet<string>(StringComparer.Ordinal);
+        int?[]? monthLengths = null;
         foreach (RawEvent entry in HolidayData.GetEvents(calendar))
         {
             if (seen.Contains(entry.Id) ||
@@ -54,6 +52,15 @@ public sealed class HolidayCalendar
             {
                 if (Compare(date, start) < 0 || Compare(date, end) > 0)
                     continue;
+
+                if (year is int queryYear && adapter is not null)
+                {
+                    monthLengths ??= new int?[12];
+                    int lastDay = monthLengths[date.Month - 1] ??=
+                        adapter.MonthLength(calendar, queryYear, date.Month);
+                    if (date.Day > lastDay)
+                        continue;
+                }
 
                 seen.Add(entry.Id);
                 events.Add(new(entry.Id, entry.Title, Array.AsReadOnly(entry.Categories),
