@@ -6,6 +6,39 @@ public sealed class HolidayCalendarTests
 {
     private readonly HolidayCalendar calendar = new(new DotNetCalendarAdapter());
 
+    [Theory]
+    [InlineData(12, 25, "gregorian-12-25-biljnu")]
+    [InlineData(10, 31, "gregorian-10-31-1cfx8v5")]
+    public void FixedDateLookupWithAYearSkipsUnrelatedWeekdayRules(int month, int day, string id)
+    {
+        var withoutAdapter = new HolidayCalendar();
+
+        Assert.Contains(withoutAdapter.GetEvents(CalendarType.Gregorian, month, day,
+            new QueryOptions(Year: 2026)), e => e.Id == id);
+    }
+
+    [Fact]
+    public void WeekdayLookupStillRequiresAnAdapterWhenARuleCanMatch()
+    {
+        var withoutAdapter = new HolidayCalendar();
+
+        Assert.Throws<InvalidOperationException>(() => withoutAdapter.GetEvents(
+            CalendarType.Gregorian, 5, 10, new QueryOptions(Year: 2026)));
+        Assert.Contains(calendar.GetEvents(CalendarType.Gregorian, 5, 10, new QueryOptions(Year: 2026)),
+            e => e.Id == "gregorian-mothers-day");
+    }
+
+    [Fact]
+    public void HijriLookupsUseOnlyTheRequestedYearForWithinYearRanges()
+    {
+        var singleYearCalendar = new HolidayCalendar(new SingleYearAdapter(1447));
+
+        Assert.Contains(singleYearCalendar.GetEvents(CalendarType.Hijri, 10, 1, new QueryOptions(Year: 1447)),
+            e => e.Id == "hijri-10-01-hum8ft");
+        Assert.Equal(3, singleYearCalendar.GetYearEvents(CalendarType.Hijri, 1447)
+            .Count(e => e.Id == "hijri-12-11-557yvv"));
+    }
+
     [Fact]
     public void NowruzHasBilingualTitlesAndIsAPublicHoliday()
     {
@@ -53,5 +86,20 @@ public sealed class HolidayCalendarTests
             .Concat(Enumerable.Range(1, 10).Select(day => new MonthDay(12, day)));
 
         Assert.Equal(expected, events.Select(e => e.Date));
+    }
+
+    private sealed class SingleYearAdapter(int supportedYear) : ICalendarAdapter
+    {
+        private readonly DotNetCalendarAdapter adapter = new();
+
+        public int FirstWeekdayOfMonth(CalendarType calendar, int year, int month) =>
+            adapter.FirstWeekdayOfMonth(calendar, CheckYear(year), month);
+
+        public int MonthLength(CalendarType calendar, int year, int month) =>
+            adapter.MonthLength(calendar, CheckYear(year), month);
+
+        private int CheckYear(int year) => year == supportedYear
+            ? year
+            : throw new ArgumentOutOfRangeException(nameof(year), year, "No calendar data for this year.");
     }
 }

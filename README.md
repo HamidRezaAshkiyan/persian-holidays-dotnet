@@ -44,7 +44,7 @@ var religious = calendar.GetYearEvents(
 - Dates and years are in the calendar you select. The library looks up events; it does not convert query dates between calendars.
 - Results include observances as well as holidays. Check `IsHolidayInIran` to distinguish them. `TrueHolidays: false` clears the flag; it does not filter records out.
 - Categories match any of the requested upstream values and are case-sensitive.
-- Without a year, weekday-based rules and Easter are omitted. Use `DotNetCalendarAdapter` for weekday-based rules with a year. Its Hijri calculations are arithmetic, not based on local moon sightings; supply an `ICalendarAdapter` if you need a different convention.
+- Without a year, weekday-based rules and Easter are omitted. A query with a year requires an adapter if a weekday-based rule could fall within its dates. The built-in `DotNetCalendarAdapter` uses arithmetic Hijri dates. Supply an `ICalendarAdapter` if you need a different convention.
 - With a year and an adapter, lookups use that adapter's month lengths to exclude dates such as day 30 in a 29-day Hijri month.
 - Multi-day events can produce one result per matching date with the same event ID. When a month boundary cannot be determined from the year or adapter, a multi-day result can stop at that boundary.
 
