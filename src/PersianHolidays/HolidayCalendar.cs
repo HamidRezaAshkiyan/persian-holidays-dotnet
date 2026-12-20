@@ -45,12 +45,12 @@ public sealed class HolidayCalendar
                 continue;
 
             IEnumerable<MonthDay> dates = entry.Rule is { } rule
-                ? HolidayRuleResolver.Resolve(rule, calendar, year, adapter)
+                ? HolidayRuleResolver.Resolve(rule, calendar, year, adapter, start, end)
                 : new[] { new MonthDay(entry.Month, entry.Day) };
 
             foreach (MonthDay date in dates)
             {
-                if (Compare(date, start) < 0 || Compare(date, end) > 0)
+                if (date.CompareTo(start) < 0 || date.CompareTo(end) > 0)
                     continue;
 
                 if (year is int queryYear && adapter is not null)
@@ -77,7 +77,4 @@ public sealed class HolidayCalendar
         if (value < 1 || value > max)
             throw new ArgumentOutOfRangeException(parameter, value, $"Must be between 1 and {max}.");
     }
-
-    private static int Compare(MonthDay left, MonthDay right) =>
-        (left.Month, left.Day).CompareTo((right.Month, right.Day));
 }

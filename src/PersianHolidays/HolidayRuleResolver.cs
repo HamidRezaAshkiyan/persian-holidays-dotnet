@@ -3,43 +3,105 @@ namespace PersianHolidays;
 internal static class HolidayRuleResolver
 {
     internal static IEnumerable<MonthDay> Resolve(
-        RelativeRule rule, CalendarType calendar, int? year, ICalendarAdapter? adapter)
+        RelativeRule rule, CalendarType calendar, int? year, ICalendarAdapter? adapter,
+        MonthDay start, MonthDay end)
     {
-        MonthDay[] ResolveCore() => (rule.Base == "fixed-date" ||
-            (IsWeekdayRule(rule) && (rule.DurationDays.HasValue || rule.OffsetDays != 0))
-            ? ResolveDateRange(rule, calendar, year, adapter)
+        bool weekday = IsWeekdayRule(rule);
+        bool isRange = rule.Base == "fixed-date" ||
+            (weekday && (rule.DurationDays.HasValue || rule.OffsetDays != 0));
+        if (weekday && year is null)
+            return Array.Empty<MonthDay>();
+
+        int endOffset = isRange ? GetRangeEndOffset(rule) : 0;
+        (int First, int Last) anchorOffsets = (0, 0);
+        if (year is int queryYear && (isRange || weekday))
+        {
+            var (earliest, latest) = AnchorBounds(rule, calendar);
+            if (isRange)
+            {
+                anchorOffsets = GetAnchorOffsets(calendar, queryYear, earliest, latest, endOffset, start, end);
+                if (anchorOffsets.First > anchorOffsets.Last)
+                    return Array.Empty<MonthDay>();
+            }
+            else if (latest.CompareTo(start) < 0 || earliest.CompareTo(end) > 0)
+            {
+                return Array.Empty<MonthDay>();
+            }
+        }
+
+        MonthDay[] ResolveCore() => (isRange
+            ? ResolveDateRange(rule, calendar, year, adapter, endOffset, anchorOffsets)
             : ResolveSingleRule(rule, calendar, year, adapter)).ToArray();
 
         // Custom adapters can expose changing calendar data. Only cache the stable built-in one.
         return adapter is DotNetCalendarAdapter builtIn && year is int y
-            ? HolidayRuleCache.GetOrAdd(builtIn, rule, calendar, y, ResolveCore)
+            ? HolidayRuleCache.GetOrAdd(builtIn, rule, calendar, y, anchorOffsets, ResolveCore)
             : ResolveCore();
     }
 
     private static bool IsWeekdayRule(RelativeRule rule) =>
         rule.Base is "nth-weekday-of-month" or "month-weekday" or "month-end";
 
-    private static IEnumerable<MonthDay> ResolveDateRange(
-        RelativeRule rule, CalendarType calendar, int? year, ICalendarAdapter? adapter)
+    private static int GetRangeEndOffset(RelativeRule rule)
     {
         if (rule.Base == "fixed-date" && rule.DurationDays is null)
             throw new InvalidDataException("A fixed-date range requires a duration.");
         int duration = rule.DurationDays ?? 1;
         if (duration is < 1 or > 366 || rule.OffsetDays is < 0 or > 366)
             throw new InvalidDataException("A date range requires a duration of 1–366 days and an offset of 0–366 days.");
-        if (IsWeekdayRule(rule) && year is null)
-            return Array.Empty<MonthDay>();
+        return rule.OffsetDays + duration - 1;
+    }
 
-        int endOffset = rule.OffsetDays + duration - 1;
-        // Even the shortest supported calendar year has at least 354 days.
-        int priorYears = year.HasValue ? (endOffset + 353) / 354 : 0;
+    private static (MonthDay Earliest, MonthDay Latest) AnchorBounds(RelativeRule rule, CalendarType calendar)
+    {
+        if (rule.Base == "fixed-date")
+        {
+            var anchor = new MonthDay(rule.Month, rule.Day);
+            return (anchor, anchor);
+        }
+
+        int occurrence = WeekdayOccurrence(rule);
+        if (occurrence >= 0)
+            return (new(rule.Month, 1 + 7 * occurrence), new(rule.Month, 7 + 7 * occurrence));
+
+        var (days, variable) = RangeMonthLength(calendar, null, rule.Month, null);
+        return (new(rule.Month, days - 6), new(rule.Month, variable ? days + 1 : days));
+    }
+
+    private static (int First, int Last) GetAnchorOffsets(
+        CalendarType calendar, int year, MonthDay earliest, MonthDay latest, int endOffset,
+        MonthDay start, MonthDay end)
+    {
+        if (year <= 0)
+            return (0, -1);
+
+        // Use the shortest possible months so the bounds work without asking the adapter for other years.
+        int first = earliest.CompareTo(end) > 0 ? 1 : 0;
+        int daysToStart = DayOfYearInShortestYear(calendar, start) - DayOfYearInShortestYear(calendar, latest);
+        int remainingDays = endOffset - daysToStart;
+        if (remainingDays < 0)
+            return (first, -1);
+
+        int shortestYear = DayOfYearInShortestYear(calendar, new(12, 31));
+        return (first, Math.Min(year - 1, remainingDays / shortestYear));
+    }
+
+    private static int DayOfYearInShortestYear(CalendarType calendar, MonthDay date)
+    {
+        int dayOfYear = Math.Min(date.Day, RangeMonthLength(calendar, null, date.Month, null).Days);
+        for (int month = 1; month < date.Month; month++)
+            dayOfYear += RangeMonthLength(calendar, null, month, null).Days;
+        return dayOfYear;
+    }
+
+    private static IEnumerable<MonthDay> ResolveDateRange(
+        RelativeRule rule, CalendarType calendar, int? year, ICalendarAdapter? adapter,
+        int endOffset, (int First, int Last) anchorOffsets)
+    {
         var dates = new HashSet<MonthDay>();
-        for (int previous = 0; previous <= priorYears; previous++)
+        for (int previous = anchorOffsets.First; previous <= anchorOffsets.Last; previous++)
         {
             int? currentYear = year - previous;
-            if (currentYear is <= 0)
-                break;
-
             var anchor = rule.Base == "fixed-date"
                 ? new MonthDay(rule.Month, rule.Day)
                 : Weekday(rule, calendar, currentYear!.Value, adapter);
@@ -129,18 +191,24 @@ internal static class HolidayRuleResolver
         int firstWeekday = adapter.FirstWeekdayOfMonth(calendar, year, rule.Month);
         int days = adapter.MonthLength(calendar, year, rule.Month);
         int firstMatch = 1 + (rule.Weekday - firstWeekday + 7) % 7;
-        int day = (rule.Base == "month-end" ? "last" : rule.Occurrence) switch
-        {
-            "last" => firstMatch + 7 * ((days - firstMatch) / 7),
-            "second" => firstMatch + 7,
-            "third" => firstMatch + 14,
-            "fourth" => firstMatch + 21,
-            _ => firstMatch
-        };
+        int occurrence = WeekdayOccurrence(rule);
+        int day = occurrence < 0
+            ? firstMatch + 7 * ((days - firstMatch) / 7)
+            : firstMatch + 7 * occurrence;
         if (day > days)
             throw new InvalidOperationException($"Rule '{rule.Base}' has no matching weekday occurrence.");
         return new(rule.Month, day);
     }
+
+    private static int WeekdayOccurrence(RelativeRule rule) =>
+        (rule.Base == "month-end" ? "last" : rule.Occurrence) switch
+        {
+            "last" => -1,
+            "second" => 1,
+            "third" => 2,
+            "fourth" => 3,
+            _ => 0
+        };
 
     private static MonthDay Easter(int year, int offset)
     {
