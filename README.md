@@ -1,6 +1,6 @@
 # PersianHolidays for .NET
 
-**PersianHolidays** is a .NET library for looking up holidays and observances in the Jalali (Persian), Gregorian, and Hijri calendars. It embeds 712 event definitions with Persian and English titles, categories, and a flag for Iranian public holidays. The data ships with the library, so lookups work offline.
+**PersianHolidays** is a .NET library for looking up holidays and observances in the Jalali (Persian), Gregorian, and Hijri calendars. It embeds 707 event definitions with Persian and English titles, categories, and a flag for Iranian public holidays. The data ships with the library, so lookups work offline.
 
 ## Install
 
@@ -49,7 +49,9 @@ var religious = calendar.GetYearEvents(
 
 ## Credits and license
 
-The .NET port and NuGet package were created by [Hamid Reza Ashkiyan](https://github.com/HamidRezaAshkiyan). The original engine and event dataset are from [Karfekr’s persian-holidays project](https://github.com/karfekr/persian-holidays). This port is synced through [upstream commit `38d3e78`](https://github.com/karfekr/persian-holidays/commit/38d3e78c0a46fa2d30a50670f1f16ff1c8d1b94a) (npm version 1.8.2). See the [MIT license](https://github.com/HamidRezaAshkiyan/persian-holidays-dotnet/blob/main/LICENSE).
+The .NET port and NuGet package were created by [Hamid Reza Ashkiyan](https://github.com/HamidRezaAshkiyan). The original engine and event dataset are from [Karfekr’s persian-holidays project](https://github.com/karfekr/persian-holidays). This port vendors the compiled JSON from [upstream 2.0.0 (d9b2ee3)](https://github.com/karfekr/persian-holidays/tree/d9b2ee35489217ca939ce91d9f3e80b4801f4b1a/src/data). The embedded files are reformatted for review, with the same JSON content. See the [MIT license](https://github.com/HamidRezaAshkiyan/persian-holidays-dotnet/blob/main/LICENSE).
+
+Upstream 2.0.0 consolidated several multi-day observances. For example, all four days of Nowruz now share the first day's event ID instead of having separate IDs. If you store event IDs, review this change before upgrading.
 
 ## Build from source
 

@@ -12,7 +12,7 @@ public sealed class HolidayCalendarTests
         var holiday = Assert.Single(calendar.GetEvents(CalendarType.Jalali, 1, 1),
             e => e.Id == "jalali-01-01-3imwl2");
 
-        Assert.Equal("آغاز نوروز", holiday.Title.Fa);
+        Assert.Equal("نوروز", holiday.Title.Fa);
         Assert.Equal("Nowruz (Persian New Year)", holiday.Title.En);
         Assert.Equal(new MonthDay(1, 1), holiday.Date);
         Assert.True(holiday.IsHolidayInIran);

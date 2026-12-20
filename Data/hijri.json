@@ -66,7 +66,7 @@
     "month": 1,
     "day": 12,
     "title": {
-      "fa": "شهادت امام سجاد(ع)",
+      "fa": "شهادت امام سجاد (ع)",
       "en": "Martyrdom of Imam al-Sajjad"
     },
     "categories": [
@@ -81,8 +81,8 @@
     "month": 1,
     "day": 25,
     "title": {
-      "fa": "شهادت امام سجاد(ع) به روایتی",
-      "en": "Martyrdom of Imam al-Sajjad(according to a narration)"
+      "fa": "شهادت امام سجاد (ع) به روایتی",
+      "en": "Martyrdom of Imam al-Sajjad (according to a narration)"
     },
     "categories": [
       "shia",
@@ -96,8 +96,8 @@
     "month": 2,
     "day": 3,
     "title": {
-      "fa": "ولادت امام محمد باقر(ع) به روایتی",
-      "en": "Birth of Imam Muhammad al-Baqir(according to a narration)"
+      "fa": "ولادت امام محمد باقر (ع) به روایتی",
+      "en": "Birth of Imam Muhammad al-Baqir (according to a narration)"
     },
     "categories": [
       "shia",
@@ -111,8 +111,8 @@
     "month": 2,
     "day": 7,
     "title": {
-      "fa": "شهادت امام حسن(ع) به روایتی",
-      "en": "Martyrdom of Imam Hasan(according to a narration)"
+      "fa": "شهادت امام حسن (ع) به روایتی",
+      "en": "Martyrdom of Imam Hasan (according to a narration)"
     },
     "categories": [
       "shia",
@@ -170,8 +170,8 @@
     "month": 2,
     "day": 28,
     "title": {
-      "fa": "رحلت پیامبر(ص)",
-      "en": "Passing of Prophet Muhammad"
+      "fa": "رحلت پیامبر (ص) به باور اهل تشیع",
+      "en": "Passing of Prophet Muhammad (Shia tradition)"
     },
     "categories": [
       "shia",
@@ -186,8 +186,8 @@
     "month": 2,
     "day": 28,
     "title": {
-      "fa": "رحلت پیامبر(ص) اهل تسنن",
-      "en": "Passing of Prophet Muhammad"
+      "fa": "رحلت پیامبر (ص) به باور اهل تسنن",
+      "en": "Passing of Prophet Muhammad (Sunni tradition)"
     },
     "categories": [
       "sunni",
@@ -201,7 +201,7 @@
     "month": 2,
     "day": 28,
     "title": {
-      "fa": "شهادت امام حسن(ع)",
+      "fa": "شهادت امام حسن (ع)",
       "en": "Martyrdom of Imam Hasan"
     },
     "categories": [
@@ -217,7 +217,7 @@
     "month": 2,
     "day": 30,
     "title": {
-      "fa": "شهادت امام رضا(ع)",
+      "fa": "شهادت امام رضا (ع)",
       "en": "Martyrdom of Imam Reza"
     },
     "categories": [
@@ -233,7 +233,7 @@
     "month": 3,
     "day": 1,
     "title": {
-      "fa": "هجرت پیامبر(ص) از مکه به مدینه",
+      "fa": "هجرت پیامبر (ص) از مکه به مدینه",
       "en": "Hijra of Prophet Muhammad from Mecca to Medina"
     },
     "categories": [
@@ -249,7 +249,7 @@
     "month": 3,
     "day": 8,
     "title": {
-      "fa": "شهادت امام حسن عسکری(ع) و آغاز امامت حضرت مهدی(عج)",
+      "fa": "شهادت امام حسن عسکری (ع) و آغاز امامت حضرت مهدی (عج)",
       "en": "Martyrdom of Imam Hasan al-Askari & Start of Imamate of Imam Mahdi"
     },
     "categories": [
@@ -281,29 +281,12 @@
     "month": 3,
     "day": 12,
     "title": {
-      "fa": "ولادت پیامبر(ص) به باور اهل تسنن",
-      "en": "Birth of Prophet Muhammad"
+      "fa": "ولادت پیامبر (ص) به باور اهل تسنن",
+      "en": "Birth of Prophet Muhammad (Sunni tradition)"
     },
     "categories": [
       "sunni",
       "religious"
-    ],
-    "isHolidayInIran": false
-  },
-  {
-    "id": "hijri-03-12-k2rdhs",
-    "type": "fixed",
-    "month": 3,
-    "day": 12,
-    "title": {
-      "fa": "آغاز هفته‌ی وحدت",
-      "en": "Start of Unity Week"
-    },
-    "categories": [
-      "shia",
-      "religious",
-      "sunni",
-      "government"
     ],
     "isHolidayInIran": false
   },
@@ -343,7 +326,7 @@
     "month": 3,
     "day": 16,
     "title": {
-      "fa": "ورود اهل بیت امام حسین(ع) به شام",
+      "fa": "ورود اهل بیت امام حسین (ع) به شام",
       "en": "Entry of Ahl al-Bayt of Imam Husayn into Syria"
     },
     "categories": [
@@ -374,8 +357,8 @@
     "month": 3,
     "day": 17,
     "title": {
-      "fa": "ولادت پیامبر(ص) به باور اهل تشیع",
-      "en": "Birth of Prophet Muhammad"
+      "fa": "ولادت پیامبر (ص) به باور اهل تشیع",
+      "en": "Birth of Prophet Muhammad (Shia tradition)"
     },
     "categories": [
       "shia",
@@ -404,7 +387,7 @@
     "month": 3,
     "day": 17,
     "title": {
-      "fa": "ولادت امام صادق(ع)",
+      "fa": "ولادت امام صادق (ع)",
       "en": "Birth of Imam al-Sadiq"
     },
     "categories": [
@@ -434,7 +417,7 @@
     "month": 3,
     "day": 23,
     "title": {
-      "fa": "ورود حضرت معصومه(س) به قم",
+      "fa": "ورود حضرت معصومه (س) به قم",
       "en": "Arrival of Hazrat Masoumeh to Qom"
     },
     "categories": [
@@ -449,7 +432,7 @@
     "month": 3,
     "day": 26,
     "title": {
-      "fa": "صلح امام حسن(ع)",
+      "fa": "صلح امام حسن (ع)",
       "en": "Peace Treaty of Imam Hasan"
     },
     "categories": [
@@ -464,7 +447,7 @@
     "month": 4,
     "day": 3,
     "title": {
-      "fa": "سفر امام حسن(ع) به جرجان",
+      "fa": "سفر امام حسن (ع) به جرجان",
       "en": "Journey of Imam Hasan to Jurjan"
     },
     "categories": [
@@ -479,7 +462,7 @@
     "month": 4,
     "day": 4,
     "title": {
-      "fa": "ولادت شاه عبدالعظیم حسنی(ع)",
+      "fa": "ولادت شاه عبدالعظیم حسنی (ع)",
       "en": "Birth of Shah Abdul-Azim al-Hasani"
     },
     "categories": [
@@ -494,7 +477,7 @@
     "month": 4,
     "day": 8,
     "title": {
-      "fa": "ولادت امام حسن عسکری(ع)",
+      "fa": "ولادت امام حسن عسکری (ع)",
       "en": "Birth of Imam Hasan al-Askari"
     },
     "categories": [
@@ -509,8 +492,8 @@
     "month": 4,
     "day": 8,
     "title": {
-      "fa": "شهادت حضرت فاطمه‌ی زهرا(س) به روایتی",
-      "en": "Martyrdom of Hazrat Fatimah(according to a narration)"
+      "fa": "شهادت حضرت فاطمه‌ی زهرا (س) به روایتی",
+      "en": "Martyrdom of Hazrat Fatimah (according to a narration)"
     },
     "categories": [
       "shia",
@@ -524,7 +507,7 @@
     "month": 4,
     "day": 10,
     "title": {
-      "fa": "وفات حضرت معصومه(س)",
+      "fa": "وفات حضرت معصومه (س)",
       "en": "Passing of Hazrat Masoumeh"
     },
     "categories": [
@@ -539,7 +522,7 @@
     "month": 5,
     "day": 5,
     "title": {
-      "fa": "ولادت حضرت زینب(س)",
+      "fa": "ولادت حضرت زینب (س)",
       "en": "Birth of Hazrat Zainab"
     },
     "categories": [
@@ -583,8 +566,8 @@
     "month": 5,
     "day": 13,
     "title": {
-      "fa": "شهادت حضرت فاطمه‌ی زهرا(س) به روایتی",
-      "en": "Martyrdom of Hazrat Fatimah(according to a narration)"
+      "fa": "شهادت حضرت فاطمه‌ی زهرا (س) به روایتی",
+      "en": "Martyrdom of Hazrat Fatimah (according to a narration)"
     },
     "categories": [
       "shia",
@@ -598,7 +581,7 @@
     "month": 6,
     "day": 3,
     "title": {
-      "fa": "شهادت حضرت فاطمه‌ی زهرا(س)",
+      "fa": "شهادت حضرت فاطمه‌ی زهرا (س)",
       "en": "Martyrdom of Hazrat Fatimah"
     },
     "categories": [
@@ -629,7 +612,7 @@
     "month": 6,
     "day": 13,
     "title": {
-      "fa": "سالروز وفات حضرت ام‌البنین(س)",
+      "fa": "سالروز وفات حضرت ام‌البنین (س)",
       "en": "Anniversary of Passing of Hazrat Umm al-Banin"
     },
     "categories": [
@@ -658,7 +641,7 @@
     "month": 6,
     "day": 20,
     "title": {
-      "fa": "ولادت حضرت فاطمه‌ی زهرا(س)",
+      "fa": "ولادت حضرت فاطمه‌ی زهرا (س)",
       "en": "Birth of Hazrat Fatimah"
     },
     "categories": [
@@ -688,7 +671,7 @@
     "month": 6,
     "day": 21,
     "title": {
-      "fa": "ولادت حضرت ام‌کلثوم(س)",
+      "fa": "ولادت حضرت ام‌کلثوم (س)",
       "en": "Birth of Hazrat Umm Kulthum"
     },
     "categories": [
@@ -717,7 +700,7 @@
     "month": 7,
     "day": 1,
     "title": {
-      "fa": "ولادت امام باقر(ع)",
+      "fa": "ولادت امام باقر (ع)",
       "en": "Birth of Imam al-Baqir"
     },
     "categories": [
@@ -732,7 +715,7 @@
     "month": 7,
     "day": 3,
     "title": {
-      "fa": "شهادت امام هادی(ع)",
+      "fa": "شهادت امام هادی (ع)",
       "en": "Martyrdom of Imam al-Hadi"
     },
     "categories": [
@@ -747,7 +730,7 @@
     "month": 7,
     "day": 9,
     "title": {
-      "fa": "ولادت حضرت علی اصغر(ع)",
+      "fa": "ولادت حضرت علی اصغر (ع)",
       "en": "Birth of Hazrat Ali Asghar"
     },
     "categories": [
@@ -762,7 +745,7 @@
     "month": 7,
     "day": 10,
     "title": {
-      "fa": "ولادت امام جواد(ع)",
+      "fa": "ولادت امام جواد (ع)",
       "en": "Birth of Imam Javad"
     },
     "categories": [
@@ -791,7 +774,7 @@
     "month": 7,
     "day": 13,
     "title": {
-      "fa": "ولادت امام علی(ع)",
+      "fa": "ولادت امام علی (ع)",
       "en": "Birth of Imam Ali"
     },
     "categories": [
@@ -821,7 +804,7 @@
     "month": 7,
     "day": 15,
     "title": {
-      "fa": "وفات حضرت زینب(س)",
+      "fa": "وفات حضرت زینب (س)",
       "en": "Passing of Hazrat Zainab"
     },
     "categories": [
@@ -836,7 +819,7 @@
     "month": 7,
     "day": 15,
     "title": {
-      "fa": "تغییر قبله‌ی مسلمین از بیت‌المقدس به مکه‌ی",
+      "fa": "تغییر قبله‌ی مسلمین از بیت‌المقدس به مکه",
       "en": "Change of Qibla from Jerusalem to Mecca"
     },
     "categories": [
@@ -866,7 +849,7 @@
     "month": 7,
     "day": 23,
     "title": {
-      "fa": "مجروح شدن امام حسن(ع) در ساباط مدائن",
+      "fa": "مجروح شدن امام حسن (ع) در ساباط مدائن",
       "en": "Injury of Imam Hasan in Sabat Mada'in"
     },
     "categories": [
@@ -881,7 +864,7 @@
     "month": 7,
     "day": 23,
     "title": {
-      "fa": "مسموم شدن امام کاظم(ع)",
+      "fa": "مسموم شدن امام کاظم (ع)",
       "en": "Poisoning of Imam al-Kadhim"
     },
     "categories": [
@@ -896,7 +879,7 @@
     "month": 7,
     "day": 24,
     "title": {
-      "fa": "فتح خیبر توسط امام علی(ع)",
+      "fa": "فتح خیبر توسط امام علی (ع)",
       "en": "Conquest of Khyber by Imam Ali"
     },
     "categories": [
@@ -911,7 +894,7 @@
     "month": 7,
     "day": 25,
     "title": {
-      "fa": "شهادت امام کاظم(ع)",
+      "fa": "شهادت امام کاظم (ع)",
       "en": "Martyrdom of Imam al-Kadhim"
     },
     "categories": [
@@ -926,7 +909,7 @@
     "month": 7,
     "day": 27,
     "title": {
-      "fa": "مبعث پیامبر(ص)، شب معراج",
+      "fa": "مبعث پیامبر (ص)، شب معراج",
       "en": "Mab'ath of Prophet Muhammad, Isra and Mi'raj"
     },
     "categories": [
@@ -943,7 +926,7 @@
     "month": 8,
     "day": 3,
     "title": {
-      "fa": "ولادت امام حسین(ع)",
+      "fa": "ولادت امام حسین (ع)",
       "en": "Birth of Imam Husayn"
     },
     "categories": [
@@ -972,7 +955,7 @@
     "month": 8,
     "day": 4,
     "title": {
-      "fa": "ولادت حضرت ابوالفضل(ع)",
+      "fa": "ولادت حضرت ابوالفضل (ع)",
       "en": "Birth of Hazrat Abolfazl"
     },
     "categories": [
@@ -1001,7 +984,7 @@
     "month": 8,
     "day": 5,
     "title": {
-      "fa": "ولادت امام سجاد(ع)",
+      "fa": "ولادت امام سجاد (ع)",
       "en": "Birth of Imam al-Sajjad"
     },
     "categories": [
@@ -1016,7 +999,7 @@
     "month": 8,
     "day": 11,
     "title": {
-      "fa": "ولادت حضرت علی اکبر(ع)",
+      "fa": "ولادت حضرت علی اکبر (ع)",
       "en": "Birth of Hazrat Ali Akbar"
     },
     "categories": [
@@ -1045,7 +1028,7 @@
     "month": 8,
     "day": 15,
     "title": {
-      "fa": "ولادت حضرت مهدی(عج)",
+      "fa": "ولادت حضرت مهدی (عج)",
       "en": "Birth of Imam Mahdi"
     },
     "categories": [
@@ -1076,7 +1059,7 @@
     "month": 8,
     "day": 15,
     "title": {
-      "fa": "روز سربازان گمنام امام زمان(عج)",
+      "fa": "روز سربازان گمنام امام زمان (عج)",
       "en": "Day of the Hidden Soldiers of Imam Zaman"
     },
     "categories": [
@@ -1091,8 +1074,8 @@
     "month": 8,
     "day": 15,
     "title": {
-      "fa": "شب برائت(نیمه شعبان)",
-      "en": "Laylat al-Bara'at(Mid-Sha'ban)"
+      "fa": "شب برائت (نیمه شعبان)",
+      "en": "Laylat al-Bara'at (Mid-Sha'ban)"
     },
     "categories": [
       "sunni",
@@ -1121,7 +1104,7 @@
     "month": 9,
     "day": 10,
     "title": {
-      "fa": "وفات حضرت خدیجه(س)",
+      "fa": "وفات حضرت خدیجه (س)",
       "en": "Passing of Hazrat Khadijah"
     },
     "categories": [
@@ -1136,7 +1119,7 @@
     "month": 9,
     "day": 15,
     "title": {
-      "fa": "ولادت امام حسن مجتبی(ع)",
+      "fa": "ولادت امام حسن مجتبی (ع)",
       "en": "Birth of Imam Hasan al-Mujtaba"
     },
     "categories": [
@@ -1166,7 +1149,7 @@
     "month": 9,
     "day": 19,
     "title": {
-      "fa": "ضربت خوردن امام علی(ع)",
+      "fa": "ضربت خوردن امام علی (ع)",
       "en": "Assassination Attempt on Imam Ali"
     },
     "categories": [
@@ -1196,7 +1179,7 @@
     "month": 9,
     "day": 21,
     "title": {
-      "fa": "شهادت امام علی(ع)",
+      "fa": "شهادت امام علی (ع)",
       "en": "Martyrdom of Imam Ali"
     },
     "categories": [
@@ -1269,6 +1252,23 @@
     "isHolidayInIran": true
   },
   {
+    "id": "hijri-10-02-2shawwal",
+    "type": "fixed",
+    "month": 10,
+    "day": 2,
+    "title": {
+      "fa": "تعطیل به مناسبت عید سعید فطر",
+      "en": "Second Day of the Eid al-Fitr Holiday"
+    },
+    "categories": [
+      "shia",
+      "sunni",
+      "religious",
+      "government"
+    ],
+    "isHolidayInIran": true
+  },
+  {
     "id": "hijri-10-17-13k3j8t",
     "type": "fixed",
     "month": 10,
@@ -1288,7 +1288,7 @@
     "month": 10,
     "day": 25,
     "title": {
-      "fa": "شهادت امام صادق(ع)",
+      "fa": "شهادت امام صادق (ع)",
       "en": "Martyrdom of Imam al-Sadiq"
     },
     "categories": [
@@ -1304,7 +1304,7 @@
     "month": 11,
     "day": 1,
     "title": {
-      "fa": "ولادت حضرت معصومه(س)",
+      "fa": "ولادت حضرت معصومه (س)",
       "en": "Birth of Hazrat Masoumeh"
     },
     "categories": [
@@ -1348,7 +1348,7 @@
     "month": 11,
     "day": 5,
     "title": {
-      "fa": "روز بزرگداشت امام کاظم(ع)",
+      "fa": "روز بزرگداشت امام کاظم (ع)",
       "en": "Commemoration of Imam al-Kadhim"
     },
     "categories": [
@@ -1363,7 +1363,7 @@
     "month": 11,
     "day": 6,
     "title": {
-      "fa": "روز بزرگداشت حضرت شاهچراغ(ع)",
+      "fa": "روز بزرگداشت حضرت شاهچراغ (ع)",
       "en": "Commemoration of Hazrat Shah Cheragh"
     },
     "categories": [
@@ -1378,7 +1378,7 @@
     "month": 11,
     "day": 11,
     "title": {
-      "fa": "ولادت امام رضا(ع)",
+      "fa": "ولادت امام رضا (ع)",
       "en": "Birth of Imam Reza"
     },
     "categories": [
@@ -1393,7 +1393,7 @@
     "month": 11,
     "day": 30,
     "title": {
-      "fa": "شهادت امام جواد(ع)",
+      "fa": "شهادت امام جواد (ع)",
       "en": "Martyrdom of Imam Javad"
     },
     "categories": [
@@ -1408,7 +1408,7 @@
     "month": 12,
     "day": 1,
     "title": {
-      "fa": "سالروز ازدواج امام علی(ع) و حضرت فاطمه(س)",
+      "fa": "سالروز ازدواج امام علی (ع) و حضرت فاطمه (س)",
       "en": "Anniversary of Marriage of Imam Ali & Hazrat Fatimah"
     },
     "categories": [
@@ -1437,7 +1437,7 @@
     "month": 12,
     "day": 7,
     "title": {
-      "fa": "شهادت امام باقر(ع)",
+      "fa": "شهادت امام باقر (ع)",
       "en": "Martyrdom of Imam al-Baqir"
     },
     "categories": [
@@ -1473,70 +1473,11 @@
     },
     "categories": [
       "shia",
+      "sunni",
       "religious",
       "government"
     ],
     "isHolidayInIran": true
-  },
-  {
-    "id": "hijri-12-10-nl0az9",
-    "type": "fixed",
-    "month": 12,
-    "day": 10,
-    "title": {
-      "fa": "عید سعید قربان",
-      "en": "Eid al-Adha"
-    },
-    "categories": [
-      "sunni",
-      "religious"
-    ],
-    "isHolidayInIran": false
-  },
-  {
-    "id": "hijri-12-11-557yvv",
-    "type": "fixed",
-    "month": 12,
-    "day": 11,
-    "title": {
-      "fa": "روزهای تشریق",
-      "en": "Days of Tashriq"
-    },
-    "categories": [
-      "sunni",
-      "religious"
-    ],
-    "isHolidayInIran": false
-  },
-  {
-    "id": "hijri-12-12-1xexi2j",
-    "type": "fixed",
-    "month": 12,
-    "day": 12,
-    "title": {
-      "fa": "روزهای تشریق",
-      "en": "Days of Tashriq"
-    },
-    "categories": [
-      "sunni",
-      "religious"
-    ],
-    "isHolidayInIran": false
-  },
-  {
-    "id": "hijri-12-13-1qniza3",
-    "type": "fixed",
-    "month": 12,
-    "day": 13,
-    "title": {
-      "fa": "روزهای تشریق",
-      "en": "Days of Tashriq"
-    },
-    "categories": [
-      "sunni",
-      "religious"
-    ],
-    "isHolidayInIran": false
   },
   {
     "id": "hijri-12-15-4q0rrs",
@@ -1544,7 +1485,7 @@
     "month": 12,
     "day": 15,
     "title": {
-      "fa": "ولادت امام هادی(ع)",
+      "fa": "ولادت امام هادی (ع)",
       "en": "Birth of Imam al-Hadi"
     },
     "categories": [
@@ -1575,7 +1516,7 @@
     "month": 12,
     "day": 20,
     "title": {
-      "fa": "ولادت امام کاظم(ع)",
+      "fa": "ولادت امام کاظم (ع)",
       "en": "Birth of Imam al-Kadhim"
     },
     "categories": [
@@ -1590,7 +1531,7 @@
     "month": 12,
     "day": 24,
     "title": {
-      "fa": "روز مباهله‌ی پیامبر(ص)",
+      "fa": "روز مباهله‌ی پیامبر (ص)",
       "en": "Day of Mubahala of Prophet Muhammad"
     },
     "categories": [
@@ -1610,6 +1551,46 @@
     },
     "categories": [
       "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-03-12-k2rdhs",
+    "type": "relative",
+    "rule": {
+      "base": "fixed-date",
+      "month": 3,
+      "day": 12,
+      "durationDays": 6
+    },
+    "title": {
+      "fa": "هفته‌ی وحدت",
+      "en": "Unity Week"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "sunni",
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-12-11-557yvv",
+    "type": "relative",
+    "rule": {
+      "base": "fixed-date",
+      "month": 12,
+      "day": 11,
+      "durationDays": 3
+    },
+    "title": {
+      "fa": "روزهای تشریق",
+      "en": "Days of Tashriq"
+    },
+    "categories": [
+      "sunni",
+      "religious"
     ],
     "isHolidayInIran": false
   },

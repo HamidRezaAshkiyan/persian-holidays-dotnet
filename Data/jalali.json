@@ -1,42 +1,12 @@
 [
   {
-    "id": "jalali-01-01-3imwl2",
-    "type": "fixed",
-    "month": 1,
-    "day": 1,
-    "title": {
-      "fa": "آغاز نوروز",
-      "en": "Nowruz (Persian New Year)"
-    },
-    "categories": [
-      "government",
-      "ancient"
-    ],
-    "isHolidayInIran": true
-  },
-  {
-    "id": "jalali-01-02-19ogomy",
-    "type": "fixed",
-    "month": 1,
-    "day": 2,
-    "title": {
-      "fa": "نوروز",
-      "en": "Nowruz"
-    },
-    "categories": [
-      "government",
-      "ancient"
-    ],
-    "isHolidayInIran": true
-  },
-  {
     "id": "jalali-01-02-1ml0mw4",
     "type": "fixed",
     "month": 1,
     "day": 2,
     "title": {
       "fa": "هجوم به مدرسه‌ی فیضیه‌ی قم",
-      "en": "Attack on Feyziyeh School(Qom)"
+      "en": "Attack on Feyziyeh School (Qom)"
     },
     "categories": [
       "historical"
@@ -56,36 +26,6 @@
       "historical"
     ],
     "isHolidayInIran": false
-  },
-  {
-    "id": "jalali-01-03-16fgpuk",
-    "type": "fixed",
-    "month": 1,
-    "day": 3,
-    "title": {
-      "fa": "نوروز",
-      "en": "Nowruz"
-    },
-    "categories": [
-      "government",
-      "ancient"
-    ],
-    "isHolidayInIran": true
-  },
-  {
-    "id": "jalali-01-04-136gr24",
-    "type": "fixed",
-    "month": 1,
-    "day": 4,
-    "title": {
-      "fa": "نوروز",
-      "en": "Nowruz"
-    },
-    "categories": [
-      "government",
-      "ancient"
-    ],
-    "isHolidayInIran": true
   },
   {
     "id": "jalali-01-06-uogerua",
@@ -920,7 +860,7 @@
     "month": 3,
     "day": 14,
     "title": {
-      "fa": "رحلت امام خمینی(ره)",
+      "fa": "رحلت امام خمینی (ره)",
       "en": "Passing of Imam Khomeini"
     },
     "categories": [
@@ -970,7 +910,7 @@
     "categories": [
       "historical"
     ],
-    "isHolidayInIran": true
+    "isHolidayInIran": false
   },
   {
     "id": "jalali-03-23-piqu978",
@@ -984,7 +924,7 @@
     "categories": [
       "government"
     ],
-    "isHolidayInIran": true
+    "isHolidayInIran": false
   },
   {
     "id": "jalali-03-25-s7b3hf",
@@ -1525,7 +1465,7 @@
     "day": 7,
     "title": {
       "fa": "امردادگان",
-      "en": "AMordadegan"
+      "en": "Amordadegan"
     },
     "categories": [
       "ancient"
@@ -1855,20 +1795,6 @@
     "isHolidayInIran": false
   },
   {
-    "id": "jalali-06-02-1r2ae0f",
-    "type": "fixed",
-    "month": 6,
-    "day": 2,
-    "title": {
-      "fa": "آغاز هفته‌ی دولت",
-      "en": "Beginning of Government Week"
-    },
-    "categories": [
-      "government"
-    ],
-    "isHolidayInIran": false
-  },
-  {
     "id": "jalali-06-02-30klm2",
     "type": "fixed",
     "month": 6,
@@ -1945,7 +1871,7 @@
     "day": 4,
     "title": {
       "fa": "زادروز داراب",
-      "en": "Shahrivaregan"
+      "en": "Birthday of Darab"
     },
     "categories": [
       "ancient"
@@ -2800,7 +2726,7 @@
     "day": 13,
     "title": {
       "fa": "روز دانش‌آموز",
-      "en": "Student Day"
+      "en": "School Student Day"
     },
     "categories": [
       "government"
@@ -3164,7 +3090,7 @@
     "day": 12,
     "title": {
       "fa": "تصویب قانون اساسی جمهوری اسلامی ایران",
-      "en": "Constitution of the Islamic Republic of Iran Day"
+      "en": "Adoption of the Constitution of the Islamic Republic of Iran"
     },
     "categories": [
       "historical"
@@ -3178,7 +3104,7 @@
     "day": 12,
     "title": {
       "fa": "روز قانون اساسی جمهوری اسلامی ایران",
-      "en": "Constitution of the Islamic Republic of Iran Day"
+      "en": "Constitution Day of the Islamic Republic of Iran"
     },
     "categories": [
       "government"
@@ -3220,7 +3146,7 @@
     "day": 16,
     "title": {
       "fa": "روز دانشجو",
-      "en": "Student Day"
+      "en": "University Student Day"
     },
     "categories": [
       "government"
@@ -3248,7 +3174,7 @@
     "day": 19,
     "title": {
       "fa": "تشکیل شورای عالی انقلاب فرهنگی",
-      "en": "Formation of Supreme Council of official Revolution"
+      "en": "Formation of the Supreme Council of the Cultural Revolution"
     },
     "categories": [
       "historical"
@@ -3304,7 +3230,7 @@
     "day": 27,
     "title": {
       "fa": "شهادت آیت‌الله دکتر محمد مفتح",
-      "en": "Martyrdom of Ayatollah Dr. Mohammad مفتح"
+      "en": "Martyrdom of Ayatollah Dr. Mohammad Mofatteh"
     },
     "categories": [
       "historical"
@@ -3506,7 +3432,7 @@
     "categories": [
       "historical"
     ],
-    "isHolidayInIran": true
+    "isHolidayInIran": false
   },
   {
     "id": "jalali-10-09-pig9dd",
@@ -3515,12 +3441,12 @@
     "day": 9,
     "title": {
       "fa": "روز بصیرت و میثاق امت با ولایت",
-      "en": "Dey be Azar"
+      "en": "Day of Insight and the Nation's Pledge of Allegiance to the Leadership"
     },
     "categories": [
       "government"
     ],
-    "isHolidayInIran": true
+    "isHolidayInIran": false
   },
   {
     "id": "jalali-10-13-6nhp8a",
@@ -3757,20 +3683,6 @@
     },
     "categories": [
       "historical"
-    ],
-    "isHolidayInIran": false
-  },
-  {
-    "id": "jalali-11-12-1vjaf00",
-    "type": "fixed",
-    "month": 11,
-    "day": 12,
-    "title": {
-      "fa": "آغاز دهه‌ی فجر",
-      "en": "Start of Fajr Days"
-    },
-    "categories": [
-      "government"
     ],
     "isHolidayInIran": false
   },
@@ -4062,7 +3974,7 @@
     "day": 18,
     "title": {
       "fa": "تاسیس کانون‌های فرهنگی و هنری مساجد کشور",
-      "en": "Establishment of Mosque official Centers"
+      "en": "Establishment of Cultural and Artistic Centers in Iran's Mosques"
     },
     "categories": [
       "historical"
@@ -4266,17 +4178,36 @@
     "isHolidayInIran": true
   },
   {
-    "id": "jalali-last-wednesday",
+    "id": "jalali-01-01-3imwl2",
     "type": "relative",
     "rule": {
-      "base": "nth-weekday-of-month",
-      "month": 12,
-      "weekday": 3,
-      "occurrence": "last"
+      "base": "fixed-date",
+      "month": 1,
+      "day": 1,
+      "durationDays": 4
     },
     "title": {
-      "fa": "چهارشنبه‌سوری",
-      "en": "Chaharshanbe Suri(Fire Wednesday)"
+      "fa": "نوروز",
+      "en": "Nowruz (Persian New Year)"
+    },
+    "categories": [
+      "government",
+      "ancient"
+    ],
+    "isHolidayInIran": true
+  },
+  {
+    "id": "jalali-06-02-1r2ae0f",
+    "type": "relative",
+    "rule": {
+      "base": "fixed-date",
+      "month": 6,
+      "day": 2,
+      "durationDays": 7
+    },
+    "title": {
+      "fa": "هفته‌ی دولت",
+      "en": "Government Week"
     },
     "categories": [
       "government"
@@ -4299,6 +4230,42 @@
     "categories": [
       "government",
       "historical"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "jalali-11-12-1vjaf00",
+    "type": "relative",
+    "rule": {
+      "base": "fixed-date",
+      "month": 11,
+      "day": 12,
+      "durationDays": 11
+    },
+    "title": {
+      "fa": "دهه‌ی فجر",
+      "en": "Fajr Days"
+    },
+    "categories": [
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "jalali-last-wednesday",
+    "type": "relative",
+    "rule": {
+      "base": "nth-weekday-of-month",
+      "month": 12,
+      "weekday": 3,
+      "occurrence": "last"
+    },
+    "title": {
+      "fa": "چهارشنبه‌سوری",
+      "en": "Chaharshanbe Suri (Fire Wednesday)"
+    },
+    "categories": [
+      "government"
     ],
     "isHolidayInIran": false
   }

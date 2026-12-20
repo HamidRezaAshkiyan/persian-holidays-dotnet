@@ -5,22 +5,32 @@ internal static class HolidayRuleResolver
     internal static IEnumerable<MonthDay> Resolve(
         RelativeRule rule, CalendarType calendar, int? year, ICalendarAdapter? adapter)
     {
-        return rule.Base == "fixed-date" || rule.DurationDays.HasValue
+        MonthDay[] ResolveCore() => (rule.Base == "fixed-date" ||
+            (IsWeekdayRule(rule) && (rule.DurationDays.HasValue || rule.OffsetDays != 0))
             ? ResolveDateRange(rule, calendar, year, adapter)
-            : ResolveSingleRule(rule, calendar, year, adapter);
+            : ResolveSingleRule(rule, calendar, year, adapter)).ToArray();
+
+        // Custom adapters can expose changing calendar data. Only cache the stable built-in one.
+        return adapter is DotNetCalendarAdapter builtIn && year is int y
+            ? HolidayRuleCache.GetOrAdd(builtIn, rule, calendar, y, ResolveCore)
+            : ResolveCore();
     }
+
+    private static bool IsWeekdayRule(RelativeRule rule) =>
+        rule.Base is "nth-weekday-of-month" or "month-weekday" or "month-end";
 
     private static IEnumerable<MonthDay> ResolveDateRange(
         RelativeRule rule, CalendarType calendar, int? year, ICalendarAdapter? adapter)
     {
-        if (rule.DurationDays is not (>= 1 and <= 366) || rule.OffsetDays is < 0 or > 366)
+        if (rule.Base == "fixed-date" && rule.DurationDays is null)
+            throw new InvalidDataException("A fixed-date range requires a duration.");
+        int duration = rule.DurationDays ?? 1;
+        if (duration is < 1 or > 366 || rule.OffsetDays is < 0 or > 366)
             throw new InvalidDataException("A date range requires a duration of 1–366 days and an offset of 0–366 days.");
-        if (rule.Base is not ("fixed-date" or "nth-weekday-of-month"))
-            throw new InvalidDataException($"Rule '{rule.Base}' does not support a date range.");
-        if (rule.Base == "nth-weekday-of-month" && year is null)
+        if (IsWeekdayRule(rule) && year is null)
             return Array.Empty<MonthDay>();
 
-        int endOffset = rule.OffsetDays + rule.DurationDays.Value - 1;
+        int endOffset = rule.OffsetDays + duration - 1;
         // Even the shortest supported calendar year has at least 354 days.
         int priorYears = year.HasValue ? (endOffset + 353) / 354 : 0;
         var dates = new HashSet<MonthDay>();
@@ -87,7 +97,9 @@ internal static class HolidayRuleResolver
         switch (rule.Base)
         {
             case "day-candidates":
-                foreach (int candidate in rule.Candidates ?? throw new InvalidDataException("Missing day candidates."))
+                if (rule.Month is < 1 or > 12 || rule.Candidates is not { Length: > 0 } candidates)
+                    throw new InvalidDataException("A day-candidates rule requires a month and at least one candidate.");
+                foreach (int candidate in candidates.Distinct())
                     yield return new(rule.Month, candidate);
                 break;
             case "computus":
@@ -110,6 +122,9 @@ internal static class HolidayRuleResolver
     {
         if (adapter is null)
             throw new InvalidOperationException($"Rule '{rule.Base}' requires a calendar adapter.");
+
+        if (rule.Month is < 1 or > 12 || rule.Weekday is < 0 or > 6)
+            throw new InvalidDataException($"Rule '{rule.Base}' has an invalid month or weekday.");
 
         int firstWeekday = adapter.FirstWeekdayOfMonth(calendar, year, rule.Month);
         int days = adapter.MonthLength(calendar, year, rule.Month);
@@ -138,6 +153,7 @@ internal static class HolidayRuleResolver
             (32 + 2 * (century % 4) + 2 * (yearWithinCentury / 4) - epact - yearWithinCentury % 4) % 7;
         int leapCorrection = (goldenNumber + 11 * epact + 22 * weekdayCorrection) / 451;
         int result = epact + weekdayCorrection - 7 * leapCorrection + 114;
-        return new(result / 31, result % 31 + 1 + offset);
+        var date = new DateOnly(year, result / 31, result % 31 + 1).AddDays(offset);
+        return new(date.Month, date.Day);
     }
 }
