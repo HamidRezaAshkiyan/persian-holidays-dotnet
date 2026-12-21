@@ -1,2 +1,2 @@
-# Keep embedded release assets byte-for-byte identical across platforms.
-Data/*.json -text
+# The sync lock records hashes of the UTF-8 data with LF line endings.
+Data/*.json text eol=lf

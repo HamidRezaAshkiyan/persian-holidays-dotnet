@@ -1,1 +1,1615 @@
-[{"id":"hijri-01-09-1fq94ws","type":"fixed","month":1,"day":9,"title":{"fa":"تاسوعای حسینی","en":"Tasu'a of Husayn"},"categories":["shia","religious","government"],"isHolidayInIran":true},{"id":"hijri-01-10-1t2ubbq","type":"fixed","month":1,"day":10,"title":{"fa":"عاشورای حسینی","en":"Ashura of Husayn"},"categories":["shia","religious","government"],"isHolidayInIran":true},{"id":"hijri-01-10-1lcwdhf","type":"fixed","month":1,"day":10,"title":{"fa":"روزه عاشورا","en":"Fast of Ashura"},"categories":["sunni","religious"],"isHolidayInIran":false},{"id":"hijri-01-11-11byxkl","type":"fixed","month":1,"day":11,"title":{"fa":"روز تجلیل از اسرا و مفقودان","en":"Day of Honoring Prisoners and Missing Persons"},"categories":["government"],"isHolidayInIran":false},{"id":"hijri-01-12-1yln6lf","type":"fixed","month":1,"day":12,"title":{"fa":"شهادت امام سجاد (ع)","en":"Martyrdom of Imam al-Sajjad"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-01-25-ghm9l7","type":"fixed","month":1,"day":25,"title":{"fa":"شهادت امام سجاد (ع) به روایتی","en":"Martyrdom of Imam al-Sajjad (according to a narration)"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-02-03-1hv4v2d","type":"fixed","month":2,"day":3,"title":{"fa":"ولادت امام محمد باقر (ع) به روایتی","en":"Birth of Imam Muhammad al-Baqir (according to a narration)"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-02-07-bex1qo","type":"fixed","month":2,"day":7,"title":{"fa":"شهادت امام حسن (ع) به روایتی","en":"Martyrdom of Imam Hasan (according to a narration)"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-02-07-8e4ya3","type":"fixed","month":2,"day":7,"title":{"fa":"روز بزرگداشت سلمان فارسی","en":"Commemoration of Salman al-Farsi"},"categories":["government"],"isHolidayInIran":false},{"id":"hijri-02-20-1exdwx5","type":"fixed","month":2,"day":20,"title":{"fa":"اربعین حسینی","en":"Arba'een of Husayn"},"categories":["shia","religious","government"],"isHolidayInIran":true},{"id":"hijri-02-27-1kk1dyn","type":"fixed","month":2,"day":27,"title":{"fa":"روز وقف","en":"Endowment Day"},"categories":["government"],"isHolidayInIran":false},{"id":"hijri-02-28-170896q","type":"fixed","month":2,"day":28,"title":{"fa":"رحلت پیامبر (ص) به باور اهل تشیع","en":"Passing of Prophet Muhammad (Shia tradition)"},"categories":["shia","religious","government"],"isHolidayInIran":true},{"id":"hijri-02-28-170896r","type":"fixed","month":2,"day":28,"title":{"fa":"رحلت پیامبر (ص) به باور اهل تسنن","en":"Passing of Prophet Muhammad (Sunni tradition)"},"categories":["sunni","religious"],"isHolidayInIran":false},{"id":"hijri-02-28-biqjob","type":"fixed","month":2,"day":28,"title":{"fa":"شهادت امام حسن (ع)","en":"Martyrdom of Imam Hasan"},"categories":["shia","religious","government"],"isHolidayInIran":true},{"id":"hijri-02-30-8jkjp0","type":"fixed","month":2,"day":30,"title":{"fa":"شهادت امام رضا (ع)","en":"Martyrdom of Imam Reza"},"categories":["shia","religious","government"],"isHolidayInIran":true},{"id":"hijri-03-01-14had0d","type":"fixed","month":3,"day":1,"title":{"fa":"هجرت پیامبر (ص) از مکه به مدینه","en":"Hijra of Prophet Muhammad from Mecca to Medina"},"categories":["shia","religious","sunni"],"isHolidayInIran":false},{"id":"hijri-03-08-1fn9m19","type":"fixed","month":3,"day":8,"title":{"fa":"شهادت امام حسن عسکری (ع) و آغاز امامت حضرت مهدی (عج)","en":"Martyrdom of Imam Hasan al-Askari & Start of Imamate of Imam Mahdi"},"categories":["shia","religious","government"],"isHolidayInIran":true},{"id":"hijri-03-12-1pl2j2s","type":"fixed","month":3,"day":12,"title":{"fa":"ورود پیامبر به مدینه","en":"Prophet's Arrival in Medina"},"categories":["shia","religious","sunni"],"isHolidayInIran":false},{"id":"hijri-03-12-17ufnwh","type":"fixed","month":3,"day":12,"title":{"fa":"ولادت پیامبر (ص) به باور اهل تسنن","en":"Birth of Prophet Muhammad (Sunni tradition)"},"categories":["sunni","religious"],"isHolidayInIran":false},{"id":"hijri-03-14-adutui3","type":"fixed","month":3,"day":14,"title":{"fa":"روز سیستان و بلوچستان","en":"Sistan and Baluchestan Day"},"categories":["government"],"isHolidayInIran":false},{"id":"hijri-03-15-e76xa2","type":"fixed","month":3,"day":15,"title":{"fa":"بنای مسجد قبا","en":"Construction of Quba Mosque"},"categories":["shia","religious","sunni"],"isHolidayInIran":false},{"id":"hijri-03-16-uoos6q","type":"fixed","month":3,"day":16,"title":{"fa":"ورود اهل بیت امام حسین (ع) به شام","en":"Entry of Ahl al-Bayt of Imam Husayn into Syria"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-03-17-jbogcy","type":"fixed","month":3,"day":17,"title":{"fa":"بنای مسجدالنبی در مدینه","en":"Construction of Prophet's Mosque in Medina"},"categories":["shia","religious","sunni"],"isHolidayInIran":false},{"id":"hijri-03-17-18s4dti","type":"fixed","month":3,"day":17,"title":{"fa":"ولادت پیامبر (ص) به باور اهل تشیع","en":"Birth of Prophet Muhammad (Shia tradition)"},"categories":["shia","religious","government"],"isHolidayInIran":true},{"id":"hijri-03-17-vb7r96","type":"fixed","month":3,"day":17,"title":{"fa":"روز اخلاق و مهرورزی","en":"Day of Ethics and Kindness"},"categories":["government"],"isHolidayInIran":false},{"id":"hijri-03-17-rvi3ra","type":"fixed","month":3,"day":17,"title":{"fa":"ولادت امام صادق (ع)","en":"Birth of Imam al-Sadiq"},"categories":["shia","religious","government"],"isHolidayInIran":true},{"id":"hijri-03-23-u78adb","type":"fixed","month":3,"day":23,"title":{"fa":"روز قم","en":"Qom Day"},"categories":["government"],"isHolidayInIran":false},{"id":"hijri-03-23-137t969","type":"fixed","month":3,"day":23,"title":{"fa":"ورود حضرت معصومه (س) به قم","en":"Arrival of Hazrat Masoumeh to Qom"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-03-26-2haltl","type":"fixed","month":3,"day":26,"title":{"fa":"صلح امام حسن (ع)","en":"Peace Treaty of Imam Hasan"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-04-03-1r67ea","type":"fixed","month":4,"day":3,"title":{"fa":"سفر امام حسن (ع) به جرجان","en":"Journey of Imam Hasan to Jurjan"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-04-04-61tn57","type":"fixed","month":4,"day":4,"title":{"fa":"ولادت شاه عبدالعظیم حسنی (ع)","en":"Birth of Shah Abdul-Azim al-Hasani"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-04-08-znckbd","type":"fixed","month":4,"day":8,"title":{"fa":"ولادت امام حسن عسکری (ع)","en":"Birth of Imam Hasan al-Askari"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-04-08-1peruy9","type":"fixed","month":4,"day":8,"title":{"fa":"شهادت حضرت فاطمه‌ی زهرا (س) به روایتی","en":"Martyrdom of Hazrat Fatimah (according to a narration)"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-04-10-e0q2s1","type":"fixed","month":4,"day":10,"title":{"fa":"وفات حضرت معصومه (س)","en":"Passing of Hazrat Masoumeh"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-05-05-15hc6t","type":"fixed","month":5,"day":5,"title":{"fa":"ولادت حضرت زینب (س)","en":"Birth of Hazrat Zainab"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-05-05-1ti88km","type":"fixed","month":5,"day":5,"title":{"fa":"روز پرستار","en":"Nurse Day"},"categories":["government"],"isHolidayInIran":false},{"id":"hijri-05-10-x3iw6w","type":"fixed","month":5,"day":10,"title":{"fa":"جنگ جمل","en":"Battle of Jamal"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-05-13-dd0mod","type":"fixed","month":5,"day":13,"title":{"fa":"شهادت حضرت فاطمه‌ی زهرا (س) به روایتی","en":"Martyrdom of Hazrat Fatimah (according to a narration)"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-06-03-1qif133","type":"fixed","month":6,"day":3,"title":{"fa":"شهادت حضرت فاطمه‌ی زهرا (س)","en":"Martyrdom of Hazrat Fatimah"},"categories":["shia","religious","government"],"isHolidayInIran":true},{"id":"hijri-06-12-kwwxaq","type":"fixed","month":6,"day":12,"title":{"fa":"حرکت پیامبر به سمت خیبر","en":"Prophet's Movement Towards Khyber"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-06-13-10cfbb6","type":"fixed","month":6,"day":13,"title":{"fa":"سالروز وفات حضرت ام‌البنین (س)","en":"Anniversary of Passing of Hazrat Umm al-Banin"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-06-13-1ou0otz","type":"fixed","month":6,"day":13,"title":{"fa":"روز تکریم مادران و همسران شهدا","en":"Day to Honor Mothers and Wives of Martyrs"},"categories":["government"],"isHolidayInIran":false},{"id":"hijri-06-20-1v1wesl","type":"fixed","month":6,"day":20,"title":{"fa":"ولادت حضرت فاطمه‌ی زهرا (س)","en":"Birth of Hazrat Fatimah"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-06-20-8bie1c","type":"fixed","month":6,"day":20,"title":{"fa":"روز زن و مادر","en":"Women's and Mother's Day"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-06-21-af7wbr","type":"fixed","month":6,"day":21,"title":{"fa":"ولادت حضرت ام‌کلثوم (س)","en":"Birth of Hazrat Umm Kulthum"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-07-01-d0prtq","type":"fixed","month":7,"day":1,"title":{"fa":"روز نهج‌البلاغه","en":"Nahj al-Balagha Day"},"categories":["government"],"isHolidayInIran":false},{"id":"hijri-07-01-4phis3","type":"fixed","month":7,"day":1,"title":{"fa":"ولادت امام باقر (ع)","en":"Birth of Imam al-Baqir"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-07-03-109wowj","type":"fixed","month":7,"day":3,"title":{"fa":"شهادت امام هادی (ع)","en":"Martyrdom of Imam al-Hadi"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-07-09-p821xg","type":"fixed","month":7,"day":9,"title":{"fa":"ولادت حضرت علی اصغر (ع)","en":"Birth of Hazrat Ali Asghar"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-07-10-19lg1gh","type":"fixed","month":7,"day":10,"title":{"fa":"ولادت امام جواد (ع)","en":"Birth of Imam Javad"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-07-10-34jt2hh","type":"fixed","month":7,"day":10,"title":{"fa":"روز پسر","en":"Boy's Day"},"categories":["government"],"isHolidayInIran":false},{"id":"hijri-07-13-l7zuoz","type":"fixed","month":7,"day":13,"title":{"fa":"ولادت امام علی (ع)","en":"Birth of Imam Ali"},"categories":["shia","religious","government"],"isHolidayInIran":true},{"id":"hijri-07-13-xzrxj","type":"fixed","month":7,"day":13,"title":{"fa":"روز پدر و مرد","en":"Father's and Men's Day"},"categories":["government"],"isHolidayInIran":false},{"id":"hijri-07-15-15fchyl","type":"fixed","month":7,"day":15,"title":{"fa":"وفات حضرت زینب (س)","en":"Passing of Hazrat Zainab"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-07-15-1n5sbfb","type":"fixed","month":7,"day":15,"title":{"fa":"تغییر قبله‌ی مسلمین از بیت‌المقدس به مکه","en":"Change of Qibla from Jerusalem to Mecca"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-07-16-7wx3sg","type":"fixed","month":7,"day":16,"title":{"fa":"خروج فاطمه بنت اسد از کعبه","en":"Exit of Fatimah bint Asad from Kaaba"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-07-23-najpj8","type":"fixed","month":7,"day":23,"title":{"fa":"مجروح شدن امام حسن (ع) در ساباط مدائن","en":"Injury of Imam Hasan in Sabat Mada'in"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-07-23-jx6g76","type":"fixed","month":7,"day":23,"title":{"fa":"مسموم شدن امام کاظم (ع)","en":"Poisoning of Imam al-Kadhim"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-07-24-1hv7qq4","type":"fixed","month":7,"day":24,"title":{"fa":"فتح خیبر توسط امام علی (ع)","en":"Conquest of Khyber by Imam Ali"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-07-25-u8o6kp","type":"fixed","month":7,"day":25,"title":{"fa":"شهادت امام کاظم (ع)","en":"Martyrdom of Imam al-Kadhim"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-07-27-1cj7x7x","type":"fixed","month":7,"day":27,"title":{"fa":"مبعث پیامبر (ص)، شب معراج","en":"Mab'ath of Prophet Muhammad, Isra and Mi'raj"},"categories":["shia","sunni","religious","government"],"isHolidayInIran":true},{"id":"hijri-08-03-newb43","type":"fixed","month":8,"day":3,"title":{"fa":"ولادت امام حسین (ع)","en":"Birth of Imam Husayn"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-08-03-1s1qkhb","type":"fixed","month":8,"day":3,"title":{"fa":"روز پاسداری از اسلام","en":"Protection of Islam Day"},"categories":["government"],"isHolidayInIran":false},{"id":"hijri-08-04-1k6uvtg","type":"fixed","month":8,"day":4,"title":{"fa":"ولادت حضرت ابوالفضل (ع)","en":"Birth of Hazrat Abolfazl"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-08-04-1c4xtyp","type":"fixed","month":8,"day":4,"title":{"fa":"روز جانباز","en":"Veteran's Day"},"categories":["government"],"isHolidayInIran":false},{"id":"hijri-08-05-ftq8zx","type":"fixed","month":8,"day":5,"title":{"fa":"ولادت امام سجاد (ع)","en":"Birth of Imam al-Sajjad"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-08-11-1g7wo03","type":"fixed","month":8,"day":11,"title":{"fa":"ولادت حضرت علی اکبر (ع)","en":"Birth of Hazrat Ali Akbar"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-08-11-a9u0o8","type":"fixed","month":8,"day":11,"title":{"fa":"روز جوان","en":"Youth Day"},"categories":["government"],"isHolidayInIran":false},{"id":"hijri-08-15-1std2bn","type":"fixed","month":8,"day":15,"title":{"fa":"ولادت حضرت مهدی (عج)","en":"Birth of Imam Mahdi"},"categories":["shia","religious","government"],"isHolidayInIran":true},{"id":"hijri-08-15-1klkhgi","type":"fixed","month":8,"day":15,"title":{"fa":"روز جهانی مستضعفان","en":"International Day of the Oppressed"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-08-15-o2nvmr","type":"fixed","month":8,"day":15,"title":{"fa":"روز سربازان گمنام امام زمان (عج)","en":"Day of the Hidden Soldiers of Imam Zaman"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-08-15-1ow5kog","type":"fixed","month":8,"day":15,"title":{"fa":"شب برائت (نیمه شعبان)","en":"Laylat al-Bara'at (Mid-Sha'ban)"},"categories":["sunni","religious"],"isHolidayInIran":false},{"id":"hijri-09-01-88r878i","type":"fixed","month":9,"day":1,"title":{"fa":"روز قرآن","en":"Quran Day"},"categories":["religious","government"],"isHolidayInIran":false},{"id":"hijri-09-10-10u1089","type":"fixed","month":9,"day":10,"title":{"fa":"وفات حضرت خدیجه (س)","en":"Passing of Hazrat Khadijah"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-09-15-1s3whrg","type":"fixed","month":9,"day":15,"title":{"fa":"ولادت امام حسن مجتبی (ع)","en":"Birth of Imam Hasan al-Mujtaba"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-09-15-x7w4b9","type":"fixed","month":9,"day":15,"title":{"fa":"روز اکرام","en":"Day of Honor"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-09-19-fwzky","type":"fixed","month":9,"day":19,"title":{"fa":"ضربت خوردن امام علی (ع)","en":"Assassination Attempt on Imam Ali"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-09-19-jizee","type":"fixed","month":9,"day":19,"title":{"fa":"شب قدر","en":"Laylat al-Qadr"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-09-21-6rhk5s","type":"fixed","month":9,"day":21,"title":{"fa":"شهادت امام علی (ع)","en":"Martyrdom of Imam Ali"},"categories":["shia","religious","government"],"isHolidayInIran":true},{"id":"hijri-09-21-fuuck","type":"fixed","month":9,"day":21,"title":{"fa":"شب قدر","en":"Laylat al-Qadr"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-09-23-8jujk","type":"fixed","month":9,"day":23,"title":{"fa":"شب قدر","en":"Laylat al-Qadr"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-09-27-1edirfb","type":"fixed","month":9,"day":27,"title":{"fa":"شب قدر","en":"Night of Qadr"},"categories":["sunni","religious"],"isHolidayInIran":false},{"id":"hijri-10-01-hum8ft","type":"fixed","month":10,"day":1,"title":{"fa":"عید سعید فطر","en":"Eid al-Fitr"},"categories":["shia","sunni","religious","government"],"isHolidayInIran":true},{"id":"hijri-10-02-2shawwal","type":"fixed","month":10,"day":2,"title":{"fa":"تعطیل به مناسبت عید سعید فطر","en":"Second Day of the Eid al-Fitr Holiday"},"categories":["shia","sunni","religious","government"],"isHolidayInIran":true},{"id":"hijri-10-17-13k3j8t","type":"fixed","month":10,"day":17,"title":{"fa":"روز فرهنگ پهلوانی و ورزش زورخانه‌ای","en":"Day of Pahlavani Culture & Zurkhaneh Sports"},"categories":["government"],"isHolidayInIran":false},{"id":"hijri-10-25-9vsldb","type":"fixed","month":10,"day":25,"title":{"fa":"شهادت امام صادق (ع)","en":"Martyrdom of Imam al-Sadiq"},"categories":["shia","religious","government"],"isHolidayInIran":true},{"id":"hijri-11-01-1ehp2ge","type":"fixed","month":11,"day":1,"title":{"fa":"ولادت حضرت معصومه (س)","en":"Birth of Hazrat Masoumeh"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-11-01-1iqcvku","type":"fixed","month":11,"day":1,"title":{"fa":"روز دختر","en":"Daughter's Day"},"categories":["government"],"isHolidayInIran":false},{"id":"hijri-11-05-144eyry","type":"fixed","month":11,"day":5,"title":{"fa":"روز تجلیل از امام‌زادگان و بقاع متبرکه","en":"Day of Honoring Imamzadehs and Sacred Shrines"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-11-05-1vwe5uv","type":"fixed","month":11,"day":5,"title":{"fa":"روز بزرگداشت امام کاظم (ع)","en":"Commemoration of Imam al-Kadhim"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-11-06-1f1l5w5","type":"fixed","month":11,"day":6,"title":{"fa":"روز بزرگداشت حضرت شاهچراغ (ع)","en":"Commemoration of Hazrat Shah Cheragh"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-11-11-dbrgxr","type":"fixed","month":11,"day":11,"title":{"fa":"ولادت امام رضا (ع)","en":"Birth of Imam Reza"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-11-30-1k2ekdc","type":"fixed","month":11,"day":30,"title":{"fa":"شهادت امام جواد (ع)","en":"Martyrdom of Imam Javad"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-12-01-p59bj6","type":"fixed","month":12,"day":1,"title":{"fa":"سالروز ازدواج امام علی (ع) و حضرت فاطمه (س)","en":"Anniversary of Marriage of Imam Ali & Hazrat Fatimah"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-12-01-14t0het","type":"fixed","month":12,"day":1,"title":{"fa":"روز ازدواج","en":"Marriage Day"},"categories":["government"],"isHolidayInIran":false},{"id":"hijri-12-07-stzzr9","type":"fixed","month":12,"day":7,"title":{"fa":"شهادت امام باقر (ع)","en":"Martyrdom of Imam al-Baqir"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-12-09-159sz9v","type":"fixed","month":12,"day":9,"title":{"fa":"روز عرفه","en":"Day of Arafah"},"categories":["shia","religious","sunni"],"isHolidayInIran":false},{"id":"hijri-12-10-nl0az8","type":"fixed","month":12,"day":10,"title":{"fa":"عید سعید قربان","en":"Eid al-Adha"},"categories":["shia","sunni","religious","government"],"isHolidayInIran":true},{"id":"hijri-12-15-4q0rrs","type":"fixed","month":12,"day":15,"title":{"fa":"ولادت امام هادی (ع)","en":"Birth of Imam al-Hadi"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-12-18-1g6p89f","type":"fixed","month":12,"day":18,"title":{"fa":"غدیر خم","en":"Eid al-Ghadir"},"categories":["shia","religious","government"],"isHolidayInIran":true},{"id":"hijri-12-20-5aupis","type":"fixed","month":12,"day":20,"title":{"fa":"ولادت امام کاظم (ع)","en":"Birth of Imam al-Kadhim"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-12-24-4rxcok","type":"fixed","month":12,"day":24,"title":{"fa":"روز مباهله‌ی پیامبر (ص)","en":"Day of Mubahala of Prophet Muhammad"},"categories":["shia","religious"],"isHolidayInIran":false},{"id":"hijri-12-25-8gnuga","type":"fixed","month":12,"day":25,"title":{"fa":"روز خانواده و تکریم بازنشستگان","en":"Family Day & Honoring Retirees"},"categories":["government"],"isHolidayInIran":false},{"id":"hijri-03-12-k2rdhs","type":"relative","rule":{"base":"fixed-date","month":3,"day":12,"durationDays":6},"title":{"fa":"هفته‌ی وحدت","en":"Unity Week"},"categories":["shia","religious","sunni","government"],"isHolidayInIran":false},{"id":"hijri-12-11-557yvv","type":"relative","rule":{"base":"fixed-date","month":12,"day":11,"durationDays":3},"title":{"fa":"روزهای تشریق","en":"Days of Tashriq"},"categories":["sunni","religious"],"isHolidayInIran":false},{"id":"hijri-quds-day","type":"relative","rule":{"base":"month-weekday","month":9,"weekday":5,"occurrence":"last"},"title":{"fa":"روز قدس","en":"Quds Day"},"categories":["religious"],"isHolidayInIran":false}]
+[
+  {
+    "id": "hijri-01-09-1fq94ws",
+    "type": "fixed",
+    "month": 1,
+    "day": 9,
+    "title": {
+      "fa": "تاسوعای حسینی",
+      "en": "Tasu'a of Husayn"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "government"
+    ],
+    "isHolidayInIran": true
+  },
+  {
+    "id": "hijri-01-10-1t2ubbq",
+    "type": "fixed",
+    "month": 1,
+    "day": 10,
+    "title": {
+      "fa": "عاشورای حسینی",
+      "en": "Ashura of Husayn"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "government"
+    ],
+    "isHolidayInIran": true
+  },
+  {
+    "id": "hijri-01-10-1lcwdhf",
+    "type": "fixed",
+    "month": 1,
+    "day": 10,
+    "title": {
+      "fa": "روزه عاشورا",
+      "en": "Fast of Ashura"
+    },
+    "categories": [
+      "sunni",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-01-11-11byxkl",
+    "type": "fixed",
+    "month": 1,
+    "day": 11,
+    "title": {
+      "fa": "روز تجلیل از اسرا و مفقودان",
+      "en": "Day of Honoring Prisoners and Missing Persons"
+    },
+    "categories": [
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-01-12-1yln6lf",
+    "type": "fixed",
+    "month": 1,
+    "day": 12,
+    "title": {
+      "fa": "شهادت امام سجاد (ع)",
+      "en": "Martyrdom of Imam al-Sajjad"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-01-25-ghm9l7",
+    "type": "fixed",
+    "month": 1,
+    "day": 25,
+    "title": {
+      "fa": "شهادت امام سجاد (ع) به روایتی",
+      "en": "Martyrdom of Imam al-Sajjad (according to a narration)"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-02-03-1hv4v2d",
+    "type": "fixed",
+    "month": 2,
+    "day": 3,
+    "title": {
+      "fa": "ولادت امام محمد باقر (ع) به روایتی",
+      "en": "Birth of Imam Muhammad al-Baqir (according to a narration)"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-02-07-bex1qo",
+    "type": "fixed",
+    "month": 2,
+    "day": 7,
+    "title": {
+      "fa": "شهادت امام حسن (ع) به روایتی",
+      "en": "Martyrdom of Imam Hasan (according to a narration)"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-02-07-8e4ya3",
+    "type": "fixed",
+    "month": 2,
+    "day": 7,
+    "title": {
+      "fa": "روز بزرگداشت سلمان فارسی",
+      "en": "Commemoration of Salman al-Farsi"
+    },
+    "categories": [
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-02-20-1exdwx5",
+    "type": "fixed",
+    "month": 2,
+    "day": 20,
+    "title": {
+      "fa": "اربعین حسینی",
+      "en": "Arba'een of Husayn"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "government"
+    ],
+    "isHolidayInIran": true
+  },
+  {
+    "id": "hijri-02-27-1kk1dyn",
+    "type": "fixed",
+    "month": 2,
+    "day": 27,
+    "title": {
+      "fa": "روز وقف",
+      "en": "Endowment Day"
+    },
+    "categories": [
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-02-28-170896q",
+    "type": "fixed",
+    "month": 2,
+    "day": 28,
+    "title": {
+      "fa": "رحلت پیامبر (ص) به باور اهل تشیع",
+      "en": "Passing of Prophet Muhammad (Shia tradition)"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "government"
+    ],
+    "isHolidayInIran": true
+  },
+  {
+    "id": "hijri-02-28-170896r",
+    "type": "fixed",
+    "month": 2,
+    "day": 28,
+    "title": {
+      "fa": "رحلت پیامبر (ص) به باور اهل تسنن",
+      "en": "Passing of Prophet Muhammad (Sunni tradition)"
+    },
+    "categories": [
+      "sunni",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-02-28-biqjob",
+    "type": "fixed",
+    "month": 2,
+    "day": 28,
+    "title": {
+      "fa": "شهادت امام حسن (ع)",
+      "en": "Martyrdom of Imam Hasan"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "government"
+    ],
+    "isHolidayInIran": true
+  },
+  {
+    "id": "hijri-02-30-8jkjp0",
+    "type": "fixed",
+    "month": 2,
+    "day": 30,
+    "title": {
+      "fa": "شهادت امام رضا (ع)",
+      "en": "Martyrdom of Imam Reza"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "government"
+    ],
+    "isHolidayInIran": true
+  },
+  {
+    "id": "hijri-03-01-14had0d",
+    "type": "fixed",
+    "month": 3,
+    "day": 1,
+    "title": {
+      "fa": "هجرت پیامبر (ص) از مکه به مدینه",
+      "en": "Hijra of Prophet Muhammad from Mecca to Medina"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "sunni"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-03-08-1fn9m19",
+    "type": "fixed",
+    "month": 3,
+    "day": 8,
+    "title": {
+      "fa": "شهادت امام حسن عسکری (ع) و آغاز امامت حضرت مهدی (عج)",
+      "en": "Martyrdom of Imam Hasan al-Askari & Start of Imamate of Imam Mahdi"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "government"
+    ],
+    "isHolidayInIran": true
+  },
+  {
+    "id": "hijri-03-12-1pl2j2s",
+    "type": "fixed",
+    "month": 3,
+    "day": 12,
+    "title": {
+      "fa": "ورود پیامبر به مدینه",
+      "en": "Prophet's Arrival in Medina"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "sunni"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-03-12-17ufnwh",
+    "type": "fixed",
+    "month": 3,
+    "day": 12,
+    "title": {
+      "fa": "ولادت پیامبر (ص) به باور اهل تسنن",
+      "en": "Birth of Prophet Muhammad (Sunni tradition)"
+    },
+    "categories": [
+      "sunni",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-03-14-adutui3",
+    "type": "fixed",
+    "month": 3,
+    "day": 14,
+    "title": {
+      "fa": "روز سیستان و بلوچستان",
+      "en": "Sistan and Baluchestan Day"
+    },
+    "categories": [
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-03-15-e76xa2",
+    "type": "fixed",
+    "month": 3,
+    "day": 15,
+    "title": {
+      "fa": "بنای مسجد قبا",
+      "en": "Construction of Quba Mosque"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "sunni"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-03-16-uoos6q",
+    "type": "fixed",
+    "month": 3,
+    "day": 16,
+    "title": {
+      "fa": "ورود اهل بیت امام حسین (ع) به شام",
+      "en": "Entry of Ahl al-Bayt of Imam Husayn into Syria"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-03-17-jbogcy",
+    "type": "fixed",
+    "month": 3,
+    "day": 17,
+    "title": {
+      "fa": "بنای مسجدالنبی در مدینه",
+      "en": "Construction of Prophet's Mosque in Medina"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "sunni"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-03-17-18s4dti",
+    "type": "fixed",
+    "month": 3,
+    "day": 17,
+    "title": {
+      "fa": "ولادت پیامبر (ص) به باور اهل تشیع",
+      "en": "Birth of Prophet Muhammad (Shia tradition)"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "government"
+    ],
+    "isHolidayInIran": true
+  },
+  {
+    "id": "hijri-03-17-vb7r96",
+    "type": "fixed",
+    "month": 3,
+    "day": 17,
+    "title": {
+      "fa": "روز اخلاق و مهرورزی",
+      "en": "Day of Ethics and Kindness"
+    },
+    "categories": [
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-03-17-rvi3ra",
+    "type": "fixed",
+    "month": 3,
+    "day": 17,
+    "title": {
+      "fa": "ولادت امام صادق (ع)",
+      "en": "Birth of Imam al-Sadiq"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "government"
+    ],
+    "isHolidayInIran": true
+  },
+  {
+    "id": "hijri-03-23-u78adb",
+    "type": "fixed",
+    "month": 3,
+    "day": 23,
+    "title": {
+      "fa": "روز قم",
+      "en": "Qom Day"
+    },
+    "categories": [
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-03-23-137t969",
+    "type": "fixed",
+    "month": 3,
+    "day": 23,
+    "title": {
+      "fa": "ورود حضرت معصومه (س) به قم",
+      "en": "Arrival of Hazrat Masoumeh to Qom"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-03-26-2haltl",
+    "type": "fixed",
+    "month": 3,
+    "day": 26,
+    "title": {
+      "fa": "صلح امام حسن (ع)",
+      "en": "Peace Treaty of Imam Hasan"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-04-03-1r67ea",
+    "type": "fixed",
+    "month": 4,
+    "day": 3,
+    "title": {
+      "fa": "سفر امام حسن (ع) به جرجان",
+      "en": "Journey of Imam Hasan to Jurjan"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-04-04-61tn57",
+    "type": "fixed",
+    "month": 4,
+    "day": 4,
+    "title": {
+      "fa": "ولادت شاه عبدالعظیم حسنی (ع)",
+      "en": "Birth of Shah Abdul-Azim al-Hasani"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-04-08-znckbd",
+    "type": "fixed",
+    "month": 4,
+    "day": 8,
+    "title": {
+      "fa": "ولادت امام حسن عسکری (ع)",
+      "en": "Birth of Imam Hasan al-Askari"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-04-08-1peruy9",
+    "type": "fixed",
+    "month": 4,
+    "day": 8,
+    "title": {
+      "fa": "شهادت حضرت فاطمه‌ی زهرا (س) به روایتی",
+      "en": "Martyrdom of Hazrat Fatimah (according to a narration)"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-04-10-e0q2s1",
+    "type": "fixed",
+    "month": 4,
+    "day": 10,
+    "title": {
+      "fa": "وفات حضرت معصومه (س)",
+      "en": "Passing of Hazrat Masoumeh"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-05-05-15hc6t",
+    "type": "fixed",
+    "month": 5,
+    "day": 5,
+    "title": {
+      "fa": "ولادت حضرت زینب (س)",
+      "en": "Birth of Hazrat Zainab"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-05-05-1ti88km",
+    "type": "fixed",
+    "month": 5,
+    "day": 5,
+    "title": {
+      "fa": "روز پرستار",
+      "en": "Nurse Day"
+    },
+    "categories": [
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-05-10-x3iw6w",
+    "type": "fixed",
+    "month": 5,
+    "day": 10,
+    "title": {
+      "fa": "جنگ جمل",
+      "en": "Battle of Jamal"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-05-13-dd0mod",
+    "type": "fixed",
+    "month": 5,
+    "day": 13,
+    "title": {
+      "fa": "شهادت حضرت فاطمه‌ی زهرا (س) به روایتی",
+      "en": "Martyrdom of Hazrat Fatimah (according to a narration)"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-06-03-1qif133",
+    "type": "fixed",
+    "month": 6,
+    "day": 3,
+    "title": {
+      "fa": "شهادت حضرت فاطمه‌ی زهرا (س)",
+      "en": "Martyrdom of Hazrat Fatimah"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "government"
+    ],
+    "isHolidayInIran": true
+  },
+  {
+    "id": "hijri-06-12-kwwxaq",
+    "type": "fixed",
+    "month": 6,
+    "day": 12,
+    "title": {
+      "fa": "حرکت پیامبر به سمت خیبر",
+      "en": "Prophet's Movement Towards Khyber"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-06-13-10cfbb6",
+    "type": "fixed",
+    "month": 6,
+    "day": 13,
+    "title": {
+      "fa": "سالروز وفات حضرت ام‌البنین (س)",
+      "en": "Anniversary of Passing of Hazrat Umm al-Banin"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-06-13-1ou0otz",
+    "type": "fixed",
+    "month": 6,
+    "day": 13,
+    "title": {
+      "fa": "روز تکریم مادران و همسران شهدا",
+      "en": "Day to Honor Mothers and Wives of Martyrs"
+    },
+    "categories": [
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-06-20-1v1wesl",
+    "type": "fixed",
+    "month": 6,
+    "day": 20,
+    "title": {
+      "fa": "ولادت حضرت فاطمه‌ی زهرا (س)",
+      "en": "Birth of Hazrat Fatimah"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-06-20-8bie1c",
+    "type": "fixed",
+    "month": 6,
+    "day": 20,
+    "title": {
+      "fa": "روز زن و مادر",
+      "en": "Women's and Mother's Day"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-06-21-af7wbr",
+    "type": "fixed",
+    "month": 6,
+    "day": 21,
+    "title": {
+      "fa": "ولادت حضرت ام‌کلثوم (س)",
+      "en": "Birth of Hazrat Umm Kulthum"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-07-01-d0prtq",
+    "type": "fixed",
+    "month": 7,
+    "day": 1,
+    "title": {
+      "fa": "روز نهج‌البلاغه",
+      "en": "Nahj al-Balagha Day"
+    },
+    "categories": [
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-07-01-4phis3",
+    "type": "fixed",
+    "month": 7,
+    "day": 1,
+    "title": {
+      "fa": "ولادت امام باقر (ع)",
+      "en": "Birth of Imam al-Baqir"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-07-03-109wowj",
+    "type": "fixed",
+    "month": 7,
+    "day": 3,
+    "title": {
+      "fa": "شهادت امام هادی (ع)",
+      "en": "Martyrdom of Imam al-Hadi"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-07-09-p821xg",
+    "type": "fixed",
+    "month": 7,
+    "day": 9,
+    "title": {
+      "fa": "ولادت حضرت علی اصغر (ع)",
+      "en": "Birth of Hazrat Ali Asghar"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-07-10-19lg1gh",
+    "type": "fixed",
+    "month": 7,
+    "day": 10,
+    "title": {
+      "fa": "ولادت امام جواد (ع)",
+      "en": "Birth of Imam Javad"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-07-10-34jt2hh",
+    "type": "fixed",
+    "month": 7,
+    "day": 10,
+    "title": {
+      "fa": "روز پسر",
+      "en": "Boy's Day"
+    },
+    "categories": [
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-07-13-l7zuoz",
+    "type": "fixed",
+    "month": 7,
+    "day": 13,
+    "title": {
+      "fa": "ولادت امام علی (ع)",
+      "en": "Birth of Imam Ali"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "government"
+    ],
+    "isHolidayInIran": true
+  },
+  {
+    "id": "hijri-07-13-xzrxj",
+    "type": "fixed",
+    "month": 7,
+    "day": 13,
+    "title": {
+      "fa": "روز پدر و مرد",
+      "en": "Father's and Men's Day"
+    },
+    "categories": [
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-07-15-15fchyl",
+    "type": "fixed",
+    "month": 7,
+    "day": 15,
+    "title": {
+      "fa": "وفات حضرت زینب (س)",
+      "en": "Passing of Hazrat Zainab"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-07-15-1n5sbfb",
+    "type": "fixed",
+    "month": 7,
+    "day": 15,
+    "title": {
+      "fa": "تغییر قبله‌ی مسلمین از بیت‌المقدس به مکه",
+      "en": "Change of Qibla from Jerusalem to Mecca"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-07-16-7wx3sg",
+    "type": "fixed",
+    "month": 7,
+    "day": 16,
+    "title": {
+      "fa": "خروج فاطمه بنت اسد از کعبه",
+      "en": "Exit of Fatimah bint Asad from Kaaba"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-07-23-najpj8",
+    "type": "fixed",
+    "month": 7,
+    "day": 23,
+    "title": {
+      "fa": "مجروح شدن امام حسن (ع) در ساباط مدائن",
+      "en": "Injury of Imam Hasan in Sabat Mada'in"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-07-23-jx6g76",
+    "type": "fixed",
+    "month": 7,
+    "day": 23,
+    "title": {
+      "fa": "مسموم شدن امام کاظم (ع)",
+      "en": "Poisoning of Imam al-Kadhim"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-07-24-1hv7qq4",
+    "type": "fixed",
+    "month": 7,
+    "day": 24,
+    "title": {
+      "fa": "فتح خیبر توسط امام علی (ع)",
+      "en": "Conquest of Khyber by Imam Ali"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-07-25-u8o6kp",
+    "type": "fixed",
+    "month": 7,
+    "day": 25,
+    "title": {
+      "fa": "شهادت امام کاظم (ع)",
+      "en": "Martyrdom of Imam al-Kadhim"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-07-27-1cj7x7x",
+    "type": "fixed",
+    "month": 7,
+    "day": 27,
+    "title": {
+      "fa": "مبعث پیامبر (ص)، شب معراج",
+      "en": "Mab'ath of Prophet Muhammad, Isra and Mi'raj"
+    },
+    "categories": [
+      "shia",
+      "sunni",
+      "religious",
+      "government"
+    ],
+    "isHolidayInIran": true
+  },
+  {
+    "id": "hijri-08-03-newb43",
+    "type": "fixed",
+    "month": 8,
+    "day": 3,
+    "title": {
+      "fa": "ولادت امام حسین (ع)",
+      "en": "Birth of Imam Husayn"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-08-03-1s1qkhb",
+    "type": "fixed",
+    "month": 8,
+    "day": 3,
+    "title": {
+      "fa": "روز پاسداری از اسلام",
+      "en": "Protection of Islam Day"
+    },
+    "categories": [
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-08-04-1k6uvtg",
+    "type": "fixed",
+    "month": 8,
+    "day": 4,
+    "title": {
+      "fa": "ولادت حضرت ابوالفضل (ع)",
+      "en": "Birth of Hazrat Abolfazl"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-08-04-1c4xtyp",
+    "type": "fixed",
+    "month": 8,
+    "day": 4,
+    "title": {
+      "fa": "روز جانباز",
+      "en": "Veteran's Day"
+    },
+    "categories": [
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-08-05-ftq8zx",
+    "type": "fixed",
+    "month": 8,
+    "day": 5,
+    "title": {
+      "fa": "ولادت امام سجاد (ع)",
+      "en": "Birth of Imam al-Sajjad"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-08-11-1g7wo03",
+    "type": "fixed",
+    "month": 8,
+    "day": 11,
+    "title": {
+      "fa": "ولادت حضرت علی اکبر (ع)",
+      "en": "Birth of Hazrat Ali Akbar"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-08-11-a9u0o8",
+    "type": "fixed",
+    "month": 8,
+    "day": 11,
+    "title": {
+      "fa": "روز جوان",
+      "en": "Youth Day"
+    },
+    "categories": [
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-08-15-1std2bn",
+    "type": "fixed",
+    "month": 8,
+    "day": 15,
+    "title": {
+      "fa": "ولادت حضرت مهدی (عج)",
+      "en": "Birth of Imam Mahdi"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "government"
+    ],
+    "isHolidayInIran": true
+  },
+  {
+    "id": "hijri-08-15-1klkhgi",
+    "type": "fixed",
+    "month": 8,
+    "day": 15,
+    "title": {
+      "fa": "روز جهانی مستضعفان",
+      "en": "International Day of the Oppressed"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-08-15-o2nvmr",
+    "type": "fixed",
+    "month": 8,
+    "day": 15,
+    "title": {
+      "fa": "روز سربازان گمنام امام زمان (عج)",
+      "en": "Day of the Hidden Soldiers of Imam Zaman"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-08-15-1ow5kog",
+    "type": "fixed",
+    "month": 8,
+    "day": 15,
+    "title": {
+      "fa": "شب برائت (نیمه شعبان)",
+      "en": "Laylat al-Bara'at (Mid-Sha'ban)"
+    },
+    "categories": [
+      "sunni",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-09-01-88r878i",
+    "type": "fixed",
+    "month": 9,
+    "day": 1,
+    "title": {
+      "fa": "روز قرآن",
+      "en": "Quran Day"
+    },
+    "categories": [
+      "religious",
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-09-10-10u1089",
+    "type": "fixed",
+    "month": 9,
+    "day": 10,
+    "title": {
+      "fa": "وفات حضرت خدیجه (س)",
+      "en": "Passing of Hazrat Khadijah"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-09-15-1s3whrg",
+    "type": "fixed",
+    "month": 9,
+    "day": 15,
+    "title": {
+      "fa": "ولادت امام حسن مجتبی (ع)",
+      "en": "Birth of Imam Hasan al-Mujtaba"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-09-15-x7w4b9",
+    "type": "fixed",
+    "month": 9,
+    "day": 15,
+    "title": {
+      "fa": "روز اکرام",
+      "en": "Day of Honor"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-09-19-fwzky",
+    "type": "fixed",
+    "month": 9,
+    "day": 19,
+    "title": {
+      "fa": "ضربت خوردن امام علی (ع)",
+      "en": "Assassination Attempt on Imam Ali"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-09-19-jizee",
+    "type": "fixed",
+    "month": 9,
+    "day": 19,
+    "title": {
+      "fa": "شب قدر",
+      "en": "Laylat al-Qadr"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-09-21-6rhk5s",
+    "type": "fixed",
+    "month": 9,
+    "day": 21,
+    "title": {
+      "fa": "شهادت امام علی (ع)",
+      "en": "Martyrdom of Imam Ali"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "government"
+    ],
+    "isHolidayInIran": true
+  },
+  {
+    "id": "hijri-09-21-fuuck",
+    "type": "fixed",
+    "month": 9,
+    "day": 21,
+    "title": {
+      "fa": "شب قدر",
+      "en": "Laylat al-Qadr"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-09-23-8jujk",
+    "type": "fixed",
+    "month": 9,
+    "day": 23,
+    "title": {
+      "fa": "شب قدر",
+      "en": "Laylat al-Qadr"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-09-27-1edirfb",
+    "type": "fixed",
+    "month": 9,
+    "day": 27,
+    "title": {
+      "fa": "شب قدر",
+      "en": "Night of Qadr"
+    },
+    "categories": [
+      "sunni",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-10-01-hum8ft",
+    "type": "fixed",
+    "month": 10,
+    "day": 1,
+    "title": {
+      "fa": "عید سعید فطر",
+      "en": "Eid al-Fitr"
+    },
+    "categories": [
+      "shia",
+      "sunni",
+      "religious",
+      "government"
+    ],
+    "isHolidayInIran": true
+  },
+  {
+    "id": "hijri-10-02-2shawwal",
+    "type": "fixed",
+    "month": 10,
+    "day": 2,
+    "title": {
+      "fa": "تعطیل به مناسبت عید سعید فطر",
+      "en": "Second Day of the Eid al-Fitr Holiday"
+    },
+    "categories": [
+      "shia",
+      "sunni",
+      "religious",
+      "government"
+    ],
+    "isHolidayInIran": true
+  },
+  {
+    "id": "hijri-10-17-13k3j8t",
+    "type": "fixed",
+    "month": 10,
+    "day": 17,
+    "title": {
+      "fa": "روز فرهنگ پهلوانی و ورزش زورخانه‌ای",
+      "en": "Day of Pahlavani Culture & Zurkhaneh Sports"
+    },
+    "categories": [
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-10-25-9vsldb",
+    "type": "fixed",
+    "month": 10,
+    "day": 25,
+    "title": {
+      "fa": "شهادت امام صادق (ع)",
+      "en": "Martyrdom of Imam al-Sadiq"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "government"
+    ],
+    "isHolidayInIran": true
+  },
+  {
+    "id": "hijri-11-01-1ehp2ge",
+    "type": "fixed",
+    "month": 11,
+    "day": 1,
+    "title": {
+      "fa": "ولادت حضرت معصومه (س)",
+      "en": "Birth of Hazrat Masoumeh"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-11-01-1iqcvku",
+    "type": "fixed",
+    "month": 11,
+    "day": 1,
+    "title": {
+      "fa": "روز دختر",
+      "en": "Daughter's Day"
+    },
+    "categories": [
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-11-05-144eyry",
+    "type": "fixed",
+    "month": 11,
+    "day": 5,
+    "title": {
+      "fa": "روز تجلیل از امام‌زادگان و بقاع متبرکه",
+      "en": "Day of Honoring Imamzadehs and Sacred Shrines"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-11-05-1vwe5uv",
+    "type": "fixed",
+    "month": 11,
+    "day": 5,
+    "title": {
+      "fa": "روز بزرگداشت امام کاظم (ع)",
+      "en": "Commemoration of Imam al-Kadhim"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-11-06-1f1l5w5",
+    "type": "fixed",
+    "month": 11,
+    "day": 6,
+    "title": {
+      "fa": "روز بزرگداشت حضرت شاهچراغ (ع)",
+      "en": "Commemoration of Hazrat Shah Cheragh"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-11-11-dbrgxr",
+    "type": "fixed",
+    "month": 11,
+    "day": 11,
+    "title": {
+      "fa": "ولادت امام رضا (ع)",
+      "en": "Birth of Imam Reza"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-11-30-1k2ekdc",
+    "type": "fixed",
+    "month": 11,
+    "day": 30,
+    "title": {
+      "fa": "شهادت امام جواد (ع)",
+      "en": "Martyrdom of Imam Javad"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-12-01-p59bj6",
+    "type": "fixed",
+    "month": 12,
+    "day": 1,
+    "title": {
+      "fa": "سالروز ازدواج امام علی (ع) و حضرت فاطمه (س)",
+      "en": "Anniversary of Marriage of Imam Ali & Hazrat Fatimah"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-12-01-14t0het",
+    "type": "fixed",
+    "month": 12,
+    "day": 1,
+    "title": {
+      "fa": "روز ازدواج",
+      "en": "Marriage Day"
+    },
+    "categories": [
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-12-07-stzzr9",
+    "type": "fixed",
+    "month": 12,
+    "day": 7,
+    "title": {
+      "fa": "شهادت امام باقر (ع)",
+      "en": "Martyrdom of Imam al-Baqir"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-12-09-159sz9v",
+    "type": "fixed",
+    "month": 12,
+    "day": 9,
+    "title": {
+      "fa": "روز عرفه",
+      "en": "Day of Arafah"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "sunni"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-12-10-nl0az8",
+    "type": "fixed",
+    "month": 12,
+    "day": 10,
+    "title": {
+      "fa": "عید سعید قربان",
+      "en": "Eid al-Adha"
+    },
+    "categories": [
+      "shia",
+      "sunni",
+      "religious",
+      "government"
+    ],
+    "isHolidayInIran": true
+  },
+  {
+    "id": "hijri-12-15-4q0rrs",
+    "type": "fixed",
+    "month": 12,
+    "day": 15,
+    "title": {
+      "fa": "ولادت امام هادی (ع)",
+      "en": "Birth of Imam al-Hadi"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-12-18-1g6p89f",
+    "type": "fixed",
+    "month": 12,
+    "day": 18,
+    "title": {
+      "fa": "غدیر خم",
+      "en": "Eid al-Ghadir"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "government"
+    ],
+    "isHolidayInIran": true
+  },
+  {
+    "id": "hijri-12-20-5aupis",
+    "type": "fixed",
+    "month": 12,
+    "day": 20,
+    "title": {
+      "fa": "ولادت امام کاظم (ع)",
+      "en": "Birth of Imam al-Kadhim"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-12-24-4rxcok",
+    "type": "fixed",
+    "month": 12,
+    "day": 24,
+    "title": {
+      "fa": "روز مباهله‌ی پیامبر (ص)",
+      "en": "Day of Mubahala of Prophet Muhammad"
+    },
+    "categories": [
+      "shia",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-12-25-8gnuga",
+    "type": "fixed",
+    "month": 12,
+    "day": 25,
+    "title": {
+      "fa": "روز خانواده و تکریم بازنشستگان",
+      "en": "Family Day & Honoring Retirees"
+    },
+    "categories": [
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-03-12-k2rdhs",
+    "type": "relative",
+    "rule": {
+      "base": "fixed-date",
+      "month": 3,
+      "day": 12,
+      "durationDays": 6
+    },
+    "title": {
+      "fa": "هفته‌ی وحدت",
+      "en": "Unity Week"
+    },
+    "categories": [
+      "shia",
+      "religious",
+      "sunni",
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-12-11-557yvv",
+    "type": "relative",
+    "rule": {
+      "base": "fixed-date",
+      "month": 12,
+      "day": 11,
+      "durationDays": 3
+    },
+    "title": {
+      "fa": "روزهای تشریق",
+      "en": "Days of Tashriq"
+    },
+    "categories": [
+      "sunni",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "hijri-quds-day",
+    "type": "relative",
+    "rule": {
+      "base": "month-weekday",
+      "month": 9,
+      "weekday": 5,
+      "occurrence": "last"
+    },
+    "title": {
+      "fa": "روز قدس",
+      "en": "Quds Day"
+    },
+    "categories": [
+      "religious"
+    ],
+    "isHolidayInIran": false
+  }
+]

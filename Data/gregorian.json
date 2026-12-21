@@ -1,1 +1,4719 @@
-[{"id":"gregorian-01-04-93890772","type":"fixed","month":1,"day":4,"title":{"fa":"روز جهانی خط بریل","en":"World Braille Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-01-14-p3x7m","type":"fixed","month":1,"day":14,"title":{"fa":"روز جهانی منطق","en":"World Logic Day"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-01-24-q8n2v","type":"fixed","month":1,"day":24,"title":{"fa":"روز جهانی آموزش","en":"International Day of Education"},"categories":["international","unesco","united_nations"],"isHolidayInIran":false},{"id":"gregorian-01-24-r4k9t","type":"fixed","month":1,"day":24,"title":{"fa":"روز جهانی فرهنگ آفریقایی و آفریقایی‌تباران","en":"World Day for African and Afrodescendant Culture"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-01-25-b6m3x","type":"fixed","month":1,"day":25,"title":{"fa":"روز جهانی زنان در چندجانبه‌گرایی","en":"International Day of Women in Multilateralism"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-01-26-83f488fc","type":"fixed","month":1,"day":26,"title":{"fa":"روز جهانی انرژی پاک","en":"International Day of Clean Energy"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-01-27-ogldp4","type":"fixed","month":1,"day":27,"title":{"fa":"روز جهانی یادبود قربانیان هولوکاست","en":"International Day of Commemoration in Memory of the Victims of the Holocaust"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-01-28-jiqbei8","type":"fixed","month":1,"day":28,"title":{"fa":"روز جهانی همزیستی مسالمت‌آمیز","en":"International Day of Peaceful Coexistence"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-01-30-a8elp4","type":"fixed","month":1,"day":30,"title":{"fa":"روز جهانی بیماری‌های گرمسیری نادیده‌گرفته‌شده","en":"World Neglected Tropical Diseases Day"},"categories":["international","world_health_organization"],"isHolidayInIran":false},{"id":"gregorian-02-02-e6f02f9c","type":"fixed","month":2,"day":2,"title":{"fa":"روز جهانی تالاب‌ها","en":"World Wetlands Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-02-04-ng0ygz","type":"fixed","month":2,"day":4,"title":{"fa":"روز جهانی سرطان","en":"World Cancer Day"},"categories":["international"],"isHolidayInIran":false},{"id":"gregorian-02-04-0eb70eb7","type":"fixed","month":2,"day":4,"title":{"fa":"روز جهانی برادری انسانی","en":"International Day of Human Fraternity"},"categories":["international","united_nations","united_nations_alliance_of_civilizations"],"isHolidayInIran":false},{"id":"gregorian-02-06-13t848v","type":"fixed","month":2,"day":6,"title":{"fa":"روز جهانی مقابله با ختنه زنان","en":"International Day of Zero Tolerance to Female Genital Mutilation"},"categories":["international","united_nations","united_nations_population_fund","unicef"],"isHolidayInIran":false},{"id":"gregorian-02-10-2f09558a","type":"fixed","month":2,"day":10,"title":{"fa":"روز جهانی حبوبات","en":"World Pulses Day"},"categories":["international","united_nations","food_and_agriculture_organization"],"isHolidayInIran":false},{"id":"gregorian-02-10-746fd57a","type":"fixed","month":2,"day":10,"title":{"fa":"روز جهانی پلنگ عربی","en":"International Day of the Arabian Leopard"},"categories":["international","united_nations","united_nations_environment_programme"],"isHolidayInIran":false},{"id":"gregorian-02-11-15pz557","type":"fixed","month":2,"day":11,"title":{"fa":"روز جهانی زنان و دختران در علم","en":"International Day of Women and Girls in Science"},"categories":["international","united_nations","unesco","un_women"],"isHolidayInIran":false},{"id":"gregorian-02-12-c0c3ad63","type":"fixed","month":2,"day":12,"title":{"fa":"روز جهانی پیشگیری از افراط‌گرایی خشونت‌آمیز منجر به تروریسم","en":"International Day for the Prevention of Violent Extremism as and when Conducive to Terrorism"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-02-13-v612mf","type":"fixed","month":2,"day":13,"title":{"fa":"روز جهانی رادیو","en":"World Radio Day"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-02-17-4f60c6c1","type":"fixed","month":2,"day":17,"title":{"fa":"روز جهانی تاب‌آوری گردشگری","en":"Global Tourism Resilience Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-02-20-11iu8pq","type":"fixed","month":2,"day":20,"title":{"fa":"روز جهانی عدالت اجتماعی","en":"World Day of Social Justice"},"categories":["international","united_nations","international_labour_organization"],"isHolidayInIran":false},{"id":"gregorian-02-20-327aab7a","type":"fixed","month":2,"day":20,"title":{"fa":"روز یادبود قربانیان سوانح هوایی","en":"Air Crash Victims Day"},"categories":["international","international_civil_aviation_organization"],"isHolidayInIran":false},{"id":"gregorian-02-21-w7z80s","type":"fixed","month":2,"day":21,"title":{"fa":"روز جهانی زبان مادری","en":"International Mother Language Day"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-03-01-1n6tmu4","type":"fixed","month":3,"day":1,"title":{"fa":"روز جهانی تبعیض صفر","en":"Zero Discrimination Day"},"categories":["international","united_nations","unaids"],"isHolidayInIran":false},{"id":"gregorian-03-01-6112ab29","type":"fixed","month":3,"day":1,"title":{"fa":"روز جهانی علف‌های دریایی","en":"World Seagrass Day"},"categories":["international","united_nations","united_nations_environment_programme"],"isHolidayInIran":false},{"id":"gregorian-03-03-116x85s","type":"fixed","month":3,"day":3,"title":{"fa":"روز جهانی حیات وحش","en":"World Wildlife Day"},"categories":["international","united_nations","cites"],"isHolidayInIran":false},{"id":"gregorian-03-03-e6ee92cc","type":"fixed","month":3,"day":3,"title":{"fa":"روز جهانی شنوایی","en":"World Hearing Day"},"categories":["international","world_health_organization"],"isHolidayInIran":false},{"id":"gregorian-03-04-v8k2m","type":"fixed","month":3,"day":4,"title":{"fa":"روز جهانی مهندسی برای توسعه پایدار","en":"World Engineering Day for Sustainable Development"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-03-05-bf12ad06","type":"fixed","month":3,"day":5,"title":{"fa":"روز جهانی آگاهی از خلع سلاح و منع اشاعه","en":"International Day for Disarmament and Non-Proliferation Awareness"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-03-08-1rmfzx2","type":"fixed","month":3,"day":8,"title":{"fa":"روز جهانی زن","en":"International Women's Day"},"categories":["international","united_nations","un_women"],"isHolidayInIran":false},{"id":"gregorian-03-10-31626f08","type":"fixed","month":3,"day":10,"title":{"fa":"روز جهانی زنان قاضی","en":"International Day of Women Judges"},"categories":["international","united_nations","united_nations_office_on_drugs_and_crime"],"isHolidayInIran":false},{"id":"gregorian-03-14-k3r7b","type":"fixed","month":3,"day":14,"title":{"fa":"روز جهانی ریاضیات","en":"International Day of Mathematics"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-03-15-7ac3e2e9","type":"fixed","month":3,"day":15,"title":{"fa":"روز جهانی مبارزه با اسلام‌هراسی","en":"International Day to Combat Islamophobia"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-03-19-t6m8q","type":"fixed","month":3,"day":19,"title":{"fa":"روز جهانی یادگیری دیجیتال","en":"International Day for Digital Learning"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-03-20-j3judg","type":"fixed","month":3,"day":20,"title":{"fa":"روز جهانی شادی","en":"International Day of Happiness"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-03-20-imx3w3","type":"fixed","month":3,"day":20,"title":{"fa":"روز جهانی زبان فرانسه","en":"International French Language Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-03-20-f8a22e26","type":"fixed","month":3,"day":20,"title":{"fa":"روز جهانی فرانکوفونی","en":"International Francophonie Day"},"categories":["international"],"isHolidayInIran":false},{"id":"gregorian-03-21-1wspsfy","type":"fixed","month":3,"day":21,"title":{"fa":"روز جهانی مبارزه با تبعیض نژادی","en":"International Day for the Elimination of Racial Discrimination"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-03-21-1ukcb19","type":"fixed","month":3,"day":21,"title":{"fa":"روز جهانی شعر","en":"World Poetry Day"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-03-21-1pkrl0p","type":"fixed","month":3,"day":21,"title":{"fa":"روز جهانی نوروز","en":"International Day of Nowruz"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-03-21-dirmox","type":"fixed","month":3,"day":21,"title":{"fa":"روز جهانی سندرم داون","en":"World Down Syndrome Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-03-21-109m4t8","type":"fixed","month":3,"day":21,"title":{"fa":"روز جهانی جنگل","en":"International Day of Forests"},"categories":["international","united_nations","food_and_agriculture_organization","united_nations_forum_on_forests"],"isHolidayInIran":false},{"id":"gregorian-03-21-b9q5x","type":"fixed","month":3,"day":21,"title":{"fa":"روز جهانی یخچال‌های طبیعی","en":"World Day for Glaciers"},"categories":["international","unesco","united_nations","world_meteorological_organization"],"isHolidayInIran":false},{"id":"gregorian-03-22-p920ai","type":"fixed","month":3,"day":22,"title":{"fa":"روز جهانی آب","en":"World Water Day"},"categories":["international","united_nations","un_water"],"isHolidayInIran":false},{"id":"gregorian-03-23-4xg5v","type":"fixed","month":3,"day":23,"title":{"fa":"روز جهانی هواشناسی","en":"World Meteorological Day"},"categories":["international","united_nations","world_meteorological_organization"],"isHolidayInIran":false},{"id":"gregorian-03-24-e19i1t","type":"fixed","month":3,"day":24,"title":{"fa":"روز جهانی مبارزه با سل","en":"World Tuberculosis Day"},"categories":["international","united_nations","world_health_organization"],"isHolidayInIran":false},{"id":"gregorian-03-24-gu9jy7","type":"fixed","month":3,"day":24,"title":{"fa":"روز جهانی حق دانستن حقیقت درباره نقض حقوق بشر","en":"International Day for the Right to the Truth concerning Gross Human Rights Violations and for the Dignity of Victims"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-03-25-byr3bu","type":"fixed","month":3,"day":25,"title":{"fa":"روز جهانی یادبود قربانیان برده‌داری و تجارت برده فراآتلانتیک","en":"International Day of Remembrance of the Victims of Slavery and the Transatlantic Slave Trade"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-03-25-a3o967","type":"fixed","month":3,"day":25,"title":{"fa":"روز جهانی همبستگی با کارکنان بازداشت‌شده و ناپدیدشده","en":"International Day of Solidarity with Detained and Missing Staff Members"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-03-30-c532e95a","type":"fixed","month":3,"day":30,"title":{"fa":"روز جهانی پسماند صفر","en":"International Day of Zero Waste"},"categories":["international","united_nations","united_nations_environment_programme","un_habitat"],"isHolidayInIran":false},{"id":"gregorian-04-02-3460tz","type":"fixed","month":4,"day":2,"title":{"fa":"روز جهانی آگاهی از اوتیسم","en":"World Autism Awareness Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-04-04-jn18ps","type":"fixed","month":4,"day":4,"title":{"fa":"روز جهانی آگاهی از مین و کمک در عملیات مین‌زدایی","en":"International Day for Mine Awareness and Assistance in Mine Action"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-04-05-f2m7q","type":"fixed","month":4,"day":5,"title":{"fa":"روز جهانی وجدان","en":"International Day of Conscience"},"categories":["international","unesco","united_nations"],"isHolidayInIran":false},{"id":"gregorian-04-06-1toxwl1","type":"fixed","month":4,"day":6,"title":{"fa":"روز جهانی ورزش برای توسعه و صلح","en":"International Day of Sport for Development and Peace"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-04-07-135dd25","type":"fixed","month":4,"day":7,"title":{"fa":"روز جهانی درنگ در نسل‌کشی روآندا","en":"International Day of Reflection on the Genocide in Rwanda"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-04-07-s274rg","type":"fixed","month":4,"day":7,"title":{"fa":"روز جهانی بهداشت","en":"World Health Day"},"categories":["international","united_nations","world_health_organization"],"isHolidayInIran":false},{"id":"gregorian-04-12-v2u8un","type":"fixed","month":4,"day":12,"title":{"fa":"روز جهانی پرواز انسان در فضا","en":"International Day of Human Space Flight"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-04-14-d2m8qa","type":"fixed","month":4,"day":14,"title":{"fa":"روز جهانی بیماری شاگاس","en":"World Chagas Disease Day"},"categories":["international","world_health_organization","united_nations"],"isHolidayInIran":false},{"id":"gregorian-04-15-j4k8m","type":"fixed","month":4,"day":15,"title":{"fa":"روز جهانی هنر","en":"World Art Day"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-04-15-juq112","type":"fixed","month":4,"day":15,"title":{"fa":"روز جهانی تندرستی","en":"International Wellness Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-04-20-1v99i4m","type":"fixed","month":4,"day":20,"title":{"fa":"روز جهانی زبان چینی","en":"International Chinese Language Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-04-21-1orr7hw","type":"fixed","month":4,"day":21,"title":{"fa":"روز جهانی خلاقیت و نوآوری","en":"World Creativity and Innovation Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-04-22-1i9p0rh","type":"fixed","month":4,"day":22,"title":{"fa":"روز جهانی مادر زمین","en":"International Mother Earth Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-04-22-0yiqj3","type":"fixed","month":4,"day":22,"title":{"fa":"روز جهانی سبزسازی سیاره زمین","en":"International Day of Greening the Planet"},"categories":["international","united_nations","united_nations_environment_programme"],"isHolidayInIran":false},{"id":"gregorian-04-23-1sj08a0","type":"fixed","month":4,"day":23,"title":{"fa":"روز جهانی زبان اسپانیایی","en":"International Spanish Language Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-04-23-w32p1m","type":"fixed","month":4,"day":23,"title":{"fa":"روز جهانی کتاب و حق مؤلف","en":"World Book and Copyright Day"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-04-23-kafsyu","type":"fixed","month":4,"day":23,"title":{"fa":"روز جهانی زبان انگلیسی","en":"International English Language Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-04-24-9cf18e63","type":"fixed","month":4,"day":24,"title":{"fa":"روز جهانی چندجانبه‌گرایی و دیپلماسی برای صلح","en":"International Day of Multilateralism and Diplomacy for Peace"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-04-25-17cxs22","type":"fixed","month":4,"day":25,"title":{"fa":"روز جهانی مالاریا","en":"World Malaria Day"},"categories":["international","united_nations","world_health_organization"],"isHolidayInIran":false},{"id":"gregorian-04-25-m6q9x","type":"fixed","month":4,"day":25,"title":{"fa":"روز جهانی کشورهای جزیره‌ایِ کوچکِ در حال توسعه","en":"International Day for Small Island Developing States"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-04-25-083f0394","type":"fixed","month":4,"day":25,"title":{"fa":"روز جهانی نمایندگان","en":"International Delegate’s Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-04-26-165xu8j","type":"fixed","month":4,"day":26,"title":{"fa":"روز جهانی یادبود فاجعه چرنوبیل","en":"International Chernobyl Disaster Remembrance Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-04-26-1y49edz","type":"fixed","month":4,"day":26,"title":{"fa":"روز جهانی مالکیت فکری","en":"World Intellectual Property Day"},"categories":["international","united_nations","world_intellectual_property_organization"],"isHolidayInIran":false},{"id":"gregorian-04-26-70e88ccd","type":"fixed","month":4,"day":26,"title":{"fa":"روز جهانی خلبانان","en":"World Pilots’ Day"},"categories":["international"],"isHolidayInIran":false},{"id":"gregorian-04-28-2n44s1","type":"fixed","month":4,"day":28,"title":{"fa":"روز جهانی ایمنی و بهداشت در کار","en":"World Day for Safety and Health at Work"},"categories":["international","united_nations","international_labour_organization"],"isHolidayInIran":false},{"id":"gregorian-04-29-ia0b9h","type":"fixed","month":4,"day":29,"title":{"fa":"روز یادبود تمام قربانیان جنگ شیمیایی","en":"Day of Remembrance for all Victims of Chemical Warfare"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-04-29-1a79c52e","type":"fixed","month":4,"day":29,"title":{"fa":"روز جهانی یادبود قربانیان زمین‌لرزه","en":"International Day in Memory of the Victims of Earthquakes"},"categories":["international","united_nations","united_nations_office_for_disaster_risk_reduction"],"isHolidayInIran":false},{"id":"gregorian-04-30-31k7fy","type":"fixed","month":4,"day":30,"title":{"fa":"روز جهانی جاز","en":"International Jazz Day"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-05-02-1gr0yuw","type":"fixed","month":5,"day":2,"title":{"fa":"روز جهانی تن‌ماهی","en":"World Tuna Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-05-03-g96o5t","type":"fixed","month":5,"day":3,"title":{"fa":"روز جهانی آزادی مطبوعات","en":"World Press Freedom Day"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-05-04-ce8i3w","type":"fixed","month":5,"day":4,"title":{"fa":"روز یادبود کشته‌شدگان جنگ جهانی دوم","en":"Time of Remembrance and Reconciliation for Those Who Lost Their Lives during the Second World War"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-05-05-q8m4r","type":"fixed","month":5,"day":5,"title":{"fa":"روز جهانی زبان پرتغالی","en":"World Portuguese Language Day"},"categories":["international","unesco","united_nations"],"isHolidayInIran":false},{"id":"gregorian-05-05-r6n9t","type":"fixed","month":5,"day":5,"title":{"fa":"روز میراث جهانی آفریقا","en":"African World Heritage Day"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-05-05-4c4e6973","type":"fixed","month":5,"day":5,"title":{"fa":"روز جهانی بهداشت دست","en":"World Hand Hygiene Day"},"categories":["international","world_health_organization"],"isHolidayInIran":false},{"id":"gregorian-05-05-25a6c2ee","type":"fixed","month":5,"day":5,"title":{"fa":"روز جهانی ماما","en":"International Day of the Midwife"},"categories":["international"],"isHolidayInIran":false},{"id":"gregorian-05-10-enpas2","type":"fixed","month":5,"day":10,"title":{"fa":"روز جهانی پرندگان مهاجر","en":"World Migratory Bird Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-05-10-18e65413","type":"fixed","month":5,"day":10,"title":{"fa":"روز جهانی درخت آرگان","en":"International Day of Argania"},"categories":["international","united_nations","unesco","food_and_agriculture_organization","world_health_organization","united_nations_development_programme","united_nations_environment_programme"],"isHolidayInIran":false},{"id":"gregorian-05-12-006766f0","type":"fixed","month":5,"day":12,"title":{"fa":"روز جهانی سلامت گیاهان","en":"International Day of Plant Health"},"categories":["international","united_nations","food_and_agriculture_organization","international_plant_protection_convention"],"isHolidayInIran":false},{"id":"gregorian-05-15-r0kokk","type":"fixed","month":5,"day":15,"title":{"fa":"روز جهانی خانواده","en":"International Day of Families"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-05-15-42f1460c","type":"fixed","month":5,"day":15,"title":{"fa":"روز جهانی خدمات اطلاعات هوانوردی","en":"World Aeronautical Information Services Day"},"categories":["international"],"isHolidayInIran":false},{"id":"gregorian-05-16-s4p8k","type":"fixed","month":5,"day":16,"title":{"fa":"روز جهانی زندگی مشترک در صلح","en":"International Day of Living Together in Peace"},"categories":["international","unesco","united_nations"],"isHolidayInIran":false},{"id":"gregorian-05-16-t7m3q","type":"fixed","month":5,"day":16,"title":{"fa":"روز جهانی نور","en":"International Day of Light"},"categories":["international","unesco","united_nations"],"isHolidayInIran":false},{"id":"gregorian-05-17-oaiimr","type":"fixed","month":5,"day":17,"title":{"fa":"روز جهانی مخابرات و جامعه اطلاعاتی","en":"World Telecommunication and Information Society Day"},"categories":["international","united_nations","international_telecommunication_union"],"isHolidayInIran":false},{"id":"gregorian-05-19-n7hhn","type":"fixed","month":5,"day":19,"title":{"fa":"روز جهانی بازی جوانمردانه","en":"World Fair Play Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-05-20-v5k8n","type":"fixed","month":5,"day":20,"title":{"fa":"روز جهانی اندازه‌شناسی","en":"World Metrology Day"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-05-20-3baba613","type":"fixed","month":5,"day":20,"title":{"fa":"روز جهانی زنبور عسل","en":"World Bee Day"},"categories":["international","united_nations","food_and_agriculture_organization"],"isHolidayInIran":false},{"id":"gregorian-05-21-1uumq5o","type":"fixed","month":5,"day":21,"title":{"fa":"روز جهانی تنوع فرهنگی برای گفتگو و توسعه","en":"World Day for Cultural Diversity for Dialogue and Development"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-05-21-1e383c7a","type":"fixed","month":5,"day":21,"title":{"fa":"روز جهانی چای","en":"International Tea Day"},"categories":["international","united_nations","food_and_agriculture_organization"],"isHolidayInIran":false},{"id":"gregorian-05-22-u67c5z","type":"fixed","month":5,"day":22,"title":{"fa":"روز جهانی تنوع زیستی","en":"International Day for Biological Diversity"},"categories":["international","united_nations","united_nations_environment_programme","convention_on_biological_diversity"],"isHolidayInIran":false},{"id":"gregorian-05-23-1h62w1m","type":"fixed","month":5,"day":23,"title":{"fa":"روز جهانی پایان دادن به فیستول زایمانی","en":"International Day to End Obstetric Fistula"},"categories":["international","united_nations","united_nations_population_fund"],"isHolidayInIran":false},{"id":"gregorian-05-24-io9fwmy","type":"fixed","month":5,"day":24,"title":{"fa":"روز جهانی مارخور","en":"International Day of the Markhor"},"categories":["international","united_nations","united_nations_environment_programme"],"isHolidayInIran":false},{"id":"gregorian-05-25-ph689ju","type":"fixed","month":5,"day":25,"title":{"fa":"روز جهانی فوتبال","en":"World Football Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-05-28-fa545bda","type":"fixed","month":5,"day":28,"title":{"fa":"روز بهداشت قاعدگی","en":"Menstrual Hygiene Day"},"categories":["international"],"isHolidayInIran":false},{"id":"gregorian-05-29-lfp505","type":"fixed","month":5,"day":29,"title":{"fa":"روز جهانی صلح‌بانان سازمان ملل","en":"International Day of UN Peacekeepers"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-05-30-7546f92b","type":"fixed","month":5,"day":30,"title":{"fa":"روز جهانی سیب‌زمینی","en":"International Day of Potato"},"categories":["international","united_nations","food_and_agriculture_organization"],"isHolidayInIran":false},{"id":"gregorian-05-31-111ijsx","type":"fixed","month":5,"day":31,"title":{"fa":"روز جهانی بدون دخانیات","en":"World No-Tobacco Day"},"categories":["international","united_nations","world_health_organization"],"isHolidayInIran":false},{"id":"gregorian-05-31-20aef110","type":"fixed","month":5,"day":31,"title":{"fa":"روز جهانی مهمانداران پرواز","en":"International Flight Attendant Day"},"categories":["international"],"isHolidayInIran":false},{"id":"gregorian-06-01-1i2jhfc","type":"fixed","month":6,"day":1,"title":{"fa":"روز جهانی والدین","en":"Global Day of Parents"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-06-01-550240f3","type":"fixed","month":6,"day":1,"title":{"fa":"روز جهانی شیر","en":"World Milk Day"},"categories":["international","food_and_agriculture_organization"],"isHolidayInIran":false},{"id":"gregorian-06-03-9791df4c","type":"fixed","month":6,"day":3,"title":{"fa":"روز جهانی دوچرخه","en":"World Bicycle Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-06-04-gq7i39","type":"fixed","month":6,"day":4,"title":{"fa":"روز جهانی کودکان بی‌گناه قربانی تجاوز","en":"International Day of Innocent Children Victims of Aggression"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-06-05-1qed7va","type":"fixed","month":6,"day":5,"title":{"fa":"روز جهانی محیط زیست","en":"World Environment Day"},"categories":["international","united_nations","united_nations_environment_programme"],"isHolidayInIran":false},{"id":"gregorian-06-05-0a67d1ff","type":"fixed","month":6,"day":5,"title":{"fa":"روز جهانی مبارزه با ماهیگیری غیرقانونی، گزارش‌نشده و بی‌ضابطه","en":"International Day for the Fight against Illegal, Unreported and Unregulated Fishing"},"categories":["international","united_nations","food_and_agriculture_organization"],"isHolidayInIran":false},{"id":"gregorian-06-06-12qf3ws","type":"fixed","month":6,"day":6,"title":{"fa":"روز جهانی زبان روسی","en":"International Russian Language Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-06-07-b7eaf71c","type":"fixed","month":6,"day":7,"title":{"fa":"روز جهانی ایمنی مواد غذایی","en":"World Food Safety Day"},"categories":["international","united_nations","world_health_organization","food_and_agriculture_organization"],"isHolidayInIran":false},{"id":"gregorian-06-08-ll5hz7","type":"fixed","month":6,"day":8,"title":{"fa":"روز جهانی اقیانوس‌ها","en":"World Oceans Day"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-06-10-ba87eq","type":"fixed","month":6,"day":10,"title":{"fa":"روز جهانی گفت‌وگو میان تمدن‌ها","en":"International Day for Dialogue among Civilizations"},"categories":["international","united_nations","unesco","united_nations_alliance_of_civilizations"],"isHolidayInIran":false},{"id":"gregorian-06-11-upn2un","type":"fixed","month":6,"day":11,"title":{"fa":"روز جهانی بازی","en":"International Day of Play"},"categories":["international","united_nations","unicef","unesco"],"isHolidayInIran":false},{"id":"gregorian-06-12-crit54","type":"fixed","month":6,"day":12,"title":{"fa":"روز جهانی مبارزه با کار کودکان","en":"World Day Against Child Labour"},"categories":["international","united_nations","international_labour_organization"],"isHolidayInIran":false},{"id":"gregorian-06-13-1bpj59w","type":"fixed","month":6,"day":13,"title":{"fa":"روز جهانی آگاهی از آلبینیسم","en":"International Albinism Awareness Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-06-14-tquq05","type":"fixed","month":6,"day":14,"title":{"fa":"روز جهانی اهدای خون","en":"World Blood Donor Day"},"categories":["international","united_nations","world_health_organization"],"isHolidayInIran":false},{"id":"gregorian-06-15-5ze4e8","type":"fixed","month":6,"day":15,"title":{"fa":"روز جهانی آگاهی از سوءاستفاده از سالمندان","en":"World Elder Abuse Awareness Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-06-16-wz3oo7","type":"fixed","month":6,"day":16,"title":{"fa":"روز جهانی حواله‌های خانوادگی","en":"International Day of Family Remittances"},"categories":["international","united_nations","international_fund_for_agricultural_development"],"isHolidayInIran":false},{"id":"gregorian-06-17-1m7yki9","type":"fixed","month":6,"day":17,"title":{"fa":"روز جهانی مبارزه با بیابان‌زایی و خشکسالی","en":"International Day to Combat Desertification and Drought"},"categories":["international","united_nations","unesco","united_nations_convention_to_combat_desertification"],"isHolidayInIran":false},{"id":"gregorian-06-18-19i67ug","type":"fixed","month":6,"day":18,"title":{"fa":"روز جهانی گاسترونومی پایدار","en":"International Day of Sustainable Gastronomy"},"categories":["international","united_nations","food_and_agriculture_organization","unesco"],"isHolidayInIran":false},{"id":"gregorian-06-18-aiw9gi","type":"fixed","month":6,"day":18,"title":{"fa":"روز جهانی مقابله با نفرت‌پراکنی","en":"International Day for Countering Hate Speech"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-06-19-11zolcz","type":"fixed","month":6,"day":19,"title":{"fa":"روز جهانی پایان دادن به خشونت جنسی در مناطق درگیر","en":"International Day for the Elimination of Sexual Violence in Conflict"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-06-20-tiwx4b","type":"fixed","month":6,"day":20,"title":{"fa":"روز جهانی پناهندگان","en":"World Refugee Day"},"categories":["international","united_nations","united_nations_high_commissioner_for_refugees"],"isHolidayInIran":false},{"id":"gregorian-06-21-7grz23","type":"fixed","month":6,"day":21,"title":{"fa":"روز جهانی یوگا","en":"International Day of Yoga"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-06-21-ea3eab87","type":"fixed","month":6,"day":21,"title":{"fa":"روز جهانی گرامیداشت انقلاب خورشیدی","en":"International Day of the Celebration of the Solstice"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-06-23-15ah4h1","type":"fixed","month":6,"day":23,"title":{"fa":"روز جهانی بیوه‌ها","en":"International Widows' Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-06-23-11ebtcj","type":"fixed","month":6,"day":23,"title":{"fa":"روز خدمات عمومی سازمان ملل","en":"United Nations Public Service Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-06-24-bay7ji","type":"fixed","month":6,"day":24,"title":{"fa":"روز جهانی زنان در دیپلماسی","en":"International Day of Women in Diplomacy"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-06-25-osslp7","type":"fixed","month":6,"day":25,"title":{"fa":"روز جهانی دریانوردان","en":"International Day of the Seafarer"},"categories":["international","united_nations","international_maritime_organization"],"isHolidayInIran":false},{"id":"gregorian-06-26-1izpsde","type":"fixed","month":6,"day":26,"title":{"fa":"روز جهانی مبارزه با مواد مخدر و قاچاق غیرقانونی","en":"International Day against Drug Abuse and Illicit Trafficking"},"categories":["international","united_nations","united_nations_office_on_drugs_and_crime"],"isHolidayInIran":false},{"id":"gregorian-06-26-bw5iq5","type":"fixed","month":6,"day":26,"title":{"fa":"روز جهانی حمایت از قربانیان شکنجه","en":"International Day in Support of Victims of Torture"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-06-27-d2k0bl","type":"fixed","month":6,"day":27,"title":{"fa":"روز بنگاه‌های کوچک، خرد و متوسط","en":"Micro-, Small and Medium-sized Enterprises Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-06-27-1eriql8","type":"fixed","month":6,"day":27,"title":{"fa":"روز جهانی ناشنوایی-نابینایی","en":"International Day of Deafblindness"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-06-29-hd4stg","type":"fixed","month":6,"day":29,"title":{"fa":"روز جهانی مناطق استوایی","en":"International Day of the Tropics"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-06-30-xgaekq","type":"fixed","month":6,"day":30,"title":{"fa":"روز جهانی سیارک","en":"International Asteroid Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-06-30-7ec2ff64","type":"fixed","month":6,"day":30,"title":{"fa":"روز جهانی پارلمان‌گرایی","en":"International Day of Parliamentarism"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-07-06-pw2m3e","type":"fixed","month":7,"day":6,"title":{"fa":"روز جهانی توسعه روستایی","en":"World Rural Development Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-07-07-b8p3q","type":"fixed","month":7,"day":7,"title":{"fa":"روز جهانی زبان سواحیلی","en":"Kiswahili Language Day"},"categories":["international","unesco","united_nations"],"isHolidayInIran":false},{"id":"gregorian-07-11-uiom41y","type":"fixed","month":7,"day":11,"title":{"fa":"روز جهانی تامل در نسل‌کشی سربرنیتسا","en":"International Day of Reflection on the Srebrenica Genocide"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-07-11-jfqimv3","type":"fixed","month":7,"day":11,"title":{"fa":"روز جهانی اسب","en":"World Horse Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-07-11-afb1pb","type":"fixed","month":7,"day":11,"title":{"fa":"روز جهانی جمعیت","en":"World Population Day"},"categories":["international","united_nations","united_nations_development_programme","united_nations_population_fund"],"isHolidayInIran":false},{"id":"gregorian-07-12-afb1pb","type":"fixed","month":7,"day":12,"title":{"fa":"روز جهانی امید","en":"International Day of Hope"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-07-12-3086c703","type":"fixed","month":7,"day":12,"title":{"fa":"روز جهانی مقابله با طوفان‌های شن و گردوغبار","en":"International Day of Combating Sand and Dust Storms"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-07-15-oao0gy","type":"fixed","month":7,"day":15,"title":{"fa":"روز جهانی مهارت‌آموزی جوانان","en":"World Youth Skills Day"},"categories":["international","united_nations","international_labour_organization","unesco"],"isHolidayInIran":false},{"id":"gregorian-07-18-19ogelk","type":"fixed","month":7,"day":18,"title":{"fa":"روز جهانی نلسون ماندلا","en":"Nelson Mandela International Day"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-07-20-c8d85d27","type":"fixed","month":7,"day":20,"title":{"fa":"روز جهانی شطرنج","en":"World Chess Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-07-20-eea428c8","type":"fixed","month":7,"day":20,"title":{"fa":"روز جهانی ماه","en":"International Moon Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-07-25-i5mv8d","type":"fixed","month":7,"day":25,"title":{"fa":"روز جهانی پیشگیری از غرق شدن","en":"World Drowning Prevention Day"},"categories":["international","world_health_organization","united_nations"],"isHolidayInIran":false},{"id":"gregorian-07-25-8dyqi2","type":"fixed","month":7,"day":25,"title":{"fa":"روز جهانی بهزیستی قضایی","en":"International Day for Judicial Well-being"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-07-25-hwiv98","type":"fixed","month":7,"day":25,"title":{"fa":"روز جهانی زنان و دختران آفریقایی‌تبار","en":"International Day of Women and Girls of African Descent"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-07-26-d4k8v","type":"fixed","month":7,"day":26,"title":{"fa":"روز جهانی حفاظت از زیست‌بوم مانگروها","en":"International Day for the Conservation of the Mangrove Ecosystem"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-07-28-12gr6r4","type":"fixed","month":7,"day":28,"title":{"fa":"روز جهانی هپاتیت","en":"World Hepatitis Day"},"categories":["international","united_nations","world_health_organization"],"isHolidayInIran":false},{"id":"gregorian-07-30-kgqhwr","type":"fixed","month":7,"day":30,"title":{"fa":"روز جهانی دوستی","en":"International Day of Friendship"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-07-30-m9tk8d","type":"fixed","month":7,"day":30,"title":{"fa":"روز جهانی مبارزه با قاچاق انسان","en":"World Day against Trafficking in Persons"},"categories":["international","united_nations","united_nations_office_on_drugs_and_crime"],"isHolidayInIran":false},{"id":"gregorian-08-06-13uioyq","type":"fixed","month":8,"day":6,"title":{"fa":"روز جهانی آگاهی از نیازها و چالش‌های ویژه توسعه کشورهای درحال‌توسعه محصور در خشکی","en":"International Day of Awareness of the Special Development Needs and Challenges of Landlocked Developing Countries"},"categories":["international","united_nations","un_ohrlls"],"isHolidayInIran":false},{"id":"gregorian-08-09-1qb7syk","type":"fixed","month":8,"day":9,"title":{"fa":"روز جهانی بومیان","en":"International Day of the World's Indigenous Peoples"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-08-11-72a39fe0","type":"fixed","month":8,"day":11,"title":{"fa":"روز جهانی ساز استیل‌پن","en":"World Steelpan Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-08-12-9xnnbv","type":"fixed","month":8,"day":12,"title":{"fa":"روز جهانی جوانان","en":"International Youth Day"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-08-19-1oy2qmb","type":"fixed","month":8,"day":19,"title":{"fa":"روز جهانی بشردوستی","en":"World Humanitarian Day"},"categories":["international","united_nations","office_for_the_coordination_of_humanitarian_affairs"],"isHolidayInIran":false},{"id":"gregorian-08-21-1wlrty0","type":"fixed","month":8,"day":21,"title":{"fa":"روز جهانی مسجد","en":"World Mosque Day"},"categories":["government"],"isHolidayInIran":false},{"id":"gregorian-08-21-g3n7m","type":"fixed","month":8,"day":21,"title":{"fa":"روز جهانی میراث فرهنگی زیر آب","en":"International Day for Underwater Cultural Heritage"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-08-21-4c66bb38","type":"fixed","month":8,"day":21,"title":{"fa":"روز جهانی یادبود و بزرگداشت قربانیان تروریسم","en":"International Day of Remembrance and Tribute to the Victims of Terrorism"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-08-22-c349bded","type":"fixed","month":8,"day":22,"title":{"fa":"روز جهانی یادبود قربانیان خشونت بر پایه‌ی دین یا باور","en":"International Day Commemorating the Victims of Acts of Violence Based on Religion or Belief"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-08-27-qjwi25","type":"fixed","month":8,"day":27,"title":{"fa":"روز جهانی دریاچه‌ها","en":"World Lake Day"},"categories":["international","united_nations","united_nations_environment_programme"],"isHolidayInIran":false},{"id":"gregorian-08-23-ettdd2","type":"fixed","month":8,"day":23,"title":{"fa":"یادبود تجارت برده و لغو آن","en":"the Remembrance of the Slave Trade and Its Abolition"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-08-29-1fthamc","type":"fixed","month":8,"day":29,"title":{"fa":"روز جهانی مبارزه با آزمایش‌های هسته‌ای","en":"International Day against Nuclear Tests"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-08-30-9ez36c","type":"fixed","month":8,"day":30,"title":{"fa":"روز جهانی قربانیان ناپدیدشدن اجباری","en":"International Day of the Victims of Enforced Disappearances"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-08-31-yijc87","type":"fixed","month":8,"day":31,"title":{"fa":"روز جهانی هوش مصنوعی امن، مقاوم و قابل اعتماد","en":"International Day of Safe, Secure and Trustworthy Artificial Intelligence"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-08-31-a912dc8d","type":"fixed","month":8,"day":31,"title":{"fa":"روز جهانی آفریقایی‌تباران","en":"International Day for People of African Descent"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-09-05-yiqx27","type":"fixed","month":9,"day":5,"title":{"fa":"روز جهانی زنان و دختران بومی","en":"International Day of the World’s Indigenous Women and Girls"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-09-05-n4cxvg","type":"fixed","month":9,"day":5,"title":{"fa":"روز جهانی خیریه","en":"International Day of Charity"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-09-07-joskkve","type":"fixed","month":9,"day":7,"title":{"fa":"روز جهانی هوای پاک برای آسمان آبی","en":"International Day of Clean Air for Blue Skies"},"categories":["international","united_nations","united_nations_environment_programme"],"isHolidayInIran":false},{"id":"gregorian-09-07-99b29236","type":"fixed","month":9,"day":7,"title":{"fa":"روز جهانی همکاری پلیس","en":"International Day of Police Cooperation"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-09-07-84fb42fe","type":"fixed","month":9,"day":7,"title":{"fa":"روز جهانی آگاهی از دیستروفی عضلانی دوشن","en":"World Duchenne Awareness Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-09-08-1xr7hjt","type":"fixed","month":9,"day":8,"title":{"fa":"روز جهانی سوادآموزی","en":"International Literacy Day"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-09-09-k7m3v","type":"fixed","month":9,"day":9,"title":{"fa":"روز جهانی حفاظت از آموزش در هنگام جنگ","en":"International Day to Protect Education from Attack"},"categories":["international","unesco","united_nations","unicef"],"isHolidayInIran":false},{"id":"gregorian-09-10-81a94945","type":"fixed","month":9,"day":10,"title":{"fa":"روز جهانی پیشگیری از خودکشی","en":"World Suicide Prevention Day"},"categories":["international","world_health_organization"],"isHolidayInIran":false},{"id":"gregorian-09-12-ipcdyq","type":"fixed","month":9,"day":12,"title":{"fa":"روز سازمان ملل برای همکاری جنوب-جنوب","en":"United Nations Day for South-South Cooperation"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-09-13-l4q8p","type":"fixed","month":9,"day":13,"title":{"fa":"روز جهانی غارها و کارست","en":"International Day for Caves and Karst"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-09-15-gdtpvk","type":"fixed","month":9,"day":15,"title":{"fa":"روز جهانی دموکراسی","en":"International Day of Democracy"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-09-16-yqily91","type":"fixed","month":9,"day":16,"title":{"fa":"روز جهانی علم، فناوری و نوآوری برای جنوب","en":"International Day of Science, Technology and Innovation for the South"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-09-16-11kly1k","type":"fixed","month":9,"day":16,"title":{"fa":"روز جهانی حفاظت از لایه اوزون","en":"International Day for the Preservation of the Ozone Layer"},"categories":["international","united_nations","united_nations_environment_programme"],"isHolidayInIran":false},{"id":"gregorian-09-16-156d4b6a","type":"fixed","month":9,"day":16,"title":{"fa":"روز جهانی قلب‌شناسی مداخله‌ای","en":"International Day for Interventional Cardiology"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-09-17-k7br4q","type":"fixed","month":9,"day":17,"title":{"fa":"روز جهانی ایمنی بیمار","en":"World Patient Safety Day"},"categories":["international","world_health_organization","united_nations"],"isHolidayInIran":false},{"id":"gregorian-09-18-e1d92223","type":"fixed","month":9,"day":18,"title":{"fa":"روز جهانی دستمزد برابر","en":"International Equal Pay Day"},"categories":["international","united_nations","international_labour_organization","un_women"],"isHolidayInIran":false},{"id":"gregorian-09-20-k3t2y1k","type":"fixed","month":9,"day":20,"title":{"fa":"روز جهانی پاکیزه‌سازی","en":"World Cleanup Day"},"categories":["international","united_nations","un_habitat"],"isHolidayInIran":false},{"id":"gregorian-09-20-n8r5q","type":"fixed","month":9,"day":20,"title":{"fa":"روز جهانی ورزشِ دانشگاه","en":"International Day of University Sport"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-09-21-fez5ck","type":"fixed","month":9,"day":21,"title":{"fa":"روز جهانی صلح","en":"International Day of Peace"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-09-23-a332b6f0","type":"fixed","month":9,"day":23,"title":{"fa":"روز جهانی زبان‌های اشاره","en":"International Day of Sign Languages"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-09-26-1lwpc6m","type":"fixed","month":9,"day":26,"title":{"fa":"روز جهانی حذف کامل سلاح‌های هسته‌ای","en":"International Day for the Total Elimination of Nuclear Weapons"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-09-26-ebdeb5d4","type":"fixed","month":9,"day":26,"title":{"fa":"روز جهانی پیشگیری از بارداری","en":"World Contraception Day"},"categories":["international"],"isHolidayInIran":false},{"id":"gregorian-09-27-1d9nz9a","type":"fixed","month":9,"day":27,"title":{"fa":"روز جهانی گردشگری","en":"World Tourism Day"},"categories":["international","united_nations","un_tourism"],"isHolidayInIran":false},{"id":"gregorian-09-28-bwhrw6","type":"fixed","month":9,"day":28,"title":{"fa":"روز جهانی دسترسی همگانی به اطلاعات","en":"International Day for Universal Access to Information"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-09-28-u77mh8","type":"fixed","month":9,"day":28,"title":{"fa":"روز جهانی هاری","en":"World Rabies Day"},"categories":["international"],"isHolidayInIran":false},{"id":"gregorian-09-29-8kpksva","type":"fixed","month":9,"day":29,"title":{"fa":"روز جهانی آگاهی از اتلاف و هدررفت غذا","en":"International Day of Awareness of Food Loss and Waste"},"categories":["international","united_nations","food_and_agriculture_organization","united_nations_environment_programme"],"isHolidayInIran":false},{"id":"gregorian-09-30-1pkjkvb","type":"fixed","month":9,"day":30,"title":{"fa":"روز جهانی ترجمه","en":"International Translation Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-10-01-hgda2j","type":"fixed","month":10,"day":1,"title":{"fa":"روز جهانی قهوه","en":"International Coffee Day"},"categories":["international","united_nations","food_and_agriculture_organization"],"isHolidayInIran":false},{"id":"gregorian-10-01-wd0rie","type":"fixed","month":10,"day":1,"title":{"fa":"روز جهانی سالمندان","en":"International Day of Older Persons"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-10-02-17dot1z","type":"fixed","month":10,"day":2,"title":{"fa":"روز جهانی عدم خشونت","en":"International Day of Non-Violence"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-10-05-1ho5zxt","type":"fixed","month":10,"day":5,"title":{"fa":"روز جهانی معلم","en":"World Teachers' Day"},"categories":["international","united_nations","unesco","international_labour_organization","unicef"],"isHolidayInIran":false},{"id":"gregorian-10-06-s4p9q","type":"fixed","month":10,"day":6,"title":{"fa":"روز جهانی تنوع زمین‌شناختی","en":"International Geodiversity Day"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-10-07-dd520235","type":"fixed","month":10,"day":7,"title":{"fa":"روز جهانی پنبه","en":"World Cotton Day"},"categories":["international","united_nations","food_and_agriculture_organization","united_nations_conference_on_trade_and_development","united_nations_industrial_development_organization","united_nations_environment_programme","world_trade_organization","international_trade_centre"],"isHolidayInIran":false},{"id":"gregorian-10-09-joe8gc","type":"fixed","month":10,"day":9,"title":{"fa":"روز جهانی پست","en":"World Post Day"},"categories":["international","united_nations","universal_postal_union"],"isHolidayInIran":false},{"id":"gregorian-10-10-n62nns","type":"fixed","month":10,"day":10,"title":{"fa":"روز جهانی بهداشت روان","en":"World Mental Health Day"},"categories":["international","united_nations","world_health_organization"],"isHolidayInIran":false},{"id":"gregorian-10-11-1pl5oj","type":"fixed","month":10,"day":11,"title":{"fa":"روز جهانی دختر بچه‌ها","en":"International Day of the Girl Child"},"categories":["international","united_nations","unesco","unicef","united_nations_population_fund","un_women"],"isHolidayInIran":false},{"id":"gregorian-10-13-5jplu7","type":"fixed","month":10,"day":13,"title":{"fa":"روز جهانی کاهش بلایای طبیعی","en":"International Day for Disaster Reduction"},"categories":["international","united_nations","unesco","united_nations_office_for_disaster_risk_reduction"],"isHolidayInIran":false},{"id":"gregorian-10-15-1khe4z6","type":"fixed","month":10,"day":15,"title":{"fa":"روز جهانی زنان روستایی","en":"International Day of Rural Women"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-10-16-155u6yd","type":"fixed","month":10,"day":16,"title":{"fa":"روز جهانی غذا","en":"World Food Day"},"categories":["international","united_nations","food_and_agriculture_organization"],"isHolidayInIran":false},{"id":"gregorian-10-17-w5m8r","type":"fixed","month":10,"day":17,"title":{"fa":"روز جهانی میراث فرهنگی ناملموس","en":"International Day of the Intangible Cultural Heritage"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-10-17-1fmk6qm","type":"fixed","month":10,"day":17,"title":{"fa":"روز جهانی ریشه‌کنی فقر","en":"International Day for the Eradication of Poverty"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-10-20-e688174c","type":"fixed","month":10,"day":20,"title":{"fa":"روز جهانی کنترل‌کنندگان ترافیک هوایی","en":"International Day of the Air Traffic Controller"},"categories":["international"],"isHolidayInIran":false},{"id":"gregorian-10-23-yiiqn6","type":"fixed","month":10,"day":23,"title":{"fa":"روز جهانی پلنگ برفی","en":"International Day of the Snow Leopard"},"categories":["international","united_nations","united_nations_environment_programme"],"isHolidayInIran":false},{"id":"gregorian-10-24-1ikybw2","type":"fixed","month":10,"day":24,"title":{"fa":"روز سازمان ملل متحد","en":"United Nations Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-10-24-1m51gqj","type":"fixed","month":10,"day":24,"title":{"fa":"روز جهانی اطلاعات توسعه","en":"World Development Information Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-10-27-gdg9yw","type":"fixed","month":10,"day":27,"title":{"fa":"روز جهانی میراث دیداری-شنیداری","en":"World Day for Audiovisual Heritage"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-10-29-z6m3q","type":"fixed","month":10,"day":29,"title":{"fa":"روز جهانی کدنویسی","en":"World Coding Day"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-10-29-adew3uu","type":"fixed","month":10,"day":29,"title":{"fa":"روز جهانی مراقبت و حمایت","en":"International Day of Care and Support"},"categories":["international","united_nations","international_labour_organization","un_women","office_of_the_high_commissioner_for_human_rights"],"isHolidayInIran":false},{"id":"gregorian-10-31-1cfx8v5","type":"fixed","month":10,"day":31,"title":{"fa":"روز جهانی شهرها","en":"World Cities Day"},"categories":["international","united_nations","un_habitat"],"isHolidayInIran":false},{"id":"gregorian-11-02-r26rr8","type":"fixed","month":11,"day":2,"title":{"fa":"روز جهانی پایان دادن به مصونیت از مجازات برای جرایم علیه روزنامه‌نگاران","en":"International Day to End Impunity for Crimes against Journalists"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-11-03-b7k4m","type":"fixed","month":11,"day":3,"title":{"fa":"روز جهانی مناطق حفاظت‌شده‌ی زیست‌کره","en":"International Day for Biosphere Reserves"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-11-05-74n96g","type":"fixed","month":11,"day":5,"title":{"fa":"روز جهانی آگاهی از سونامی","en":"World Tsunami Awareness Day"},"categories":["international","united_nations","unesco","united_nations_office_for_disaster_risk_reduction"],"isHolidayInIran":false},{"id":"gregorian-11-05-c8p3q","type":"fixed","month":11,"day":5,"title":{"fa":"روز جهانی زبان رومی","en":"World Day of Romani Language"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-11-06-50xihe","type":"fixed","month":11,"day":6,"title":{"fa":"روز جهانی پیشگیری از بهره‌برداری از محیط زیست در جنگ و مخاصمات مسلحانه","en":"International Day for Preventing the Exploitation of the Environment in War and Armed Conflict"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-11-06-e4q8k","type":"fixed","month":11,"day":6,"title":{"fa":"روز جهانی مقابله با خشونت و قلدری در مدرسه، از جمله قلدری سایبری","en":"International Day against Violence and Bullying at School, including Cyberbullying"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-11-10-zd83gj","type":"fixed","month":11,"day":10,"title":{"fa":"روز جهانی علم برای صلح و توسعه","en":"World Science Day for Peace and Development"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-11-14-g3k7n","type":"fixed","month":11,"day":14,"title":{"fa":"روز جهانی مقابله با قاچاق غیرقانونی اموال فرهنگی","en":"International Day against Illicit Trafficking in Cultural Property"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-11-14-1fj0ygs","type":"fixed","month":11,"day":14,"title":{"fa":"روز جهانی دیابت","en":"World Diabetes Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-11-15-uqi2so9","type":"fixed","month":11,"day":15,"title":{"fa":"روز جهانی مبارزه با جرایم سازمان‌یافته فراملی","en":"International Day for the Prevention of and Fight against All Forms of Transnational Organized Crime"},"categories":["international","united_nations","united_nations_office_on_drugs_and_crime"],"isHolidayInIran":false},{"id":"gregorian-11-15-l9ds2w","type":"fixed","month":11,"day":15,"title":{"fa":"روز جهانی نوزادان نارس","en":"World Prematurity Day"},"categories":["international","world_health_organization"],"isHolidayInIran":false},{"id":"gregorian-11-16-ec62j4","type":"fixed","month":11,"day":16,"title":{"fa":"روز جهانی مدارا","en":"International Day for Tolerance"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-11-16-euw27i","type":"fixed","month":11,"day":16,"title":{"fa":"روز جهانی رژیم غذایی مدیترانه‌ای","en":"International Day of the Mediterranean Diet"},"categories":["international","united_nations","food_and_agriculture_organization"],"isHolidayInIran":false},{"id":"gregorian-11-17-m6fv8p","type":"fixed","month":11,"day":17,"title":{"fa":"روز جهانی ریشه‌کنی سرطان دهانه رحم","en":"World Cervical Cancer Elimination Day"},"categories":["international","world_health_organization"],"isHolidayInIran":false},{"id":"gregorian-11-18-j7q3k","type":"fixed","month":11,"day":18,"title":{"fa":"روز جهانی هنر اسلامی","en":"International Day of Islamic Art"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-11-18-3a8c01ab","type":"fixed","month":11,"day":18,"title":{"fa":"روز جهانی پیشگیری و بهبودی از بهره‌کشی، آزار و خشونت جنسی علیه کودکان","en":"World Day for the Prevention of and Healing from Child Sexual Exploitation, Abuse and Violence"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-11-19-srnn94","type":"fixed","month":11,"day":19,"title":{"fa":"روز جهانی توالت","en":"World Toilet Day"},"categories":["international","united_nations","un_water"],"isHolidayInIran":false},{"id":"gregorian-11-20-150i9lr","type":"fixed","month":11,"day":20,"title":{"fa":"روز جهانی صنعتی‌سازی آفریقا","en":"International Africa Industrialization Day"},"categories":["international","united_nations","united_nations_industrial_development_organization"],"isHolidayInIran":false},{"id":"gregorian-11-20-8pulgp","type":"fixed","month":11,"day":20,"title":{"fa":"روز جهانی کودک","en":"Universal Children's Day"},"categories":["international","united_nations","unicef"],"isHolidayInIran":false},{"id":"gregorian-11-20-k8m4v","type":"fixed","month":11,"day":20,"title":{"fa":"روز جهانی فلسفه","en":"World Philosophy Day"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-11-21-9efknd","type":"fixed","month":11,"day":21,"title":{"fa":"روز جهانی تلویزیون","en":"World Television Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-11-24-qyu2su2","type":"fixed","month":11,"day":24,"title":{"fa":"روز جهانی دوقلوهای به‌هم‌چسبیده","en":"World Conjoined Twins Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-11-25-1mpp4fo","type":"fixed","month":11,"day":25,"title":{"fa":"روز جهانی پایان دادن به خشونت علیه زنان","en":"International Day for the Elimination of Violence against Women"},"categories":["international","united_nations","un_women"],"isHolidayInIran":false},{"id":"gregorian-11-26-m4r7q","type":"fixed","month":11,"day":26,"title":{"fa":"روز جهانی درخت زیتون","en":"World Olive Tree Day"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-11-26-cd7de406","type":"fixed","month":11,"day":26,"title":{"fa":"روز جهانی حمل‌ونقل پایدار","en":"World Sustainable Transport Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-11-27-hqienv","type":"fixed","month":11,"day":27,"title":{"fa":"روز جهانی ریشه‌کنی ازدواج زودهنگام و اجباری با کودک","en":"International Day for the Elimination of Child, Early and Forced Marriage"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-11-27-n5k9m","type":"fixed","month":11,"day":27,"title":{"fa":"روز جهانی مشارکت در علم برای توسعه پایدار","en":"International Day of Engagement in Science for Sustainable Development"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-11-29-qyobs4","type":"fixed","month":11,"day":29,"title":{"fa":"روز جهانی همبستگی با مردم فلسطین","en":"International Day of Solidarity with the Palestinian People"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-12-01-14uslvu","type":"fixed","month":12,"day":1,"title":{"fa":"روز جهانی ایدز","en":"World AIDS Day"},"categories":["international","united_nations","world_health_organization","unaids"],"isHolidayInIran":false},{"id":"gregorian-12-02-r5n8p","type":"fixed","month":12,"day":2,"title":{"fa":"روز جهانی آینده‌ها","en":"World Futures Day"},"categories":["international","unesco"],"isHolidayInIran":false},{"id":"gregorian-12-02-1jeqau3","type":"fixed","month":12,"day":2,"title":{"fa":"روز جهانی لغو برده‌داری","en":"International Day for the Abolition of Slavery"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-12-03-1xuxydk","type":"fixed","month":12,"day":3,"title":{"fa":"روز جهانی افراد دارای معلولیت","en":"International Day of Persons with Disabilities"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-12-04-uqomvi2","type":"fixed","month":12,"day":4,"title":{"fa":"روز جهانی مقابله با اقدامات قهری یک‌جانبه","en":"International Day Against Unilateral Coercive Measures"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-12-04-98934668","type":"fixed","month":12,"day":4,"title":{"fa":"روز جهانی بانک‌ها","en":"International Day of Banks"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-12-05-mr9t2l","type":"fixed","month":12,"day":5,"title":{"fa":"روز جهانی داوطلبان برای توسعه اقتصادی و اجتماعی","en":"International Volunteer Day for Economic and Social Development"},"categories":["international","united_nations","united_nations_volunteers"],"isHolidayInIran":false},{"id":"gregorian-12-05-189atzb","type":"fixed","month":12,"day":5,"title":{"fa":"روز جهانی خاک","en":"World Soil Day"},"categories":["international","united_nations","food_and_agriculture_organization"],"isHolidayInIran":false},{"id":"gregorian-12-07-cywzq1","type":"fixed","month":12,"day":7,"title":{"fa":"روز جهانی هوانوردی غیرنظامی","en":"International Civil Aviation Day"},"categories":["international","united_nations","international_civil_aviation_organization"],"isHolidayInIran":false},{"id":"gregorian-12-09-1enj55s","type":"fixed","month":12,"day":9,"title":{"fa":"روز جهانی مبارزه با فساد","en":"International Anti-Corruption Day"},"categories":["international","united_nations","united_nations_office_on_drugs_and_crime","united_nations_development_programme"],"isHolidayInIran":false},{"id":"gregorian-12-09-9h8vxy","type":"fixed","month":12,"day":9,"title":{"fa":"یادبود و کرامت قربانیان جنایت نسل‌کشی و پیشگیری از آن","en":"Commemoration and Dignity of the Victims of the Crime of Genocide and of the Prevention of this Crime"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-12-10-1uqasic","type":"fixed","month":12,"day":10,"title":{"fa":"روز جهانی حقوق بشر","en":"Human Rights Day"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-12-11-hbh7mx","type":"fixed","month":12,"day":11,"title":{"fa":"روز جهانی کوهستان","en":"International Mountain Day"},"categories":["international","united_nations","food_and_agriculture_organization"],"isHolidayInIran":false},{"id":"gregorian-12-12-1fcm2lc","type":"fixed","month":12,"day":12,"title":{"fa":"روز جهانی بی‌طرفی","en":"International Day of Neutrality"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-12-12-b02f885d","type":"fixed","month":12,"day":12,"title":{"fa":"روز جهانی پوشش همگانی سلامت","en":"International Universal Health Coverage Day"},"categories":["international","united_nations","world_health_organization"],"isHolidayInIran":false},{"id":"gregorian-12-14-iq2m7jq","type":"fixed","month":12,"day":14,"title":{"fa":"روز جهانی مقابله با استعمار در تمامی اشکال و نمودهای آن","en":"International Day against Colonialism in All its Forms and Manifestations"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-12-15-qyi2mjq","type":"fixed","month":12,"day":15,"title":{"fa":"روز جهانی خانواده زبان‌های ترکی","en":"World Turkic Language Family Day"},"categories":["international","unesco","united_nations"],"isHolidayInIran":false},{"id":"gregorian-12-18-1edt6xv","type":"fixed","month":12,"day":18,"title":{"fa":"روز جهانی زبان عربی","en":"International Arabic Language Day"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-12-18-17yk2y3","type":"fixed","month":12,"day":18,"title":{"fa":"روز جهانی مهاجران","en":"International Migrants Day"},"categories":["international","united_nations","unesco","international_organization_for_migration"],"isHolidayInIran":false},{"id":"gregorian-12-19-uqvk332","type":"fixed","month":12,"day":19,"title":{"fa":"روز جهانی به‌رسمیت‌شناختن زنان جستجوگر افراد مفقود","en":"International Day of Recognition for Women Searchers of Missing Persons"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-12-20-bjn7gn","type":"fixed","month":12,"day":20,"title":{"fa":"روز جهانی همبستگی انسانی","en":"International Human Solidarity Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-12-21-bai2nu","type":"fixed","month":12,"day":21,"title":{"fa":"روز جهانی مدیتیشن","en":"World Meditation Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-12-21-1b63bbf7","type":"fixed","month":12,"day":21,"title":{"fa":"روز جهانی بسکتبال","en":"World Basketball Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-12-24-uqio28v","type":"fixed","month":12,"day":24,"title":{"fa":"روز جهانی مقابله با جرایم سایبری","en":"International Anti-Cybercrime Day"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-12-25-biljnu","type":"fixed","month":12,"day":25,"title":{"fa":"کریسمس","en":"Christmas"},"categories":["international","religious"],"isHolidayInIran":false},{"id":"gregorian-12-27-abn0kb","type":"fixed","month":12,"day":27,"title":{"fa":"روز جهانی آمادگی در برابر همه‌گیری‌ها","en":"International Day of Epidemic Preparedness"},"categories":["international","united_nations","world_health_organization"],"isHolidayInIran":false},{"id":"gregorian-02-01-95cc06ce","type":"relative","rule":{"base":"fixed-date","month":2,"day":1,"durationDays":7},"title":{"fa":"هفته‌ی جهانی همبستگی بین ادیان","en":"World Interfaith Harmony Week"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-03-21-7cb1c02b","type":"relative","rule":{"base":"fixed-date","month":3,"day":21,"durationDays":7},"title":{"fa":"هفته‌ی همبستگی با مبارزان علیه نژادپرستی و تبعیض نژادی","en":"Week of Solidarity with the Peoples Struggling against Racism and Racial Discrimination"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-04-24-b5f65745","type":"relative","rule":{"base":"fixed-date","month":4,"day":24,"durationDays":7},"title":{"fa":"هفته‌ی جهانی ایمن‌سازی","en":"World Immunization Week"},"categories":["international","united_nations","world_health_organization"],"isHolidayInIran":false},{"id":"gregorian-05-25-801b42a1","type":"relative","rule":{"base":"fixed-date","month":5,"day":25,"durationDays":7},"title":{"fa":"هفته‌ی همبستگی با مردمان سرزمین‌های فاقد خودگردانی","en":"Week of Solidarity with the Peoples of Non-Self-Governing Territories"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-08-01-41ecf0e3","type":"relative","rule":{"base":"fixed-date","month":8,"day":1,"durationDays":7},"title":{"fa":"هفته‌ی جهانی تغذیه با شیر مادر","en":"World Breastfeeding Week"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-10-04-67fa3a55","type":"relative","rule":{"base":"fixed-date","month":10,"day":4,"durationDays":7},"title":{"fa":"هفته‌ی جهانی فضا","en":"World Space Week"},"categories":["international","united_nations","united_nations_office_for_outer_space_affairs"],"isHolidayInIran":false},{"id":"gregorian-10-24-e7e746fa","type":"relative","rule":{"base":"fixed-date","month":10,"day":24,"durationDays":7},"title":{"fa":"هفته‌ی خلع سلاح","en":"Disarmament Week"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-10-24-3b468a69","type":"relative","rule":{"base":"fixed-date","month":10,"day":24,"durationDays":8},"title":{"fa":"هفته‌ی جهانی سواد رسانه‌ای و اطلاعاتی","en":"Global Media and Information Literacy Week"},"categories":["international","united_nations","unesco"],"isHolidayInIran":false},{"id":"gregorian-11-09-a717f65b","type":"relative","rule":{"base":"fixed-date","month":11,"day":9,"durationDays":7},"title":{"fa":"هفته‌ی جهانی علم و صلح","en":"International Week of Science and Peace"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-11-18-bca48a79","type":"relative","rule":{"base":"fixed-date","month":11,"day":18,"durationDays":7},"title":{"fa":"هفته‌ی جهانی آگاهی از مقاومت ضدمیکروبی","en":"World Antimicrobial Resistance Awareness Week"},"categories":["international","united_nations","world_health_organization","food_and_agriculture_organization","united_nations_environment_programme"],"isHolidayInIran":false},{"id":"gregorian-11-25-e059d9c8","type":"relative","rule":{"base":"fixed-date","month":11,"day":25,"durationDays":16},"title":{"fa":"۱۶ روز کنشگری علیه خشونت مبتنی بر جنسیت","en":"16 Days of Activism against Gender-Based Violence"},"categories":["international"],"isHolidayInIran":false},{"id":"gregorian-mothers-day","type":"relative","rule":{"base":"nth-weekday-of-month","month":5,"weekday":0,"occurrence":"second"},"title":{"fa":"روز جهانی مادر","en":"World Mother's Day"},"categories":["international"],"isHolidayInIran":false},{"id":"gregorian-thanksgiving","type":"relative","rule":{"base":"nth-weekday-of-month","month":11,"weekday":4,"occurrence":"fourth"},"title":{"fa":"روز شکرگزاری","en":"Thanksgiving Day"},"categories":["international"],"isHolidayInIran":false},{"id":"gregorian-easter","type":"relative","rule":{"base":"computus","offsetDays":0},"title":{"fa":"عید پاک","en":"Easter Sunday"},"categories":["international","religious"],"isHolidayInIran":false},{"id":"gregorian-migratory-bird-day-may","type":"relative","rule":{"base":"nth-weekday-of-month","month":5,"weekday":6,"occurrence":"second"},"title":{"fa":"روز جهانی پرندگان مهاجر بهار","en":"World Migratory Bird Day (Spring)"},"categories":["international","united_nations","convention_on_migratory_species","aewa"],"isHolidayInIran":false},{"id":"gregorian-migratory-bird-day-october","type":"relative","rule":{"base":"nth-weekday-of-month","month":10,"weekday":6,"occurrence":"second"},"title":{"fa":"روز جهانی پرندگان مهاجر پاییز","en":"World Migratory Bird Day (Autumn)"},"categories":["international","united_nations","convention_on_migratory_species","aewa"],"isHolidayInIran":false},{"id":"gregorian-maritime-day","type":"relative","rule":{"base":"month-weekday","month":9,"weekday":4,"occurrence":"last"},"title":{"fa":"روز جهانی دریانوردی","en":"World Maritime Day"},"categories":["international","united_nations","international_maritime_organization"],"isHolidayInIran":false},{"id":"gregorian-leprosy-day","type":"relative","rule":{"base":"nth-weekday-of-month","month":1,"weekday":0,"occurrence":"last"},"title":{"fa":"روز جهانی جذام","en":"World Leprosy Day"},"categories":["international"],"isHolidayInIran":false},{"id":"gregorian-girls-in-ict-day","type":"relative","rule":{"base":"nth-weekday-of-month","month":4,"weekday":4,"occurrence":"fourth"},"title":{"fa":"روز جهانی دختران در فناوری اطلاعات و ارتباطات","en":"International Girls in ICT Day"},"categories":["international","united_nations","international_telecommunication_union"],"isHolidayInIran":false},{"id":"gregorian-cooperatives-day","type":"relative","rule":{"base":"nth-weekday-of-month","month":7,"weekday":6,"occurrence":"first"},"title":{"fa":"روز جهانی تعاونی‌ها","en":"International Day of Cooperatives"},"categories":["international","united_nations"],"isHolidayInIran":false},{"id":"gregorian-habitat-day","type":"relative","rule":{"base":"nth-weekday-of-month","month":10,"weekday":1,"occurrence":"first"},"title":{"fa":"روز جهانی اسکان بشر","en":"World Habitat Day"},"categories":["international","united_nations","un_habitat"],"isHolidayInIran":false},{"id":"gregorian-road-traffic-victims-day","type":"relative","rule":{"base":"nth-weekday-of-month","month":11,"weekday":0,"occurrence":"third"},"title":{"fa":"روز جهانی یادبود قربانیان سوانح جاده‌ای","en":"World Day of Remembrance for Road Traffic Victims"},"categories":["international","united_nations"],"isHolidayInIran":false}]
+[
+  {
+    "id": "gregorian-01-04-93890772",
+    "type": "fixed",
+    "month": 1,
+    "day": 4,
+    "title": {
+      "fa": "روز جهانی خط بریل",
+      "en": "World Braille Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-01-14-p3x7m",
+    "type": "fixed",
+    "month": 1,
+    "day": 14,
+    "title": {
+      "fa": "روز جهانی منطق",
+      "en": "World Logic Day"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-01-24-q8n2v",
+    "type": "fixed",
+    "month": 1,
+    "day": 24,
+    "title": {
+      "fa": "روز جهانی آموزش",
+      "en": "International Day of Education"
+    },
+    "categories": [
+      "international",
+      "unesco",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-01-24-r4k9t",
+    "type": "fixed",
+    "month": 1,
+    "day": 24,
+    "title": {
+      "fa": "روز جهانی فرهنگ آفریقایی و آفریقایی‌تباران",
+      "en": "World Day for African and Afrodescendant Culture"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-01-25-b6m3x",
+    "type": "fixed",
+    "month": 1,
+    "day": 25,
+    "title": {
+      "fa": "روز جهانی زنان در چندجانبه‌گرایی",
+      "en": "International Day of Women in Multilateralism"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-01-26-83f488fc",
+    "type": "fixed",
+    "month": 1,
+    "day": 26,
+    "title": {
+      "fa": "روز جهانی انرژی پاک",
+      "en": "International Day of Clean Energy"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-01-27-ogldp4",
+    "type": "fixed",
+    "month": 1,
+    "day": 27,
+    "title": {
+      "fa": "روز جهانی یادبود قربانیان هولوکاست",
+      "en": "International Day of Commemoration in Memory of the Victims of the Holocaust"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-01-28-jiqbei8",
+    "type": "fixed",
+    "month": 1,
+    "day": 28,
+    "title": {
+      "fa": "روز جهانی همزیستی مسالمت‌آمیز",
+      "en": "International Day of Peaceful Coexistence"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-01-30-a8elp4",
+    "type": "fixed",
+    "month": 1,
+    "day": 30,
+    "title": {
+      "fa": "روز جهانی بیماری‌های گرمسیری نادیده‌گرفته‌شده",
+      "en": "World Neglected Tropical Diseases Day"
+    },
+    "categories": [
+      "international",
+      "world_health_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-02-02-e6f02f9c",
+    "type": "fixed",
+    "month": 2,
+    "day": 2,
+    "title": {
+      "fa": "روز جهانی تالاب‌ها",
+      "en": "World Wetlands Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-02-04-ng0ygz",
+    "type": "fixed",
+    "month": 2,
+    "day": 4,
+    "title": {
+      "fa": "روز جهانی سرطان",
+      "en": "World Cancer Day"
+    },
+    "categories": [
+      "international"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-02-04-0eb70eb7",
+    "type": "fixed",
+    "month": 2,
+    "day": 4,
+    "title": {
+      "fa": "روز جهانی برادری انسانی",
+      "en": "International Day of Human Fraternity"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_alliance_of_civilizations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-02-06-13t848v",
+    "type": "fixed",
+    "month": 2,
+    "day": 6,
+    "title": {
+      "fa": "روز جهانی مقابله با ختنه زنان",
+      "en": "International Day of Zero Tolerance to Female Genital Mutilation"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_population_fund",
+      "unicef"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-02-10-2f09558a",
+    "type": "fixed",
+    "month": 2,
+    "day": 10,
+    "title": {
+      "fa": "روز جهانی حبوبات",
+      "en": "World Pulses Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "food_and_agriculture_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-02-10-746fd57a",
+    "type": "fixed",
+    "month": 2,
+    "day": 10,
+    "title": {
+      "fa": "روز جهانی پلنگ عربی",
+      "en": "International Day of the Arabian Leopard"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_environment_programme"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-02-11-15pz557",
+    "type": "fixed",
+    "month": 2,
+    "day": 11,
+    "title": {
+      "fa": "روز جهانی زنان و دختران در علم",
+      "en": "International Day of Women and Girls in Science"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco",
+      "un_women"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-02-12-c0c3ad63",
+    "type": "fixed",
+    "month": 2,
+    "day": 12,
+    "title": {
+      "fa": "روز جهانی پیشگیری از افراط‌گرایی خشونت‌آمیز منجر به تروریسم",
+      "en": "International Day for the Prevention of Violent Extremism as and when Conducive to Terrorism"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-02-13-v612mf",
+    "type": "fixed",
+    "month": 2,
+    "day": 13,
+    "title": {
+      "fa": "روز جهانی رادیو",
+      "en": "World Radio Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-02-17-4f60c6c1",
+    "type": "fixed",
+    "month": 2,
+    "day": 17,
+    "title": {
+      "fa": "روز جهانی تاب‌آوری گردشگری",
+      "en": "Global Tourism Resilience Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-02-20-11iu8pq",
+    "type": "fixed",
+    "month": 2,
+    "day": 20,
+    "title": {
+      "fa": "روز جهانی عدالت اجتماعی",
+      "en": "World Day of Social Justice"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "international_labour_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-02-20-327aab7a",
+    "type": "fixed",
+    "month": 2,
+    "day": 20,
+    "title": {
+      "fa": "روز یادبود قربانیان سوانح هوایی",
+      "en": "Air Crash Victims Day"
+    },
+    "categories": [
+      "international",
+      "international_civil_aviation_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-02-21-w7z80s",
+    "type": "fixed",
+    "month": 2,
+    "day": 21,
+    "title": {
+      "fa": "روز جهانی زبان مادری",
+      "en": "International Mother Language Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-01-1n6tmu4",
+    "type": "fixed",
+    "month": 3,
+    "day": 1,
+    "title": {
+      "fa": "روز جهانی تبعیض صفر",
+      "en": "Zero Discrimination Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unaids"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-01-6112ab29",
+    "type": "fixed",
+    "month": 3,
+    "day": 1,
+    "title": {
+      "fa": "روز جهانی علف‌های دریایی",
+      "en": "World Seagrass Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_environment_programme"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-03-116x85s",
+    "type": "fixed",
+    "month": 3,
+    "day": 3,
+    "title": {
+      "fa": "روز جهانی حیات وحش",
+      "en": "World Wildlife Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "cites"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-03-e6ee92cc",
+    "type": "fixed",
+    "month": 3,
+    "day": 3,
+    "title": {
+      "fa": "روز جهانی شنوایی",
+      "en": "World Hearing Day"
+    },
+    "categories": [
+      "international",
+      "world_health_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-04-v8k2m",
+    "type": "fixed",
+    "month": 3,
+    "day": 4,
+    "title": {
+      "fa": "روز جهانی مهندسی برای توسعه پایدار",
+      "en": "World Engineering Day for Sustainable Development"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-05-bf12ad06",
+    "type": "fixed",
+    "month": 3,
+    "day": 5,
+    "title": {
+      "fa": "روز جهانی آگاهی از خلع سلاح و منع اشاعه",
+      "en": "International Day for Disarmament and Non-Proliferation Awareness"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-08-1rmfzx2",
+    "type": "fixed",
+    "month": 3,
+    "day": 8,
+    "title": {
+      "fa": "روز جهانی زن",
+      "en": "International Women's Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "un_women"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-10-31626f08",
+    "type": "fixed",
+    "month": 3,
+    "day": 10,
+    "title": {
+      "fa": "روز جهانی زنان قاضی",
+      "en": "International Day of Women Judges"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_office_on_drugs_and_crime"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-14-k3r7b",
+    "type": "fixed",
+    "month": 3,
+    "day": 14,
+    "title": {
+      "fa": "روز جهانی ریاضیات",
+      "en": "International Day of Mathematics"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-15-7ac3e2e9",
+    "type": "fixed",
+    "month": 3,
+    "day": 15,
+    "title": {
+      "fa": "روز جهانی مبارزه با اسلام‌هراسی",
+      "en": "International Day to Combat Islamophobia"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-19-t6m8q",
+    "type": "fixed",
+    "month": 3,
+    "day": 19,
+    "title": {
+      "fa": "روز جهانی یادگیری دیجیتال",
+      "en": "International Day for Digital Learning"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-20-j3judg",
+    "type": "fixed",
+    "month": 3,
+    "day": 20,
+    "title": {
+      "fa": "روز جهانی شادی",
+      "en": "International Day of Happiness"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-20-imx3w3",
+    "type": "fixed",
+    "month": 3,
+    "day": 20,
+    "title": {
+      "fa": "روز جهانی زبان فرانسه",
+      "en": "International French Language Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-20-f8a22e26",
+    "type": "fixed",
+    "month": 3,
+    "day": 20,
+    "title": {
+      "fa": "روز جهانی فرانکوفونی",
+      "en": "International Francophonie Day"
+    },
+    "categories": [
+      "international"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-21-1wspsfy",
+    "type": "fixed",
+    "month": 3,
+    "day": 21,
+    "title": {
+      "fa": "روز جهانی مبارزه با تبعیض نژادی",
+      "en": "International Day for the Elimination of Racial Discrimination"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-21-1ukcb19",
+    "type": "fixed",
+    "month": 3,
+    "day": 21,
+    "title": {
+      "fa": "روز جهانی شعر",
+      "en": "World Poetry Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-21-1pkrl0p",
+    "type": "fixed",
+    "month": 3,
+    "day": 21,
+    "title": {
+      "fa": "روز جهانی نوروز",
+      "en": "International Day of Nowruz"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-21-dirmox",
+    "type": "fixed",
+    "month": 3,
+    "day": 21,
+    "title": {
+      "fa": "روز جهانی سندرم داون",
+      "en": "World Down Syndrome Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-21-109m4t8",
+    "type": "fixed",
+    "month": 3,
+    "day": 21,
+    "title": {
+      "fa": "روز جهانی جنگل",
+      "en": "International Day of Forests"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "food_and_agriculture_organization",
+      "united_nations_forum_on_forests"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-21-b9q5x",
+    "type": "fixed",
+    "month": 3,
+    "day": 21,
+    "title": {
+      "fa": "روز جهانی یخچال‌های طبیعی",
+      "en": "World Day for Glaciers"
+    },
+    "categories": [
+      "international",
+      "unesco",
+      "united_nations",
+      "world_meteorological_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-22-p920ai",
+    "type": "fixed",
+    "month": 3,
+    "day": 22,
+    "title": {
+      "fa": "روز جهانی آب",
+      "en": "World Water Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "un_water"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-23-4xg5v",
+    "type": "fixed",
+    "month": 3,
+    "day": 23,
+    "title": {
+      "fa": "روز جهانی هواشناسی",
+      "en": "World Meteorological Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "world_meteorological_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-24-e19i1t",
+    "type": "fixed",
+    "month": 3,
+    "day": 24,
+    "title": {
+      "fa": "روز جهانی مبارزه با سل",
+      "en": "World Tuberculosis Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "world_health_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-24-gu9jy7",
+    "type": "fixed",
+    "month": 3,
+    "day": 24,
+    "title": {
+      "fa": "روز جهانی حق دانستن حقیقت درباره نقض حقوق بشر",
+      "en": "International Day for the Right to the Truth concerning Gross Human Rights Violations and for the Dignity of Victims"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-25-byr3bu",
+    "type": "fixed",
+    "month": 3,
+    "day": 25,
+    "title": {
+      "fa": "روز جهانی یادبود قربانیان برده‌داری و تجارت برده فراآتلانتیک",
+      "en": "International Day of Remembrance of the Victims of Slavery and the Transatlantic Slave Trade"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-25-a3o967",
+    "type": "fixed",
+    "month": 3,
+    "day": 25,
+    "title": {
+      "fa": "روز جهانی همبستگی با کارکنان بازداشت‌شده و ناپدیدشده",
+      "en": "International Day of Solidarity with Detained and Missing Staff Members"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-30-c532e95a",
+    "type": "fixed",
+    "month": 3,
+    "day": 30,
+    "title": {
+      "fa": "روز جهانی پسماند صفر",
+      "en": "International Day of Zero Waste"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_environment_programme",
+      "un_habitat"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-02-3460tz",
+    "type": "fixed",
+    "month": 4,
+    "day": 2,
+    "title": {
+      "fa": "روز جهانی آگاهی از اوتیسم",
+      "en": "World Autism Awareness Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-04-jn18ps",
+    "type": "fixed",
+    "month": 4,
+    "day": 4,
+    "title": {
+      "fa": "روز جهانی آگاهی از مین و کمک در عملیات مین‌زدایی",
+      "en": "International Day for Mine Awareness and Assistance in Mine Action"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-05-f2m7q",
+    "type": "fixed",
+    "month": 4,
+    "day": 5,
+    "title": {
+      "fa": "روز جهانی وجدان",
+      "en": "International Day of Conscience"
+    },
+    "categories": [
+      "international",
+      "unesco",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-06-1toxwl1",
+    "type": "fixed",
+    "month": 4,
+    "day": 6,
+    "title": {
+      "fa": "روز جهانی ورزش برای توسعه و صلح",
+      "en": "International Day of Sport for Development and Peace"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-07-135dd25",
+    "type": "fixed",
+    "month": 4,
+    "day": 7,
+    "title": {
+      "fa": "روز جهانی درنگ در نسل‌کشی روآندا",
+      "en": "International Day of Reflection on the Genocide in Rwanda"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-07-s274rg",
+    "type": "fixed",
+    "month": 4,
+    "day": 7,
+    "title": {
+      "fa": "روز جهانی بهداشت",
+      "en": "World Health Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "world_health_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-12-v2u8un",
+    "type": "fixed",
+    "month": 4,
+    "day": 12,
+    "title": {
+      "fa": "روز جهانی پرواز انسان در فضا",
+      "en": "International Day of Human Space Flight"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-14-d2m8qa",
+    "type": "fixed",
+    "month": 4,
+    "day": 14,
+    "title": {
+      "fa": "روز جهانی بیماری شاگاس",
+      "en": "World Chagas Disease Day"
+    },
+    "categories": [
+      "international",
+      "world_health_organization",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-15-j4k8m",
+    "type": "fixed",
+    "month": 4,
+    "day": 15,
+    "title": {
+      "fa": "روز جهانی هنر",
+      "en": "World Art Day"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-15-juq112",
+    "type": "fixed",
+    "month": 4,
+    "day": 15,
+    "title": {
+      "fa": "روز جهانی تندرستی",
+      "en": "International Wellness Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-20-1v99i4m",
+    "type": "fixed",
+    "month": 4,
+    "day": 20,
+    "title": {
+      "fa": "روز جهانی زبان چینی",
+      "en": "International Chinese Language Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-21-1orr7hw",
+    "type": "fixed",
+    "month": 4,
+    "day": 21,
+    "title": {
+      "fa": "روز جهانی خلاقیت و نوآوری",
+      "en": "World Creativity and Innovation Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-22-1i9p0rh",
+    "type": "fixed",
+    "month": 4,
+    "day": 22,
+    "title": {
+      "fa": "روز جهانی مادر زمین",
+      "en": "International Mother Earth Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-22-0yiqj3",
+    "type": "fixed",
+    "month": 4,
+    "day": 22,
+    "title": {
+      "fa": "روز جهانی سبزسازی سیاره زمین",
+      "en": "International Day of Greening the Planet"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_environment_programme"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-23-1sj08a0",
+    "type": "fixed",
+    "month": 4,
+    "day": 23,
+    "title": {
+      "fa": "روز جهانی زبان اسپانیایی",
+      "en": "International Spanish Language Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-23-w32p1m",
+    "type": "fixed",
+    "month": 4,
+    "day": 23,
+    "title": {
+      "fa": "روز جهانی کتاب و حق مؤلف",
+      "en": "World Book and Copyright Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-23-kafsyu",
+    "type": "fixed",
+    "month": 4,
+    "day": 23,
+    "title": {
+      "fa": "روز جهانی زبان انگلیسی",
+      "en": "International English Language Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-24-9cf18e63",
+    "type": "fixed",
+    "month": 4,
+    "day": 24,
+    "title": {
+      "fa": "روز جهانی چندجانبه‌گرایی و دیپلماسی برای صلح",
+      "en": "International Day of Multilateralism and Diplomacy for Peace"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-25-17cxs22",
+    "type": "fixed",
+    "month": 4,
+    "day": 25,
+    "title": {
+      "fa": "روز جهانی مالاریا",
+      "en": "World Malaria Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "world_health_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-25-m6q9x",
+    "type": "fixed",
+    "month": 4,
+    "day": 25,
+    "title": {
+      "fa": "روز جهانی کشورهای جزیره‌ایِ کوچکِ در حال توسعه",
+      "en": "International Day for Small Island Developing States"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-25-083f0394",
+    "type": "fixed",
+    "month": 4,
+    "day": 25,
+    "title": {
+      "fa": "روز جهانی نمایندگان",
+      "en": "International Delegate’s Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-26-165xu8j",
+    "type": "fixed",
+    "month": 4,
+    "day": 26,
+    "title": {
+      "fa": "روز جهانی یادبود فاجعه چرنوبیل",
+      "en": "International Chernobyl Disaster Remembrance Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-26-1y49edz",
+    "type": "fixed",
+    "month": 4,
+    "day": 26,
+    "title": {
+      "fa": "روز جهانی مالکیت فکری",
+      "en": "World Intellectual Property Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "world_intellectual_property_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-26-70e88ccd",
+    "type": "fixed",
+    "month": 4,
+    "day": 26,
+    "title": {
+      "fa": "روز جهانی خلبانان",
+      "en": "World Pilots’ Day"
+    },
+    "categories": [
+      "international"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-28-2n44s1",
+    "type": "fixed",
+    "month": 4,
+    "day": 28,
+    "title": {
+      "fa": "روز جهانی ایمنی و بهداشت در کار",
+      "en": "World Day for Safety and Health at Work"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "international_labour_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-29-ia0b9h",
+    "type": "fixed",
+    "month": 4,
+    "day": 29,
+    "title": {
+      "fa": "روز یادبود تمام قربانیان جنگ شیمیایی",
+      "en": "Day of Remembrance for all Victims of Chemical Warfare"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-29-1a79c52e",
+    "type": "fixed",
+    "month": 4,
+    "day": 29,
+    "title": {
+      "fa": "روز جهانی یادبود قربانیان زمین‌لرزه",
+      "en": "International Day in Memory of the Victims of Earthquakes"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_office_for_disaster_risk_reduction"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-30-31k7fy",
+    "type": "fixed",
+    "month": 4,
+    "day": 30,
+    "title": {
+      "fa": "روز جهانی جاز",
+      "en": "International Jazz Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-02-1gr0yuw",
+    "type": "fixed",
+    "month": 5,
+    "day": 2,
+    "title": {
+      "fa": "روز جهانی تن‌ماهی",
+      "en": "World Tuna Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-03-g96o5t",
+    "type": "fixed",
+    "month": 5,
+    "day": 3,
+    "title": {
+      "fa": "روز جهانی آزادی مطبوعات",
+      "en": "World Press Freedom Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-04-ce8i3w",
+    "type": "fixed",
+    "month": 5,
+    "day": 4,
+    "title": {
+      "fa": "روز یادبود کشته‌شدگان جنگ جهانی دوم",
+      "en": "Time of Remembrance and Reconciliation for Those Who Lost Their Lives during the Second World War"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-05-q8m4r",
+    "type": "fixed",
+    "month": 5,
+    "day": 5,
+    "title": {
+      "fa": "روز جهانی زبان پرتغالی",
+      "en": "World Portuguese Language Day"
+    },
+    "categories": [
+      "international",
+      "unesco",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-05-r6n9t",
+    "type": "fixed",
+    "month": 5,
+    "day": 5,
+    "title": {
+      "fa": "روز میراث جهانی آفریقا",
+      "en": "African World Heritage Day"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-05-4c4e6973",
+    "type": "fixed",
+    "month": 5,
+    "day": 5,
+    "title": {
+      "fa": "روز جهانی بهداشت دست",
+      "en": "World Hand Hygiene Day"
+    },
+    "categories": [
+      "international",
+      "world_health_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-05-25a6c2ee",
+    "type": "fixed",
+    "month": 5,
+    "day": 5,
+    "title": {
+      "fa": "روز جهانی ماما",
+      "en": "International Day of the Midwife"
+    },
+    "categories": [
+      "international"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-10-enpas2",
+    "type": "fixed",
+    "month": 5,
+    "day": 10,
+    "title": {
+      "fa": "روز جهانی پرندگان مهاجر",
+      "en": "World Migratory Bird Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-10-18e65413",
+    "type": "fixed",
+    "month": 5,
+    "day": 10,
+    "title": {
+      "fa": "روز جهانی درخت آرگان",
+      "en": "International Day of Argania"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco",
+      "food_and_agriculture_organization",
+      "world_health_organization",
+      "united_nations_development_programme",
+      "united_nations_environment_programme"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-12-006766f0",
+    "type": "fixed",
+    "month": 5,
+    "day": 12,
+    "title": {
+      "fa": "روز جهانی سلامت گیاهان",
+      "en": "International Day of Plant Health"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "food_and_agriculture_organization",
+      "international_plant_protection_convention"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-15-r0kokk",
+    "type": "fixed",
+    "month": 5,
+    "day": 15,
+    "title": {
+      "fa": "روز جهانی خانواده",
+      "en": "International Day of Families"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-15-42f1460c",
+    "type": "fixed",
+    "month": 5,
+    "day": 15,
+    "title": {
+      "fa": "روز جهانی خدمات اطلاعات هوانوردی",
+      "en": "World Aeronautical Information Services Day"
+    },
+    "categories": [
+      "international"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-16-s4p8k",
+    "type": "fixed",
+    "month": 5,
+    "day": 16,
+    "title": {
+      "fa": "روز جهانی زندگی مشترک در صلح",
+      "en": "International Day of Living Together in Peace"
+    },
+    "categories": [
+      "international",
+      "unesco",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-16-t7m3q",
+    "type": "fixed",
+    "month": 5,
+    "day": 16,
+    "title": {
+      "fa": "روز جهانی نور",
+      "en": "International Day of Light"
+    },
+    "categories": [
+      "international",
+      "unesco",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-17-oaiimr",
+    "type": "fixed",
+    "month": 5,
+    "day": 17,
+    "title": {
+      "fa": "روز جهانی مخابرات و جامعه اطلاعاتی",
+      "en": "World Telecommunication and Information Society Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "international_telecommunication_union"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-19-n7hhn",
+    "type": "fixed",
+    "month": 5,
+    "day": 19,
+    "title": {
+      "fa": "روز جهانی بازی جوانمردانه",
+      "en": "World Fair Play Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-20-v5k8n",
+    "type": "fixed",
+    "month": 5,
+    "day": 20,
+    "title": {
+      "fa": "روز جهانی اندازه‌شناسی",
+      "en": "World Metrology Day"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-20-3baba613",
+    "type": "fixed",
+    "month": 5,
+    "day": 20,
+    "title": {
+      "fa": "روز جهانی زنبور عسل",
+      "en": "World Bee Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "food_and_agriculture_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-21-1uumq5o",
+    "type": "fixed",
+    "month": 5,
+    "day": 21,
+    "title": {
+      "fa": "روز جهانی تنوع فرهنگی برای گفتگو و توسعه",
+      "en": "World Day for Cultural Diversity for Dialogue and Development"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-21-1e383c7a",
+    "type": "fixed",
+    "month": 5,
+    "day": 21,
+    "title": {
+      "fa": "روز جهانی چای",
+      "en": "International Tea Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "food_and_agriculture_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-22-u67c5z",
+    "type": "fixed",
+    "month": 5,
+    "day": 22,
+    "title": {
+      "fa": "روز جهانی تنوع زیستی",
+      "en": "International Day for Biological Diversity"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_environment_programme",
+      "convention_on_biological_diversity"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-23-1h62w1m",
+    "type": "fixed",
+    "month": 5,
+    "day": 23,
+    "title": {
+      "fa": "روز جهانی پایان دادن به فیستول زایمانی",
+      "en": "International Day to End Obstetric Fistula"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_population_fund"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-24-io9fwmy",
+    "type": "fixed",
+    "month": 5,
+    "day": 24,
+    "title": {
+      "fa": "روز جهانی مارخور",
+      "en": "International Day of the Markhor"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_environment_programme"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-25-ph689ju",
+    "type": "fixed",
+    "month": 5,
+    "day": 25,
+    "title": {
+      "fa": "روز جهانی فوتبال",
+      "en": "World Football Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-28-fa545bda",
+    "type": "fixed",
+    "month": 5,
+    "day": 28,
+    "title": {
+      "fa": "روز بهداشت قاعدگی",
+      "en": "Menstrual Hygiene Day"
+    },
+    "categories": [
+      "international"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-29-lfp505",
+    "type": "fixed",
+    "month": 5,
+    "day": 29,
+    "title": {
+      "fa": "روز جهانی صلح‌بانان سازمان ملل",
+      "en": "International Day of UN Peacekeepers"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-30-7546f92b",
+    "type": "fixed",
+    "month": 5,
+    "day": 30,
+    "title": {
+      "fa": "روز جهانی سیب‌زمینی",
+      "en": "International Day of Potato"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "food_and_agriculture_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-31-111ijsx",
+    "type": "fixed",
+    "month": 5,
+    "day": 31,
+    "title": {
+      "fa": "روز جهانی بدون دخانیات",
+      "en": "World No-Tobacco Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "world_health_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-31-20aef110",
+    "type": "fixed",
+    "month": 5,
+    "day": 31,
+    "title": {
+      "fa": "روز جهانی مهمانداران پرواز",
+      "en": "International Flight Attendant Day"
+    },
+    "categories": [
+      "international"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-01-1i2jhfc",
+    "type": "fixed",
+    "month": 6,
+    "day": 1,
+    "title": {
+      "fa": "روز جهانی والدین",
+      "en": "Global Day of Parents"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-01-550240f3",
+    "type": "fixed",
+    "month": 6,
+    "day": 1,
+    "title": {
+      "fa": "روز جهانی شیر",
+      "en": "World Milk Day"
+    },
+    "categories": [
+      "international",
+      "food_and_agriculture_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-03-9791df4c",
+    "type": "fixed",
+    "month": 6,
+    "day": 3,
+    "title": {
+      "fa": "روز جهانی دوچرخه",
+      "en": "World Bicycle Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-04-gq7i39",
+    "type": "fixed",
+    "month": 6,
+    "day": 4,
+    "title": {
+      "fa": "روز جهانی کودکان بی‌گناه قربانی تجاوز",
+      "en": "International Day of Innocent Children Victims of Aggression"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-05-1qed7va",
+    "type": "fixed",
+    "month": 6,
+    "day": 5,
+    "title": {
+      "fa": "روز جهانی محیط زیست",
+      "en": "World Environment Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_environment_programme"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-05-0a67d1ff",
+    "type": "fixed",
+    "month": 6,
+    "day": 5,
+    "title": {
+      "fa": "روز جهانی مبارزه با ماهیگیری غیرقانونی، گزارش‌نشده و بی‌ضابطه",
+      "en": "International Day for the Fight against Illegal, Unreported and Unregulated Fishing"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "food_and_agriculture_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-06-12qf3ws",
+    "type": "fixed",
+    "month": 6,
+    "day": 6,
+    "title": {
+      "fa": "روز جهانی زبان روسی",
+      "en": "International Russian Language Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-07-b7eaf71c",
+    "type": "fixed",
+    "month": 6,
+    "day": 7,
+    "title": {
+      "fa": "روز جهانی ایمنی مواد غذایی",
+      "en": "World Food Safety Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "world_health_organization",
+      "food_and_agriculture_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-08-ll5hz7",
+    "type": "fixed",
+    "month": 6,
+    "day": 8,
+    "title": {
+      "fa": "روز جهانی اقیانوس‌ها",
+      "en": "World Oceans Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-10-ba87eq",
+    "type": "fixed",
+    "month": 6,
+    "day": 10,
+    "title": {
+      "fa": "روز جهانی گفت‌وگو میان تمدن‌ها",
+      "en": "International Day for Dialogue among Civilizations"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco",
+      "united_nations_alliance_of_civilizations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-11-upn2un",
+    "type": "fixed",
+    "month": 6,
+    "day": 11,
+    "title": {
+      "fa": "روز جهانی بازی",
+      "en": "International Day of Play"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unicef",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-12-crit54",
+    "type": "fixed",
+    "month": 6,
+    "day": 12,
+    "title": {
+      "fa": "روز جهانی مبارزه با کار کودکان",
+      "en": "World Day Against Child Labour"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "international_labour_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-13-1bpj59w",
+    "type": "fixed",
+    "month": 6,
+    "day": 13,
+    "title": {
+      "fa": "روز جهانی آگاهی از آلبینیسم",
+      "en": "International Albinism Awareness Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-14-tquq05",
+    "type": "fixed",
+    "month": 6,
+    "day": 14,
+    "title": {
+      "fa": "روز جهانی اهدای خون",
+      "en": "World Blood Donor Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "world_health_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-15-5ze4e8",
+    "type": "fixed",
+    "month": 6,
+    "day": 15,
+    "title": {
+      "fa": "روز جهانی آگاهی از سوءاستفاده از سالمندان",
+      "en": "World Elder Abuse Awareness Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-16-wz3oo7",
+    "type": "fixed",
+    "month": 6,
+    "day": 16,
+    "title": {
+      "fa": "روز جهانی حواله‌های خانوادگی",
+      "en": "International Day of Family Remittances"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "international_fund_for_agricultural_development"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-17-1m7yki9",
+    "type": "fixed",
+    "month": 6,
+    "day": 17,
+    "title": {
+      "fa": "روز جهانی مبارزه با بیابان‌زایی و خشکسالی",
+      "en": "International Day to Combat Desertification and Drought"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco",
+      "united_nations_convention_to_combat_desertification"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-18-19i67ug",
+    "type": "fixed",
+    "month": 6,
+    "day": 18,
+    "title": {
+      "fa": "روز جهانی گاسترونومی پایدار",
+      "en": "International Day of Sustainable Gastronomy"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "food_and_agriculture_organization",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-18-aiw9gi",
+    "type": "fixed",
+    "month": 6,
+    "day": 18,
+    "title": {
+      "fa": "روز جهانی مقابله با نفرت‌پراکنی",
+      "en": "International Day for Countering Hate Speech"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-19-11zolcz",
+    "type": "fixed",
+    "month": 6,
+    "day": 19,
+    "title": {
+      "fa": "روز جهانی پایان دادن به خشونت جنسی در مناطق درگیر",
+      "en": "International Day for the Elimination of Sexual Violence in Conflict"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-20-tiwx4b",
+    "type": "fixed",
+    "month": 6,
+    "day": 20,
+    "title": {
+      "fa": "روز جهانی پناهندگان",
+      "en": "World Refugee Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_high_commissioner_for_refugees"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-21-7grz23",
+    "type": "fixed",
+    "month": 6,
+    "day": 21,
+    "title": {
+      "fa": "روز جهانی یوگا",
+      "en": "International Day of Yoga"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-21-ea3eab87",
+    "type": "fixed",
+    "month": 6,
+    "day": 21,
+    "title": {
+      "fa": "روز جهانی گرامیداشت انقلاب خورشیدی",
+      "en": "International Day of the Celebration of the Solstice"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-23-15ah4h1",
+    "type": "fixed",
+    "month": 6,
+    "day": 23,
+    "title": {
+      "fa": "روز جهانی بیوه‌ها",
+      "en": "International Widows' Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-23-11ebtcj",
+    "type": "fixed",
+    "month": 6,
+    "day": 23,
+    "title": {
+      "fa": "روز خدمات عمومی سازمان ملل",
+      "en": "United Nations Public Service Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-24-bay7ji",
+    "type": "fixed",
+    "month": 6,
+    "day": 24,
+    "title": {
+      "fa": "روز جهانی زنان در دیپلماسی",
+      "en": "International Day of Women in Diplomacy"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-25-osslp7",
+    "type": "fixed",
+    "month": 6,
+    "day": 25,
+    "title": {
+      "fa": "روز جهانی دریانوردان",
+      "en": "International Day of the Seafarer"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "international_maritime_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-26-1izpsde",
+    "type": "fixed",
+    "month": 6,
+    "day": 26,
+    "title": {
+      "fa": "روز جهانی مبارزه با مواد مخدر و قاچاق غیرقانونی",
+      "en": "International Day against Drug Abuse and Illicit Trafficking"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_office_on_drugs_and_crime"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-26-bw5iq5",
+    "type": "fixed",
+    "month": 6,
+    "day": 26,
+    "title": {
+      "fa": "روز جهانی حمایت از قربانیان شکنجه",
+      "en": "International Day in Support of Victims of Torture"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-27-d2k0bl",
+    "type": "fixed",
+    "month": 6,
+    "day": 27,
+    "title": {
+      "fa": "روز بنگاه‌های کوچک، خرد و متوسط",
+      "en": "Micro-, Small and Medium-sized Enterprises Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-27-1eriql8",
+    "type": "fixed",
+    "month": 6,
+    "day": 27,
+    "title": {
+      "fa": "روز جهانی ناشنوایی-نابینایی",
+      "en": "International Day of Deafblindness"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-29-hd4stg",
+    "type": "fixed",
+    "month": 6,
+    "day": 29,
+    "title": {
+      "fa": "روز جهانی مناطق استوایی",
+      "en": "International Day of the Tropics"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-30-xgaekq",
+    "type": "fixed",
+    "month": 6,
+    "day": 30,
+    "title": {
+      "fa": "روز جهانی سیارک",
+      "en": "International Asteroid Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-06-30-7ec2ff64",
+    "type": "fixed",
+    "month": 6,
+    "day": 30,
+    "title": {
+      "fa": "روز جهانی پارلمان‌گرایی",
+      "en": "International Day of Parliamentarism"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-07-06-pw2m3e",
+    "type": "fixed",
+    "month": 7,
+    "day": 6,
+    "title": {
+      "fa": "روز جهانی توسعه روستایی",
+      "en": "World Rural Development Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-07-07-b8p3q",
+    "type": "fixed",
+    "month": 7,
+    "day": 7,
+    "title": {
+      "fa": "روز جهانی زبان سواحیلی",
+      "en": "Kiswahili Language Day"
+    },
+    "categories": [
+      "international",
+      "unesco",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-07-11-uiom41y",
+    "type": "fixed",
+    "month": 7,
+    "day": 11,
+    "title": {
+      "fa": "روز جهانی تامل در نسل‌کشی سربرنیتسا",
+      "en": "International Day of Reflection on the Srebrenica Genocide"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-07-11-jfqimv3",
+    "type": "fixed",
+    "month": 7,
+    "day": 11,
+    "title": {
+      "fa": "روز جهانی اسب",
+      "en": "World Horse Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-07-11-afb1pb",
+    "type": "fixed",
+    "month": 7,
+    "day": 11,
+    "title": {
+      "fa": "روز جهانی جمعیت",
+      "en": "World Population Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_development_programme",
+      "united_nations_population_fund"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-07-12-afb1pb",
+    "type": "fixed",
+    "month": 7,
+    "day": 12,
+    "title": {
+      "fa": "روز جهانی امید",
+      "en": "International Day of Hope"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-07-12-3086c703",
+    "type": "fixed",
+    "month": 7,
+    "day": 12,
+    "title": {
+      "fa": "روز جهانی مقابله با طوفان‌های شن و گردوغبار",
+      "en": "International Day of Combating Sand and Dust Storms"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-07-15-oao0gy",
+    "type": "fixed",
+    "month": 7,
+    "day": 15,
+    "title": {
+      "fa": "روز جهانی مهارت‌آموزی جوانان",
+      "en": "World Youth Skills Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "international_labour_organization",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-07-18-19ogelk",
+    "type": "fixed",
+    "month": 7,
+    "day": 18,
+    "title": {
+      "fa": "روز جهانی نلسون ماندلا",
+      "en": "Nelson Mandela International Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-07-20-c8d85d27",
+    "type": "fixed",
+    "month": 7,
+    "day": 20,
+    "title": {
+      "fa": "روز جهانی شطرنج",
+      "en": "World Chess Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-07-20-eea428c8",
+    "type": "fixed",
+    "month": 7,
+    "day": 20,
+    "title": {
+      "fa": "روز جهانی ماه",
+      "en": "International Moon Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-07-25-i5mv8d",
+    "type": "fixed",
+    "month": 7,
+    "day": 25,
+    "title": {
+      "fa": "روز جهانی پیشگیری از غرق شدن",
+      "en": "World Drowning Prevention Day"
+    },
+    "categories": [
+      "international",
+      "world_health_organization",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-07-25-8dyqi2",
+    "type": "fixed",
+    "month": 7,
+    "day": 25,
+    "title": {
+      "fa": "روز جهانی بهزیستی قضایی",
+      "en": "International Day for Judicial Well-being"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-07-25-hwiv98",
+    "type": "fixed",
+    "month": 7,
+    "day": 25,
+    "title": {
+      "fa": "روز جهانی زنان و دختران آفریقایی‌تبار",
+      "en": "International Day of Women and Girls of African Descent"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-07-26-d4k8v",
+    "type": "fixed",
+    "month": 7,
+    "day": 26,
+    "title": {
+      "fa": "روز جهانی حفاظت از زیست‌بوم مانگروها",
+      "en": "International Day for the Conservation of the Mangrove Ecosystem"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-07-28-12gr6r4",
+    "type": "fixed",
+    "month": 7,
+    "day": 28,
+    "title": {
+      "fa": "روز جهانی هپاتیت",
+      "en": "World Hepatitis Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "world_health_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-07-30-kgqhwr",
+    "type": "fixed",
+    "month": 7,
+    "day": 30,
+    "title": {
+      "fa": "روز جهانی دوستی",
+      "en": "International Day of Friendship"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-07-30-m9tk8d",
+    "type": "fixed",
+    "month": 7,
+    "day": 30,
+    "title": {
+      "fa": "روز جهانی مبارزه با قاچاق انسان",
+      "en": "World Day against Trafficking in Persons"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_office_on_drugs_and_crime"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-08-06-13uioyq",
+    "type": "fixed",
+    "month": 8,
+    "day": 6,
+    "title": {
+      "fa": "روز جهانی آگاهی از نیازها و چالش‌های ویژه توسعه کشورهای درحال‌توسعه محصور در خشکی",
+      "en": "International Day of Awareness of the Special Development Needs and Challenges of Landlocked Developing Countries"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "un_ohrlls"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-08-09-1qb7syk",
+    "type": "fixed",
+    "month": 8,
+    "day": 9,
+    "title": {
+      "fa": "روز جهانی بومیان",
+      "en": "International Day of the World's Indigenous Peoples"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-08-11-72a39fe0",
+    "type": "fixed",
+    "month": 8,
+    "day": 11,
+    "title": {
+      "fa": "روز جهانی ساز استیل‌پن",
+      "en": "World Steelpan Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-08-12-9xnnbv",
+    "type": "fixed",
+    "month": 8,
+    "day": 12,
+    "title": {
+      "fa": "روز جهانی جوانان",
+      "en": "International Youth Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-08-19-1oy2qmb",
+    "type": "fixed",
+    "month": 8,
+    "day": 19,
+    "title": {
+      "fa": "روز جهانی بشردوستی",
+      "en": "World Humanitarian Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "office_for_the_coordination_of_humanitarian_affairs"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-08-21-1wlrty0",
+    "type": "fixed",
+    "month": 8,
+    "day": 21,
+    "title": {
+      "fa": "روز جهانی مسجد",
+      "en": "World Mosque Day"
+    },
+    "categories": [
+      "government"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-08-21-g3n7m",
+    "type": "fixed",
+    "month": 8,
+    "day": 21,
+    "title": {
+      "fa": "روز جهانی میراث فرهنگی زیر آب",
+      "en": "International Day for Underwater Cultural Heritage"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-08-21-4c66bb38",
+    "type": "fixed",
+    "month": 8,
+    "day": 21,
+    "title": {
+      "fa": "روز جهانی یادبود و بزرگداشت قربانیان تروریسم",
+      "en": "International Day of Remembrance and Tribute to the Victims of Terrorism"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-08-22-c349bded",
+    "type": "fixed",
+    "month": 8,
+    "day": 22,
+    "title": {
+      "fa": "روز جهانی یادبود قربانیان خشونت بر پایه‌ی دین یا باور",
+      "en": "International Day Commemorating the Victims of Acts of Violence Based on Religion or Belief"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-08-27-qjwi25",
+    "type": "fixed",
+    "month": 8,
+    "day": 27,
+    "title": {
+      "fa": "روز جهانی دریاچه‌ها",
+      "en": "World Lake Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_environment_programme"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-08-23-ettdd2",
+    "type": "fixed",
+    "month": 8,
+    "day": 23,
+    "title": {
+      "fa": "یادبود تجارت برده و لغو آن",
+      "en": "the Remembrance of the Slave Trade and Its Abolition"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-08-29-1fthamc",
+    "type": "fixed",
+    "month": 8,
+    "day": 29,
+    "title": {
+      "fa": "روز جهانی مبارزه با آزمایش‌های هسته‌ای",
+      "en": "International Day against Nuclear Tests"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-08-30-9ez36c",
+    "type": "fixed",
+    "month": 8,
+    "day": 30,
+    "title": {
+      "fa": "روز جهانی قربانیان ناپدیدشدن اجباری",
+      "en": "International Day of the Victims of Enforced Disappearances"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-08-31-yijc87",
+    "type": "fixed",
+    "month": 8,
+    "day": 31,
+    "title": {
+      "fa": "روز جهانی هوش مصنوعی امن، مقاوم و قابل اعتماد",
+      "en": "International Day of Safe, Secure and Trustworthy Artificial Intelligence"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-08-31-a912dc8d",
+    "type": "fixed",
+    "month": 8,
+    "day": 31,
+    "title": {
+      "fa": "روز جهانی آفریقایی‌تباران",
+      "en": "International Day for People of African Descent"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-05-yiqx27",
+    "type": "fixed",
+    "month": 9,
+    "day": 5,
+    "title": {
+      "fa": "روز جهانی زنان و دختران بومی",
+      "en": "International Day of the World’s Indigenous Women and Girls"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-05-n4cxvg",
+    "type": "fixed",
+    "month": 9,
+    "day": 5,
+    "title": {
+      "fa": "روز جهانی خیریه",
+      "en": "International Day of Charity"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-07-joskkve",
+    "type": "fixed",
+    "month": 9,
+    "day": 7,
+    "title": {
+      "fa": "روز جهانی هوای پاک برای آسمان آبی",
+      "en": "International Day of Clean Air for Blue Skies"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_environment_programme"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-07-99b29236",
+    "type": "fixed",
+    "month": 9,
+    "day": 7,
+    "title": {
+      "fa": "روز جهانی همکاری پلیس",
+      "en": "International Day of Police Cooperation"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-07-84fb42fe",
+    "type": "fixed",
+    "month": 9,
+    "day": 7,
+    "title": {
+      "fa": "روز جهانی آگاهی از دیستروفی عضلانی دوشن",
+      "en": "World Duchenne Awareness Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-08-1xr7hjt",
+    "type": "fixed",
+    "month": 9,
+    "day": 8,
+    "title": {
+      "fa": "روز جهانی سوادآموزی",
+      "en": "International Literacy Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-09-k7m3v",
+    "type": "fixed",
+    "month": 9,
+    "day": 9,
+    "title": {
+      "fa": "روز جهانی حفاظت از آموزش در هنگام جنگ",
+      "en": "International Day to Protect Education from Attack"
+    },
+    "categories": [
+      "international",
+      "unesco",
+      "united_nations",
+      "unicef"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-10-81a94945",
+    "type": "fixed",
+    "month": 9,
+    "day": 10,
+    "title": {
+      "fa": "روز جهانی پیشگیری از خودکشی",
+      "en": "World Suicide Prevention Day"
+    },
+    "categories": [
+      "international",
+      "world_health_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-12-ipcdyq",
+    "type": "fixed",
+    "month": 9,
+    "day": 12,
+    "title": {
+      "fa": "روز سازمان ملل برای همکاری جنوب-جنوب",
+      "en": "United Nations Day for South-South Cooperation"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-13-l4q8p",
+    "type": "fixed",
+    "month": 9,
+    "day": 13,
+    "title": {
+      "fa": "روز جهانی غارها و کارست",
+      "en": "International Day for Caves and Karst"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-15-gdtpvk",
+    "type": "fixed",
+    "month": 9,
+    "day": 15,
+    "title": {
+      "fa": "روز جهانی دموکراسی",
+      "en": "International Day of Democracy"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-16-yqily91",
+    "type": "fixed",
+    "month": 9,
+    "day": 16,
+    "title": {
+      "fa": "روز جهانی علم، فناوری و نوآوری برای جنوب",
+      "en": "International Day of Science, Technology and Innovation for the South"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-16-11kly1k",
+    "type": "fixed",
+    "month": 9,
+    "day": 16,
+    "title": {
+      "fa": "روز جهانی حفاظت از لایه اوزون",
+      "en": "International Day for the Preservation of the Ozone Layer"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_environment_programme"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-16-156d4b6a",
+    "type": "fixed",
+    "month": 9,
+    "day": 16,
+    "title": {
+      "fa": "روز جهانی قلب‌شناسی مداخله‌ای",
+      "en": "International Day for Interventional Cardiology"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-17-k7br4q",
+    "type": "fixed",
+    "month": 9,
+    "day": 17,
+    "title": {
+      "fa": "روز جهانی ایمنی بیمار",
+      "en": "World Patient Safety Day"
+    },
+    "categories": [
+      "international",
+      "world_health_organization",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-18-e1d92223",
+    "type": "fixed",
+    "month": 9,
+    "day": 18,
+    "title": {
+      "fa": "روز جهانی دستمزد برابر",
+      "en": "International Equal Pay Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "international_labour_organization",
+      "un_women"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-20-k3t2y1k",
+    "type": "fixed",
+    "month": 9,
+    "day": 20,
+    "title": {
+      "fa": "روز جهانی پاکیزه‌سازی",
+      "en": "World Cleanup Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "un_habitat"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-20-n8r5q",
+    "type": "fixed",
+    "month": 9,
+    "day": 20,
+    "title": {
+      "fa": "روز جهانی ورزشِ دانشگاه",
+      "en": "International Day of University Sport"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-21-fez5ck",
+    "type": "fixed",
+    "month": 9,
+    "day": 21,
+    "title": {
+      "fa": "روز جهانی صلح",
+      "en": "International Day of Peace"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-23-a332b6f0",
+    "type": "fixed",
+    "month": 9,
+    "day": 23,
+    "title": {
+      "fa": "روز جهانی زبان‌های اشاره",
+      "en": "International Day of Sign Languages"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-26-1lwpc6m",
+    "type": "fixed",
+    "month": 9,
+    "day": 26,
+    "title": {
+      "fa": "روز جهانی حذف کامل سلاح‌های هسته‌ای",
+      "en": "International Day for the Total Elimination of Nuclear Weapons"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-26-ebdeb5d4",
+    "type": "fixed",
+    "month": 9,
+    "day": 26,
+    "title": {
+      "fa": "روز جهانی پیشگیری از بارداری",
+      "en": "World Contraception Day"
+    },
+    "categories": [
+      "international"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-27-1d9nz9a",
+    "type": "fixed",
+    "month": 9,
+    "day": 27,
+    "title": {
+      "fa": "روز جهانی گردشگری",
+      "en": "World Tourism Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "un_tourism"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-28-bwhrw6",
+    "type": "fixed",
+    "month": 9,
+    "day": 28,
+    "title": {
+      "fa": "روز جهانی دسترسی همگانی به اطلاعات",
+      "en": "International Day for Universal Access to Information"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-28-u77mh8",
+    "type": "fixed",
+    "month": 9,
+    "day": 28,
+    "title": {
+      "fa": "روز جهانی هاری",
+      "en": "World Rabies Day"
+    },
+    "categories": [
+      "international"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-29-8kpksva",
+    "type": "fixed",
+    "month": 9,
+    "day": 29,
+    "title": {
+      "fa": "روز جهانی آگاهی از اتلاف و هدررفت غذا",
+      "en": "International Day of Awareness of Food Loss and Waste"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "food_and_agriculture_organization",
+      "united_nations_environment_programme"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-09-30-1pkjkvb",
+    "type": "fixed",
+    "month": 9,
+    "day": 30,
+    "title": {
+      "fa": "روز جهانی ترجمه",
+      "en": "International Translation Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-01-hgda2j",
+    "type": "fixed",
+    "month": 10,
+    "day": 1,
+    "title": {
+      "fa": "روز جهانی قهوه",
+      "en": "International Coffee Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "food_and_agriculture_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-01-wd0rie",
+    "type": "fixed",
+    "month": 10,
+    "day": 1,
+    "title": {
+      "fa": "روز جهانی سالمندان",
+      "en": "International Day of Older Persons"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-02-17dot1z",
+    "type": "fixed",
+    "month": 10,
+    "day": 2,
+    "title": {
+      "fa": "روز جهانی عدم خشونت",
+      "en": "International Day of Non-Violence"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-05-1ho5zxt",
+    "type": "fixed",
+    "month": 10,
+    "day": 5,
+    "title": {
+      "fa": "روز جهانی معلم",
+      "en": "World Teachers' Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco",
+      "international_labour_organization",
+      "unicef"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-06-s4p9q",
+    "type": "fixed",
+    "month": 10,
+    "day": 6,
+    "title": {
+      "fa": "روز جهانی تنوع زمین‌شناختی",
+      "en": "International Geodiversity Day"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-07-dd520235",
+    "type": "fixed",
+    "month": 10,
+    "day": 7,
+    "title": {
+      "fa": "روز جهانی پنبه",
+      "en": "World Cotton Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "food_and_agriculture_organization",
+      "united_nations_conference_on_trade_and_development",
+      "united_nations_industrial_development_organization",
+      "united_nations_environment_programme",
+      "world_trade_organization",
+      "international_trade_centre"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-09-joe8gc",
+    "type": "fixed",
+    "month": 10,
+    "day": 9,
+    "title": {
+      "fa": "روز جهانی پست",
+      "en": "World Post Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "universal_postal_union"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-10-n62nns",
+    "type": "fixed",
+    "month": 10,
+    "day": 10,
+    "title": {
+      "fa": "روز جهانی بهداشت روان",
+      "en": "World Mental Health Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "world_health_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-11-1pl5oj",
+    "type": "fixed",
+    "month": 10,
+    "day": 11,
+    "title": {
+      "fa": "روز جهانی دختر بچه‌ها",
+      "en": "International Day of the Girl Child"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco",
+      "unicef",
+      "united_nations_population_fund",
+      "un_women"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-13-5jplu7",
+    "type": "fixed",
+    "month": 10,
+    "day": 13,
+    "title": {
+      "fa": "روز جهانی کاهش بلایای طبیعی",
+      "en": "International Day for Disaster Reduction"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco",
+      "united_nations_office_for_disaster_risk_reduction"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-15-1khe4z6",
+    "type": "fixed",
+    "month": 10,
+    "day": 15,
+    "title": {
+      "fa": "روز جهانی زنان روستایی",
+      "en": "International Day of Rural Women"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-16-155u6yd",
+    "type": "fixed",
+    "month": 10,
+    "day": 16,
+    "title": {
+      "fa": "روز جهانی غذا",
+      "en": "World Food Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "food_and_agriculture_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-17-w5m8r",
+    "type": "fixed",
+    "month": 10,
+    "day": 17,
+    "title": {
+      "fa": "روز جهانی میراث فرهنگی ناملموس",
+      "en": "International Day of the Intangible Cultural Heritage"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-17-1fmk6qm",
+    "type": "fixed",
+    "month": 10,
+    "day": 17,
+    "title": {
+      "fa": "روز جهانی ریشه‌کنی فقر",
+      "en": "International Day for the Eradication of Poverty"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-20-e688174c",
+    "type": "fixed",
+    "month": 10,
+    "day": 20,
+    "title": {
+      "fa": "روز جهانی کنترل‌کنندگان ترافیک هوایی",
+      "en": "International Day of the Air Traffic Controller"
+    },
+    "categories": [
+      "international"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-23-yiiqn6",
+    "type": "fixed",
+    "month": 10,
+    "day": 23,
+    "title": {
+      "fa": "روز جهانی پلنگ برفی",
+      "en": "International Day of the Snow Leopard"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_environment_programme"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-24-1ikybw2",
+    "type": "fixed",
+    "month": 10,
+    "day": 24,
+    "title": {
+      "fa": "روز سازمان ملل متحد",
+      "en": "United Nations Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-24-1m51gqj",
+    "type": "fixed",
+    "month": 10,
+    "day": 24,
+    "title": {
+      "fa": "روز جهانی اطلاعات توسعه",
+      "en": "World Development Information Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-27-gdg9yw",
+    "type": "fixed",
+    "month": 10,
+    "day": 27,
+    "title": {
+      "fa": "روز جهانی میراث دیداری-شنیداری",
+      "en": "World Day for Audiovisual Heritage"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-29-z6m3q",
+    "type": "fixed",
+    "month": 10,
+    "day": 29,
+    "title": {
+      "fa": "روز جهانی کدنویسی",
+      "en": "World Coding Day"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-29-adew3uu",
+    "type": "fixed",
+    "month": 10,
+    "day": 29,
+    "title": {
+      "fa": "روز جهانی مراقبت و حمایت",
+      "en": "International Day of Care and Support"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "international_labour_organization",
+      "un_women",
+      "office_of_the_high_commissioner_for_human_rights"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-31-1cfx8v5",
+    "type": "fixed",
+    "month": 10,
+    "day": 31,
+    "title": {
+      "fa": "روز جهانی شهرها",
+      "en": "World Cities Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "un_habitat"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-02-r26rr8",
+    "type": "fixed",
+    "month": 11,
+    "day": 2,
+    "title": {
+      "fa": "روز جهانی پایان دادن به مصونیت از مجازات برای جرایم علیه روزنامه‌نگاران",
+      "en": "International Day to End Impunity for Crimes against Journalists"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-03-b7k4m",
+    "type": "fixed",
+    "month": 11,
+    "day": 3,
+    "title": {
+      "fa": "روز جهانی مناطق حفاظت‌شده‌ی زیست‌کره",
+      "en": "International Day for Biosphere Reserves"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-05-74n96g",
+    "type": "fixed",
+    "month": 11,
+    "day": 5,
+    "title": {
+      "fa": "روز جهانی آگاهی از سونامی",
+      "en": "World Tsunami Awareness Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco",
+      "united_nations_office_for_disaster_risk_reduction"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-05-c8p3q",
+    "type": "fixed",
+    "month": 11,
+    "day": 5,
+    "title": {
+      "fa": "روز جهانی زبان رومی",
+      "en": "World Day of Romani Language"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-06-50xihe",
+    "type": "fixed",
+    "month": 11,
+    "day": 6,
+    "title": {
+      "fa": "روز جهانی پیشگیری از بهره‌برداری از محیط زیست در جنگ و مخاصمات مسلحانه",
+      "en": "International Day for Preventing the Exploitation of the Environment in War and Armed Conflict"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-06-e4q8k",
+    "type": "fixed",
+    "month": 11,
+    "day": 6,
+    "title": {
+      "fa": "روز جهانی مقابله با خشونت و قلدری در مدرسه، از جمله قلدری سایبری",
+      "en": "International Day against Violence and Bullying at School, including Cyberbullying"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-10-zd83gj",
+    "type": "fixed",
+    "month": 11,
+    "day": 10,
+    "title": {
+      "fa": "روز جهانی علم برای صلح و توسعه",
+      "en": "World Science Day for Peace and Development"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-14-g3k7n",
+    "type": "fixed",
+    "month": 11,
+    "day": 14,
+    "title": {
+      "fa": "روز جهانی مقابله با قاچاق غیرقانونی اموال فرهنگی",
+      "en": "International Day against Illicit Trafficking in Cultural Property"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-14-1fj0ygs",
+    "type": "fixed",
+    "month": 11,
+    "day": 14,
+    "title": {
+      "fa": "روز جهانی دیابت",
+      "en": "World Diabetes Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-15-uqi2so9",
+    "type": "fixed",
+    "month": 11,
+    "day": 15,
+    "title": {
+      "fa": "روز جهانی مبارزه با جرایم سازمان‌یافته فراملی",
+      "en": "International Day for the Prevention of and Fight against All Forms of Transnational Organized Crime"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_office_on_drugs_and_crime"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-15-l9ds2w",
+    "type": "fixed",
+    "month": 11,
+    "day": 15,
+    "title": {
+      "fa": "روز جهانی نوزادان نارس",
+      "en": "World Prematurity Day"
+    },
+    "categories": [
+      "international",
+      "world_health_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-16-ec62j4",
+    "type": "fixed",
+    "month": 11,
+    "day": 16,
+    "title": {
+      "fa": "روز جهانی مدارا",
+      "en": "International Day for Tolerance"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-16-euw27i",
+    "type": "fixed",
+    "month": 11,
+    "day": 16,
+    "title": {
+      "fa": "روز جهانی رژیم غذایی مدیترانه‌ای",
+      "en": "International Day of the Mediterranean Diet"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "food_and_agriculture_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-17-m6fv8p",
+    "type": "fixed",
+    "month": 11,
+    "day": 17,
+    "title": {
+      "fa": "روز جهانی ریشه‌کنی سرطان دهانه رحم",
+      "en": "World Cervical Cancer Elimination Day"
+    },
+    "categories": [
+      "international",
+      "world_health_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-18-j7q3k",
+    "type": "fixed",
+    "month": 11,
+    "day": 18,
+    "title": {
+      "fa": "روز جهانی هنر اسلامی",
+      "en": "International Day of Islamic Art"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-18-3a8c01ab",
+    "type": "fixed",
+    "month": 11,
+    "day": 18,
+    "title": {
+      "fa": "روز جهانی پیشگیری و بهبودی از بهره‌کشی، آزار و خشونت جنسی علیه کودکان",
+      "en": "World Day for the Prevention of and Healing from Child Sexual Exploitation, Abuse and Violence"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-19-srnn94",
+    "type": "fixed",
+    "month": 11,
+    "day": 19,
+    "title": {
+      "fa": "روز جهانی توالت",
+      "en": "World Toilet Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "un_water"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-20-150i9lr",
+    "type": "fixed",
+    "month": 11,
+    "day": 20,
+    "title": {
+      "fa": "روز جهانی صنعتی‌سازی آفریقا",
+      "en": "International Africa Industrialization Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_industrial_development_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-20-8pulgp",
+    "type": "fixed",
+    "month": 11,
+    "day": 20,
+    "title": {
+      "fa": "روز جهانی کودک",
+      "en": "Universal Children's Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unicef"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-20-k8m4v",
+    "type": "fixed",
+    "month": 11,
+    "day": 20,
+    "title": {
+      "fa": "روز جهانی فلسفه",
+      "en": "World Philosophy Day"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-21-9efknd",
+    "type": "fixed",
+    "month": 11,
+    "day": 21,
+    "title": {
+      "fa": "روز جهانی تلویزیون",
+      "en": "World Television Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-24-qyu2su2",
+    "type": "fixed",
+    "month": 11,
+    "day": 24,
+    "title": {
+      "fa": "روز جهانی دوقلوهای به‌هم‌چسبیده",
+      "en": "World Conjoined Twins Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-25-1mpp4fo",
+    "type": "fixed",
+    "month": 11,
+    "day": 25,
+    "title": {
+      "fa": "روز جهانی پایان دادن به خشونت علیه زنان",
+      "en": "International Day for the Elimination of Violence against Women"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "un_women"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-26-m4r7q",
+    "type": "fixed",
+    "month": 11,
+    "day": 26,
+    "title": {
+      "fa": "روز جهانی درخت زیتون",
+      "en": "World Olive Tree Day"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-26-cd7de406",
+    "type": "fixed",
+    "month": 11,
+    "day": 26,
+    "title": {
+      "fa": "روز جهانی حمل‌ونقل پایدار",
+      "en": "World Sustainable Transport Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-27-hqienv",
+    "type": "fixed",
+    "month": 11,
+    "day": 27,
+    "title": {
+      "fa": "روز جهانی ریشه‌کنی ازدواج زودهنگام و اجباری با کودک",
+      "en": "International Day for the Elimination of Child, Early and Forced Marriage"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-27-n5k9m",
+    "type": "fixed",
+    "month": 11,
+    "day": 27,
+    "title": {
+      "fa": "روز جهانی مشارکت در علم برای توسعه پایدار",
+      "en": "International Day of Engagement in Science for Sustainable Development"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-29-qyobs4",
+    "type": "fixed",
+    "month": 11,
+    "day": 29,
+    "title": {
+      "fa": "روز جهانی همبستگی با مردم فلسطین",
+      "en": "International Day of Solidarity with the Palestinian People"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-01-14uslvu",
+    "type": "fixed",
+    "month": 12,
+    "day": 1,
+    "title": {
+      "fa": "روز جهانی ایدز",
+      "en": "World AIDS Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "world_health_organization",
+      "unaids"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-02-r5n8p",
+    "type": "fixed",
+    "month": 12,
+    "day": 2,
+    "title": {
+      "fa": "روز جهانی آینده‌ها",
+      "en": "World Futures Day"
+    },
+    "categories": [
+      "international",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-02-1jeqau3",
+    "type": "fixed",
+    "month": 12,
+    "day": 2,
+    "title": {
+      "fa": "روز جهانی لغو برده‌داری",
+      "en": "International Day for the Abolition of Slavery"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-03-1xuxydk",
+    "type": "fixed",
+    "month": 12,
+    "day": 3,
+    "title": {
+      "fa": "روز جهانی افراد دارای معلولیت",
+      "en": "International Day of Persons with Disabilities"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-04-uqomvi2",
+    "type": "fixed",
+    "month": 12,
+    "day": 4,
+    "title": {
+      "fa": "روز جهانی مقابله با اقدامات قهری یک‌جانبه",
+      "en": "International Day Against Unilateral Coercive Measures"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-04-98934668",
+    "type": "fixed",
+    "month": 12,
+    "day": 4,
+    "title": {
+      "fa": "روز جهانی بانک‌ها",
+      "en": "International Day of Banks"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-05-mr9t2l",
+    "type": "fixed",
+    "month": 12,
+    "day": 5,
+    "title": {
+      "fa": "روز جهانی داوطلبان برای توسعه اقتصادی و اجتماعی",
+      "en": "International Volunteer Day for Economic and Social Development"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_volunteers"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-05-189atzb",
+    "type": "fixed",
+    "month": 12,
+    "day": 5,
+    "title": {
+      "fa": "روز جهانی خاک",
+      "en": "World Soil Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "food_and_agriculture_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-07-cywzq1",
+    "type": "fixed",
+    "month": 12,
+    "day": 7,
+    "title": {
+      "fa": "روز جهانی هوانوردی غیرنظامی",
+      "en": "International Civil Aviation Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "international_civil_aviation_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-09-1enj55s",
+    "type": "fixed",
+    "month": 12,
+    "day": 9,
+    "title": {
+      "fa": "روز جهانی مبارزه با فساد",
+      "en": "International Anti-Corruption Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_office_on_drugs_and_crime",
+      "united_nations_development_programme"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-09-9h8vxy",
+    "type": "fixed",
+    "month": 12,
+    "day": 9,
+    "title": {
+      "fa": "یادبود و کرامت قربانیان جنایت نسل‌کشی و پیشگیری از آن",
+      "en": "Commemoration and Dignity of the Victims of the Crime of Genocide and of the Prevention of this Crime"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-10-1uqasic",
+    "type": "fixed",
+    "month": 12,
+    "day": 10,
+    "title": {
+      "fa": "روز جهانی حقوق بشر",
+      "en": "Human Rights Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-11-hbh7mx",
+    "type": "fixed",
+    "month": 12,
+    "day": 11,
+    "title": {
+      "fa": "روز جهانی کوهستان",
+      "en": "International Mountain Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "food_and_agriculture_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-12-1fcm2lc",
+    "type": "fixed",
+    "month": 12,
+    "day": 12,
+    "title": {
+      "fa": "روز جهانی بی‌طرفی",
+      "en": "International Day of Neutrality"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-12-b02f885d",
+    "type": "fixed",
+    "month": 12,
+    "day": 12,
+    "title": {
+      "fa": "روز جهانی پوشش همگانی سلامت",
+      "en": "International Universal Health Coverage Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "world_health_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-14-iq2m7jq",
+    "type": "fixed",
+    "month": 12,
+    "day": 14,
+    "title": {
+      "fa": "روز جهانی مقابله با استعمار در تمامی اشکال و نمودهای آن",
+      "en": "International Day against Colonialism in All its Forms and Manifestations"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-15-qyi2mjq",
+    "type": "fixed",
+    "month": 12,
+    "day": 15,
+    "title": {
+      "fa": "روز جهانی خانواده زبان‌های ترکی",
+      "en": "World Turkic Language Family Day"
+    },
+    "categories": [
+      "international",
+      "unesco",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-18-1edt6xv",
+    "type": "fixed",
+    "month": 12,
+    "day": 18,
+    "title": {
+      "fa": "روز جهانی زبان عربی",
+      "en": "International Arabic Language Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-18-17yk2y3",
+    "type": "fixed",
+    "month": 12,
+    "day": 18,
+    "title": {
+      "fa": "روز جهانی مهاجران",
+      "en": "International Migrants Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco",
+      "international_organization_for_migration"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-19-uqvk332",
+    "type": "fixed",
+    "month": 12,
+    "day": 19,
+    "title": {
+      "fa": "روز جهانی به‌رسمیت‌شناختن زنان جستجوگر افراد مفقود",
+      "en": "International Day of Recognition for Women Searchers of Missing Persons"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-20-bjn7gn",
+    "type": "fixed",
+    "month": 12,
+    "day": 20,
+    "title": {
+      "fa": "روز جهانی همبستگی انسانی",
+      "en": "International Human Solidarity Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-21-bai2nu",
+    "type": "fixed",
+    "month": 12,
+    "day": 21,
+    "title": {
+      "fa": "روز جهانی مدیتیشن",
+      "en": "World Meditation Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-21-1b63bbf7",
+    "type": "fixed",
+    "month": 12,
+    "day": 21,
+    "title": {
+      "fa": "روز جهانی بسکتبال",
+      "en": "World Basketball Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-24-uqio28v",
+    "type": "fixed",
+    "month": 12,
+    "day": 24,
+    "title": {
+      "fa": "روز جهانی مقابله با جرایم سایبری",
+      "en": "International Anti-Cybercrime Day"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-25-biljnu",
+    "type": "fixed",
+    "month": 12,
+    "day": 25,
+    "title": {
+      "fa": "کریسمس",
+      "en": "Christmas"
+    },
+    "categories": [
+      "international",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-12-27-abn0kb",
+    "type": "fixed",
+    "month": 12,
+    "day": 27,
+    "title": {
+      "fa": "روز جهانی آمادگی در برابر همه‌گیری‌ها",
+      "en": "International Day of Epidemic Preparedness"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "world_health_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-02-01-95cc06ce",
+    "type": "relative",
+    "rule": {
+      "base": "fixed-date",
+      "month": 2,
+      "day": 1,
+      "durationDays": 7
+    },
+    "title": {
+      "fa": "هفته‌ی جهانی همبستگی بین ادیان",
+      "en": "World Interfaith Harmony Week"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-03-21-7cb1c02b",
+    "type": "relative",
+    "rule": {
+      "base": "fixed-date",
+      "month": 3,
+      "day": 21,
+      "durationDays": 7
+    },
+    "title": {
+      "fa": "هفته‌ی همبستگی با مبارزان علیه نژادپرستی و تبعیض نژادی",
+      "en": "Week of Solidarity with the Peoples Struggling against Racism and Racial Discrimination"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-04-24-b5f65745",
+    "type": "relative",
+    "rule": {
+      "base": "fixed-date",
+      "month": 4,
+      "day": 24,
+      "durationDays": 7
+    },
+    "title": {
+      "fa": "هفته‌ی جهانی ایمن‌سازی",
+      "en": "World Immunization Week"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "world_health_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-05-25-801b42a1",
+    "type": "relative",
+    "rule": {
+      "base": "fixed-date",
+      "month": 5,
+      "day": 25,
+      "durationDays": 7
+    },
+    "title": {
+      "fa": "هفته‌ی همبستگی با مردمان سرزمین‌های فاقد خودگردانی",
+      "en": "Week of Solidarity with the Peoples of Non-Self-Governing Territories"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-08-01-41ecf0e3",
+    "type": "relative",
+    "rule": {
+      "base": "fixed-date",
+      "month": 8,
+      "day": 1,
+      "durationDays": 7
+    },
+    "title": {
+      "fa": "هفته‌ی جهانی تغذیه با شیر مادر",
+      "en": "World Breastfeeding Week"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-04-67fa3a55",
+    "type": "relative",
+    "rule": {
+      "base": "fixed-date",
+      "month": 10,
+      "day": 4,
+      "durationDays": 7
+    },
+    "title": {
+      "fa": "هفته‌ی جهانی فضا",
+      "en": "World Space Week"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "united_nations_office_for_outer_space_affairs"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-24-e7e746fa",
+    "type": "relative",
+    "rule": {
+      "base": "fixed-date",
+      "month": 10,
+      "day": 24,
+      "durationDays": 7
+    },
+    "title": {
+      "fa": "هفته‌ی خلع سلاح",
+      "en": "Disarmament Week"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-10-24-3b468a69",
+    "type": "relative",
+    "rule": {
+      "base": "fixed-date",
+      "month": 10,
+      "day": 24,
+      "durationDays": 8
+    },
+    "title": {
+      "fa": "هفته‌ی جهانی سواد رسانه‌ای و اطلاعاتی",
+      "en": "Global Media and Information Literacy Week"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "unesco"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-09-a717f65b",
+    "type": "relative",
+    "rule": {
+      "base": "fixed-date",
+      "month": 11,
+      "day": 9,
+      "durationDays": 7
+    },
+    "title": {
+      "fa": "هفته‌ی جهانی علم و صلح",
+      "en": "International Week of Science and Peace"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-18-bca48a79",
+    "type": "relative",
+    "rule": {
+      "base": "fixed-date",
+      "month": 11,
+      "day": 18,
+      "durationDays": 7
+    },
+    "title": {
+      "fa": "هفته‌ی جهانی آگاهی از مقاومت ضدمیکروبی",
+      "en": "World Antimicrobial Resistance Awareness Week"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "world_health_organization",
+      "food_and_agriculture_organization",
+      "united_nations_environment_programme"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-11-25-e059d9c8",
+    "type": "relative",
+    "rule": {
+      "base": "fixed-date",
+      "month": 11,
+      "day": 25,
+      "durationDays": 16
+    },
+    "title": {
+      "fa": "۱۶ روز کنشگری علیه خشونت مبتنی بر جنسیت",
+      "en": "16 Days of Activism against Gender-Based Violence"
+    },
+    "categories": [
+      "international"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-mothers-day",
+    "type": "relative",
+    "rule": {
+      "base": "nth-weekday-of-month",
+      "month": 5,
+      "weekday": 0,
+      "occurrence": "second"
+    },
+    "title": {
+      "fa": "روز جهانی مادر",
+      "en": "World Mother's Day"
+    },
+    "categories": [
+      "international"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-thanksgiving",
+    "type": "relative",
+    "rule": {
+      "base": "nth-weekday-of-month",
+      "month": 11,
+      "weekday": 4,
+      "occurrence": "fourth"
+    },
+    "title": {
+      "fa": "روز شکرگزاری",
+      "en": "Thanksgiving Day"
+    },
+    "categories": [
+      "international"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-easter",
+    "type": "relative",
+    "rule": {
+      "base": "computus",
+      "offsetDays": 0
+    },
+    "title": {
+      "fa": "عید پاک",
+      "en": "Easter Sunday"
+    },
+    "categories": [
+      "international",
+      "religious"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-migratory-bird-day-may",
+    "type": "relative",
+    "rule": {
+      "base": "nth-weekday-of-month",
+      "month": 5,
+      "weekday": 6,
+      "occurrence": "second"
+    },
+    "title": {
+      "fa": "روز جهانی پرندگان مهاجر بهار",
+      "en": "World Migratory Bird Day (Spring)"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "convention_on_migratory_species",
+      "aewa"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-migratory-bird-day-october",
+    "type": "relative",
+    "rule": {
+      "base": "nth-weekday-of-month",
+      "month": 10,
+      "weekday": 6,
+      "occurrence": "second"
+    },
+    "title": {
+      "fa": "روز جهانی پرندگان مهاجر پاییز",
+      "en": "World Migratory Bird Day (Autumn)"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "convention_on_migratory_species",
+      "aewa"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-maritime-day",
+    "type": "relative",
+    "rule": {
+      "base": "month-weekday",
+      "month": 9,
+      "weekday": 4,
+      "occurrence": "last"
+    },
+    "title": {
+      "fa": "روز جهانی دریانوردی",
+      "en": "World Maritime Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "international_maritime_organization"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-leprosy-day",
+    "type": "relative",
+    "rule": {
+      "base": "nth-weekday-of-month",
+      "month": 1,
+      "weekday": 0,
+      "occurrence": "last"
+    },
+    "title": {
+      "fa": "روز جهانی جذام",
+      "en": "World Leprosy Day"
+    },
+    "categories": [
+      "international"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-girls-in-ict-day",
+    "type": "relative",
+    "rule": {
+      "base": "nth-weekday-of-month",
+      "month": 4,
+      "weekday": 4,
+      "occurrence": "fourth"
+    },
+    "title": {
+      "fa": "روز جهانی دختران در فناوری اطلاعات و ارتباطات",
+      "en": "International Girls in ICT Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "international_telecommunication_union"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-cooperatives-day",
+    "type": "relative",
+    "rule": {
+      "base": "nth-weekday-of-month",
+      "month": 7,
+      "weekday": 6,
+      "occurrence": "first"
+    },
+    "title": {
+      "fa": "روز جهانی تعاونی‌ها",
+      "en": "International Day of Cooperatives"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-habitat-day",
+    "type": "relative",
+    "rule": {
+      "base": "nth-weekday-of-month",
+      "month": 10,
+      "weekday": 1,
+      "occurrence": "first"
+    },
+    "title": {
+      "fa": "روز جهانی اسکان بشر",
+      "en": "World Habitat Day"
+    },
+    "categories": [
+      "international",
+      "united_nations",
+      "un_habitat"
+    ],
+    "isHolidayInIran": false
+  },
+  {
+    "id": "gregorian-road-traffic-victims-day",
+    "type": "relative",
+    "rule": {
+      "base": "nth-weekday-of-month",
+      "month": 11,
+      "weekday": 0,
+      "occurrence": "third"
+    },
+    "title": {
+      "fa": "روز جهانی یادبود قربانیان سوانح جاده‌ای",
+      "en": "World Day of Remembrance for Road Traffic Victims"
+    },
+    "categories": [
+      "international",
+      "united_nations"
+    ],
+    "isHolidayInIran": false
+  }
+]

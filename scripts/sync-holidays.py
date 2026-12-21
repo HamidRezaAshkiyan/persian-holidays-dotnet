@@ -16,6 +16,7 @@ UPSTREAM = "karfekr/persian-holidays"
 LATEST_RELEASE = f"https://api.github.com/repos/{UPSTREAM}/releases/latest"
 DATA_DIR = Path(__file__).resolve().parents[1] / "Data"
 ASSET_NAMES = ("gregorian.json", "hijri.json", "jalali.json")
+LOCK_FILE = Path(__file__).with_name("holiday-data-lock.json")
 
 
 def fetch(url, accept):
@@ -28,10 +29,17 @@ def sha256(data):
     return hashlib.sha256(data).hexdigest()
 
 
+def pretty_json(value):
+    return (json.dumps(value, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+
+
 def sync(check):
     release = json.loads(fetch(LATEST_RELEASE, "application/vnd.github+json"))
     assets = {asset["name"]: asset for asset in release["assets"]}
     print(f"Upstream release {release['tag_name']}")
+    recorded = json.loads(LOCK_FILE.read_bytes()) if LOCK_FILE.is_file() else {}
+    if not isinstance(recorded, dict):
+        raise ValueError(f"{LOCK_FILE.name}: expected a JSON object")
 
     pending = []
     for name in ASSET_NAMES:
@@ -41,30 +49,52 @@ def sync(check):
             raise ValueError(f"{name}: release asset is missing or has no valid SHA-256 digest")
 
         destination = DATA_DIR / name
-        if destination.is_file() and sha256(destination.read_bytes()) == digest[7:]:
+        current = destination.read_bytes() if destination.is_file() else None
+        local_digest = sha256(current) if current is not None else None
+        if local_digest is not None and recorded.get(name) == {
+            "upstream_sha256": digest[7:],
+            "local_sha256": local_digest,
+        }:
             print(f"{name}: up to date")
         else:
-            pending.append((destination, asset["browser_download_url"], digest[7:]))
+            pending.append((destination, asset["browser_download_url"], digest[7:], current))
             if check:
-                print(f"{name}: update available")
+                print(f"{name}: update available or local data needs verification")
 
     if check or not pending:
         return int(bool(pending))
 
     # Verify all changed assets before replacing any existing data.
     with tempfile.TemporaryDirectory(dir=DATA_DIR, prefix=".sync-") as staging:
-        for destination, url, expected_digest in pending:
+        staged = []
+        next_record = recorded.copy()
+        for destination, url, expected_digest, current in pending:
             data = fetch(url, "application/octet-stream")
             if sha256(data) != expected_digest:
                 raise ValueError(f"{destination.name}: downloaded SHA-256 does not match the release")
             events = json.loads(data)
             if not isinstance(events, list) or not events or not all(isinstance(e, dict) for e in events):
                 raise ValueError(f"{destination.name}: expected a nonempty JSON array of events")
-            (Path(staging) / destination.name).write_bytes(data)
 
-        for destination, _, _ in pending:
-            (Path(staging) / destination.name).replace(destination)
-            print(f"{destination.name}: updated")
+            pretty = pretty_json(events)
+            next_record[destination.name] = {
+                "upstream_sha256": expected_digest,
+                "local_sha256": sha256(pretty),
+            }
+            if current != pretty:
+                saved = Path(staging) / destination.name
+                saved.write_bytes(pretty)
+                staged.append((saved, destination))
+
+        lock_bytes = pretty_json({name: next_record[name] for name in ASSET_NAMES})
+        # Stage the lock next to its destination and replace it only after the data.
+        with tempfile.TemporaryDirectory(dir=LOCK_FILE.parent, prefix=".sync-") as lock_staging:
+            staged_lock = Path(lock_staging) / LOCK_FILE.name
+            staged_lock.write_bytes(lock_bytes)
+            for saved, destination in staged:
+                saved.replace(destination)
+                print(f"{destination.name}: updated")
+            staged_lock.replace(LOCK_FILE)
 
     return 0
 

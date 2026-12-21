@@ -1,0 +1,14 @@
+{
+  "gregorian.json": {
+    "upstream_sha256": "4ddeb3f7374b43358669de08db711994081098d2b022b71d6f2b90a3fd763c3b",
+    "local_sha256": "43dd46f48ad3905e329474de552b3773b5c3a002e74296352edaa5a3f4176d31"
+  },
+  "hijri.json": {
+    "upstream_sha256": "fcc767bf2ef78144d2084b2e6405055f6e8ba5db3cff9368e753298d26877863",
+    "local_sha256": "2889383752cdba74d495d268d3483aa3cb3b90997e8e854e4737413e3755c320"
+  },
+  "jalali.json": {
+    "upstream_sha256": "694b7097ed91aaaec7be4aff85db285b735f31541d72ad48b7a65cf80030d356",
+    "local_sha256": "c3eeef182728cc77e42d99131a265560e0706983b5fc5353791d41c931139999"
+  }
+}
