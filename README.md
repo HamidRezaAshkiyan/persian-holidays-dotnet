@@ -50,7 +50,9 @@ var religious = calendar.GetYearEvents(
 
 ## Credits and license
 
-The .NET port and NuGet package were created by [Hamid Reza Ashkiyan](https://github.com/HamidRezaAshkiyan). The original engine and event dataset are from [Karfekr’s persian-holidays project](https://github.com/karfekr/persian-holidays). This port embeds the JSON from the [upstream 2.0.0 release](https://github.com/karfekr/persian-holidays/releases/tag/2.0.0), reformatted for review with the same JSON content. See the [MIT license](https://github.com/HamidRezaAshkiyan/persian-holidays-dotnet/blob/main/LICENSE).
+The .NET port and NuGet package were created by [Hamid Reza Ashkiyan](https://github.com/HamidRezaAshkiyan). The original engine and event dataset are from [Karfekr’s persian-holidays project](https://github.com/karfekr/persian-holidays). This port embeds the JSON from the [upstream 2.1.0 release](https://github.com/karfekr/persian-holidays/releases/tag/2.1.0), reformatted for review with the same JSON content. See the [MIT license](https://github.com/HamidRezaAshkiyan/persian-holidays-dotnet/blob/main/LICENSE).
+
+Upstream 2.1.0 expands organization filters and corrects UN agency attributions. For example, filter by `food_and_agriculture_organization` to find World Milk Day.
 
 Upstream 2.0.0 consolidated several multi-day observances. For example, all four days of Nowruz now share the first day's event ID instead of having separate IDs. If you store event IDs, review this change before upgrading.
 
