@@ -1,6 +1,6 @@
 # PersianHolidays for .NET
 
-**PersianHolidays** is a .NET library for looking up holidays and observances in the Jalali (Persian), Gregorian, and Hijri calendars. It embeds 707 event definitions with Persian and English titles, categories, and a flag for Iranian public holidays. The data ships with the library, so lookups work offline.
+**PersianHolidays** is a .NET library for looking up holidays and observances in the Jalali (Persian), Gregorian, and Hijri calendars. It embeds event definitions with Persian and English titles, categories, and a flag for Iranian public holidays. The data ships with the library, so lookups work offline.
 
 ## Install
 
@@ -50,13 +50,25 @@ var religious = calendar.GetYearEvents(
 
 ## Credits and license
 
-The .NET port and NuGet package were created by [Hamid Reza Ashkiyan](https://github.com/HamidRezaAshkiyan). The original engine and event dataset are from [Karfekr’s persian-holidays project](https://github.com/karfekr/persian-holidays). This port embeds the JSON from the [upstream 2.0.0 release](https://github.com/karfekr/persian-holidays/releases/tag/2.0.0), reformatted for review with the same JSON content. See the [MIT license](https://github.com/HamidRezaAshkiyan/persian-holidays-dotnet/blob/main/LICENSE).
+The .NET port and NuGet package were created by [Hamid Reza Ashkiyan](https://github.com/HamidRezaAshkiyan). The original engine and event dataset are from [Karfekr’s persian-holidays project](https://github.com/karfekr/persian-holidays). This port embeds JSON assets from the [upstream releases](https://github.com/karfekr/persian-holidays/releases). See the [MIT license](https://github.com/HamidRezaAshkiyan/persian-holidays-dotnet/blob/main/LICENSE).
 
 Upstream 2.0.0 consolidated several multi-day observances. For example, all four days of Nowruz now share the first day's event ID instead of having separate IDs. If you store event IDs, review this change before upgrading.
 
 ## Build from source
 
 Run `dotnet build PersianHolidays.csproj` at the repository root. Library source lives in `src/PersianHolidays/`.
+
+## Update holiday data
+
+From the repository root, run `python3 scripts/sync-holidays.py`. The script
+compares the SHA-256 of each file in `Data/` with the digest published for the
+latest stable upstream release. It downloads only files with different hashes
+and verifies the downloads before replacing the local files. Keep the release
+bytes intact so the hashes match on later runs.
+
+Use `python3 scripts/sync-holidays.py --check` to check without writing.
+It exits with 0 when all files match, 1 when an update is available, and 2
+if the check fails. After updating, review the data diff and run the tests.
 
 ## Run the tests
 

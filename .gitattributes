@@ -1,0 +1,2 @@
+# Keep embedded release assets byte-for-byte identical across platforms.
+Data/*.json -text
