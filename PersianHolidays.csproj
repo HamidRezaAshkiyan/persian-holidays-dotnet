@@ -4,6 +4,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <PackageId>PersianHolidays</PackageId>
+    <Version>2.1.0</Version>
     <Authors>Hamid Reza Ashkiyan</Authors>
     <Description>Bilingual holiday and observance data for the Jalali, Gregorian, and Hijri calendars.</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>

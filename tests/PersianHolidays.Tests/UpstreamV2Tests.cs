@@ -7,6 +7,18 @@ public sealed class UpstreamV2Tests
     private readonly HolidayCalendar calendar = new(new DotNetCalendarAdapter());
 
     [Fact]
+    public void MultipleAgencyFiltersReturnOneMatchingEvent()
+    {
+        var events = calendar.GetEvents(CalendarType.Gregorian, 6, 7,
+            new QueryOptions(Categories: new[] { "food_and_agriculture_organization", "world_health_organization" }));
+
+        var holiday = Assert.Single(events);
+        Assert.Equal("World Food Safety Day", holiday.Title.En);
+        Assert.Contains("food_and_agriculture_organization", holiday.Categories);
+        Assert.Contains("world_health_organization", holiday.Categories);
+    }
+
+    [Fact]
     public void NowruzUsesOnePublicHolidayIdAcrossFourDays()
     {
         const string id = "jalali-01-01-3imwl2";
