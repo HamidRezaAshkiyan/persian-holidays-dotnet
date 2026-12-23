@@ -48,6 +48,40 @@ var religious = calendar.GetYearEvents(
 - With a year and an adapter, lookups use that adapter's month lengths to exclude dates such as day 30 in a 29-day Hijri month.
 - Multi-day events can produce one result per matching date with the same event ID. When a month boundary cannot be determined from the year or adapter, a multi-day result can stop at that boundary.
 
+## Business-day calculations
+
+Use the optional `BusinessDayCalendar` API from the same NuGet package. It
+checks public holidays in all three embedded calendars, not every observance.
+
+```csharp
+var businessDays = new BusinessDayCalendar(
+    weekendDays: new[] { DayOfWeek.Friday, DayOfWeek.Saturday },
+    dateOverrides: new Dictionary<DateOnly, bool>
+    {
+        [new(2026, 12, 26)] = true,  // exceptional working Saturday
+        [new(2026, 12, 27)] = false  // exceptional closure
+    });
+
+var next = businessDays.NextBusinessDay(new DateOnly(2026, 12, 24));
+var deadline = businessDays.AddBusinessDays(new DateOnly(2026, 12, 24), 3);
+var previous = businessDays.AddBusinessDays(deadline, -1);
+bool working = businessDays.IsBusinessDay(deadline);
+```
+
+- Dates are Gregorian `DateOnly` values. Friday is the default weekend;
+  pass an empty weekday collection to disable weekends. All seven weekdays
+  cannot be weekends.
+- Date overrides take precedence over weekends and public holidays:
+  `true` means working and `false` means closed. Configuration is copied
+  at construction.
+- `NextBusinessDay` is strictly after the input. `AddBusinessDays` excludes
+  the starting date, moves forwards for positive offsets and backwards for
+  negative offsets. Zero returns the input unchanged, even if it is closed.
+- The API uses the built-in .NET Persian calendar and arithmetic Hijri calendar
+  (adjustment 0). Calendar-based checks require a date supported by those
+  calendars. Actual lunar dates and exceptional closures may differ from
+  the calculated data; use overrides when needed. Out-of-range calculations throw.
+
 ## Credits and license
 
 The .NET port and NuGet package were created by [Hamid Reza Ashkiyan](https://github.com/HamidRezaAshkiyan). The original engine and event dataset are from [Karfekr’s persian-holidays project](https://github.com/karfekr/persian-holidays). This port embeds JSON assets from the [upstream releases](https://github.com/karfekr/persian-holidays/releases). See the [MIT license](https://github.com/HamidRezaAshkiyan/persian-holidays-dotnet/blob/main/LICENSE).
