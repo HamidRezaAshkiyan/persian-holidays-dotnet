@@ -1,0 +1,2 @@
+# The sync lock records hashes of the UTF-8 data with LF line endings.
+Data/*.json text eol=lf
