@@ -50,6 +50,8 @@ var religious = calendar.GetYearEvents(
 
 ## Business-day calculations
 
+Version 2.5.0 supports the business-day operations from [upstream 2.5.0](https://github.com/karfekr/persian-holidays/tree/2.5.0). When converting a timestamp, use `DateOnly.FromDateTime(timestamp.UtcDateTime)` with a `DateTimeOffset` to match upstream UTC dates.
+
 Use the optional `BusinessDayCalendar` API from the same NuGet package. It
 checks public holidays in all three embedded calendars, not every observance.
 
