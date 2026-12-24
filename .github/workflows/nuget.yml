@@ -6,7 +6,7 @@ on:
       version:
         description: NuGet package version
         required: true
-        default: '1.0.0'
+        default: '2.5.0'
         type: string
       publish:
         description: Publish to NuGet.org
@@ -27,7 +27,7 @@ jobs:
           PUBLISH: ${{ inputs.publish }}
         run: |
           if [[ ! "$PACKAGE_VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z-]+(\.[0-9A-Za-z-]+)*)?$ ]]; then
-            echo "::error::Enter a version such as 1.0.0 or 1.0.0-rc.1."
+            echo "::error::Enter a version such as 2.5.0 or 2.5.0-rc.1."
             exit 1
           fi
           if [[ "$PUBLISH" == true && "$GITHUB_REF" != refs/heads/main ]]; then

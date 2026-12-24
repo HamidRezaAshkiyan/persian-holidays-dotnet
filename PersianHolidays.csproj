@@ -4,8 +4,9 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <PackageId>PersianHolidays</PackageId>
+    <Version>2.5.0</Version>
     <Authors>Hamid Reza Ashkiyan</Authors>
-    <Description>Bilingual holiday and observance data for the Jalali, Gregorian, and Hijri calendars.</Description>
+    <Description>Bilingual holiday lookups and Iranian business-day calculations using the Jalali, Gregorian, and Hijri calendars.</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageProjectUrl>https://github.com/HamidRezaAshkiyan/persian-holidays-dotnet</PackageProjectUrl>
